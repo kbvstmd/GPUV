@@ -1,16 +1,20 @@
 # GPUV study workflow
 
-[Figure S1a](figures/FigS1_a.pdf) shows the complete study workflow. The [input summary](data/FigS1/data/a_workflow.tsv) records the catalogue thresholds.
+The study combines public metagenomes and MetaSUB data from 13 urban environments. The six [main figures](README.md#main-figures) use subsets of the catalogue selected for each analysis.
 
 ## Catalogue construction
 
-1. Public metagenomes and MetaSUB data were quality-controlled and filtered for human reads. Assembly was performed independently for each sample.
-2. Viral screening and quality assessment used geNomad, CheckV and supplementary DeepVirFinder evidence. The workflow distinguishes contig length, viral identification and genome quality.
-3. Species-level clustering used at least 95% average nucleotide identity and an aligned fraction of at least 85%. Secondary curation considered host similarity, viral hallmark genes and taxonomy.
-4. The final catalogue contains 22,494 vOTUs. Individual analyses use the subset with the required annotations and sample metadata.
+Reads were quality controlled and filtered for human sequences. Each sample was assembled independently. Contigs were then pooled for viral screening and quality assessment with geNomad, CheckV and supplementary DeepVirFinder evidence.
 
-## Inputs for figure reproduction
+Viral contigs were clustered at 95% average nucleotide identity and an aligned fraction of at least 85%. Secondary curation considered host similarity, viral hallmark genes and taxonomic assignments. The final catalogue comprises 22,494 vOTUs.
 
-Each row of the [figure index](README.md) links the reference PDF, input directory and R source. Figure S1a summarizes the steps preceding these inputs. The scripts in this release reproduce the figures from saved analyses. Raw reads, complete sequence databases and model training are outside the scope of the figure scripts.
+## Figure reproduction
 
-[Figure methods](script/METHODS.md) · [Running the scripts](script/README.md)
+The released scripts start with archived plotting tables, phylogenetic annotations, predictions and drawing coordinates. They reproduce the six figures without reprocessing raw sequencing reads or training the classifier. Individual comparisons are described in [figure methods](script/METHODS.md).
+
+1. The [runner](script/build_pdfs.py) copies each figure's inputs into a separate temporary folder.
+2. R draws the panels. Figure 2 uses the chord diagram in panel e and the 33-city test scores in panel g.
+3. PyMuPDF scales the vector artwork to the publication canvas and renders a 300 dpi JPEG.
+4. The runner compares the PDF dimensions and drawing stream with the published PDF, then checks the JPEG against the [reference hashes](data/checks.tsv).
+
+[Plotting inputs](data/README.md) · [Run instructions](script/README.md)

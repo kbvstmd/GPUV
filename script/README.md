@@ -1,25 +1,22 @@
-# Running the GPUV figure scripts
+# Reproduce Figures 1–6
 
-Use Windows with R 4.4.3, Cairo graphics and Arial Regular and Bold to match the reference output. The figure runner uses packages distributed with R. No network connection is needed after downloading the repository.
-
-From the project root, choose one command.
+Run the following commands from the root of the downloaded repository. The reference environment was Windows, R 4.4.3 with Cairo, Arial Regular and Bold, and Python with PyMuPDF 1.27.2. The plotting scripts use the packages distributed with R.
 
 ```sh
-Rscript --vanilla script/render.R
-Rscript --vanilla script/render.R Fig2 FigS3
-Rscript --vanilla script/render.R FigS7
+python -m pip install -r script/requirements.txt
+python script/build_pdfs.py
 ```
 
-The runner copies the chosen figure's scripts and inputs to a temporary directory and invokes a fresh R session. Each run replaces only the corresponding outputs in `build/`. Use `Fig1` to `Fig6` or `FigS1` to `FigS7` as identifiers. For Figure S7 the wrapper invokes `render_fixed.R` to reproduce the original sorting order.
+To rebuild just one figure, use `python script/build_pdfs.py --fig 2`. For multiple figures, use `--fig 1 2 3`. If Rscript is outside the system path, add `--rscript "path/to/Rscript.exe"`.
 
-## Inspect or modify one figure
+## Outputs
 
-Copy the **contents** of `script/Fig1/` and `data/Fig1/` into one empty working folder. The folder should contain `Fig1.R` and the subdirectory `data/`. In that folder run `Rscript --vanilla Fig1.R`. Other figures follow the same layout. Keep any helper scripts and the supplementary `source/` directory together with the inputs.
+Each figure produces a vector PDF and a 300 dpi JPEG in `build/`. The script tests the PDF drawing stream and page size, then checks the JPEG SHA-256 digest. Add `--check` to report a nonzero exit status for any mismatch. Font substitution and different rendering libraries can change the output.
 
-Standalone Figure 2 writes `Fig2_chord.pdf` and `Fig2_chord_300dpi.jpg`. The runner renames those files to `Fig2.pdf` and `Fig2_300dpi.jpg`. The three optional checks in Fig3, FigS5 and FigS6 write summary tables in their working folders. Use a copy if running them separately.
+## R source files
 
-## Verification
+The runner stages each set of inputs under `data/` in a temporary working directory. To run the R step manually, copy the contents of `script/Fig_1/` into a new directory, copy `data/Fig_1/` into that directory as `data/`, and run `Rscript --vanilla Fig1.R` there. Use the matching number for the other figures. Figure 2 uses `Fig2_chord.pdf` as its intermediate file.
 
-The [comparison table](../checks.tsv) records comparisons with the archived figures. PDF comparison uses the decompressed drawing stream and page dimensions. JPEG comparison uses the SHA-256 digest of the 300 dpi output. Fonts, locale, graphics libraries and R versions can affect text metrics and JPEG encoding. The images in `img/` are for preview. Use the files in `figures/` for the original vector output.
+The R output is the intermediate artwork. The Python layout step applies the final page dimensions and exports the JPEG. The [PDF masters](../data/masters/) are used only for verification.
 
-[Return to the figure index](../README.md)
+[Input index](../data/README.md) · [Figure methods](METHODS.md)

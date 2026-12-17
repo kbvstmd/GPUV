@@ -1,5 +1,0 @@
-branch_id	kind	color	n_leaves	node_support	dominant_family	dominant_family_n	family_purity	newly_identified	complete_high_quality
-NEW_BRANCH_02	Study only	#377EB8	11	0.854	novel_family_04104	10	0.909090909090909	7	1
-NEW_BRANCH_01	Study only	#E41A1C	45	1	novel_family_02061	16	0.355555555555556	31	45
-NEW_BRANCH_04	Study only	#FF7F00	4	0.999	novel_family_04147	4	1	2	0
-NEW_BRANCH_03	Study only	#984EA3	5	0.892	novel_family_06720	1	0.2	4	5
