@@ -1,0 +1,4 @@
+status	count	in_catalogue	in_a_denominator
+keep	22036	TRUE	TRUE
+review	458	TRUE	TRUE
+remove	1306	FALSE	FALSE

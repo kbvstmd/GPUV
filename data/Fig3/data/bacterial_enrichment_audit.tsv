@@ -1,0 +1,1665 @@
+Environment	group_key	N	M	K	k	p	q	share	fold
+"air"	"p__AABM5-125-24||c__RPQS01"	7693	18	1	0	1	1	0	0
+"air"	"p__Acidobacteriota||c__Aminicenantia"	7693	18	2	0	1	1	0	0
+"air"	"p__Acidobacteriota||c__Blastocatellia"	7693	18	65	0	1	1	0	0
+"air"	"p__Acidobacteriota||c__Holophagae"	7693	18	3	0	1	1	0	0
+"air"	"p__Acidobacteriota||c__Terriglobia"	7693	18	29	0	1	1	0	0
+"air"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	18	19	0	1	1	0	0
+"air"	"p__Acidobacteriota||c__UBA6911"	7693	18	2	0	1	1	0	0
+"air"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	18	21	0	1	1	0	0
+"air"	"p__Actinomycetota||c__Acidimicrobiia"	7693	18	64	0	1	1	0	0
+"air"	"p__Actinomycetota||c__Actinomycetia"	7693	18	711	11	6.77463714201979e-08	8.67153554178533e-06	61.1111111111111	6.61220503203626
+"air"	"p__Actinomycetota||c__Coriobacteriia"	7693	18	16	0	1	1	0	0
+"air"	"p__Actinomycetota||c__Rubrobacteria"	7693	18	2	0	1	1	0	0
+"air"	"p__Actinomycetota||c__Thermoleophilia"	7693	18	20	0	1	1	0	0
+"air"	"p__Armatimonadota||c__Abditibacteria"	7693	18	3	0	1	1	0	0
+"air"	"p__Armatimonadota||c__Fimbriimonadia"	7693	18	20	0	1	1	0	0
+"air"	"p__Armatimonadota||c__JAAZEB01"	7693	18	1	0	1	1	0	0
+"air"	"p__Armatimonadota||c__UBA5377"	7693	18	1	0	1	1	0	0
+"air"	"p__Armatimonadota||c__UBA5829"	7693	18	2	0	1	1	0	0
+"air"	"p__Atribacterota||c__JS1"	7693	18	1	1	0.0023397894189523	0.134255503211608	5.55555555555556	427.388888888889
+"air"	"p__Bacillota_A||c__Clostridia"	7693	18	802	0	1	1	0	0
+"air"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	18	1	0	1	1	0	0
+"air"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	18	1	0	1	1	0	0
+"air"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	18	4	0	1	1	0	0
+"air"	"p__Bacillota_B||c__Desulfotomaculia"	7693	18	1	0	1	1	0	0
+"air"	"p__Bacillota_B||c__Moorellia"	7693	18	2	0	1	1	0	0
+"air"	"p__Bacillota_B||c__Syntrophomonadia"	7693	18	2	0	1	1	0	0
+"air"	"p__Bacillota_B||c__TC1"	7693	18	1	0	1	1	0	0
+"air"	"p__Bacillota_C||c__Negativicutes"	7693	18	56	0	1	1	0	0
+"air"	"p__Bacillota_D||c__Dethiobacteria"	7693	18	1	0	1	1	0	0
+"air"	"p__Bacillota_E||c__DTU015"	7693	18	1	0	1	1	0	0
+"air"	"p__Bacillota_G||c__DTU084"	7693	18	1	0	1	1	0	0
+"air"	"p__Bacillota_G||c__UBA4882"	7693	18	1	0	1	1	0	0
+"air"	"p__Bacillota||c__Bacilli"	7693	18	456	0	1	1	0	0
+"air"	"p__Bacteroidota||c__Bacteroidia"	7693	18	1239	0	1	1	0	0
+"air"	"p__Bacteroidota||c__Chlorobia"	7693	18	7	0	1	1	0	0
+"air"	"p__Bacteroidota||c__Ignavibacteria"	7693	18	33	0	1	1	0	0
+"air"	"p__Bacteroidota||c__JABWAT01"	7693	18	1	0	1	1	0	0
+"air"	"p__Bacteroidota||c__Kapabacteria"	7693	18	20	0	1	1	0	0
+"air"	"p__Bacteroidota||c__Rhodothermia"	7693	18	4	0	1	1	0	0
+"air"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	18	2	0	1	1	0	0
+"air"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	18	17	0	1	1	0	0
+"air"	"p__Bdellovibrionota||c__FAC87"	7693	18	1	0	1	1	0	0
+"air"	"p__Bdellovibrionota||c__Oligoflexia"	7693	18	5	0	1	1	0	0
+"air"	"p__Bdellovibrionota||c__UBA1018"	7693	18	4	0	1	1	0	0
+"air"	"p__Bdellovibrionota||c__UBA2361"	7693	18	1	0	1	1	0	0
+"air"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	18	1	0	1	1	0	0
+"air"	"p__Caldisericota||c__Caldisericia"	7693	18	2	0	1	1	0	0
+"air"	"p__Campylobacterota||c__Campylobacteria"	7693	18	21	0	1	1	0	0
+"air"	"p__Chlamydiota||c__Chlamydiia"	7693	18	6	0	1	1	0	0
+"air"	"p__Chloroflexota||c__Anaerolineae"	7693	18	154	0	1	1	0	0
+"air"	"p__Chloroflexota||c__Chloroflexia"	7693	18	9	0	1	1	0	0
+"air"	"p__Chloroflexota||c__Dehalococcoidia"	7693	18	15	0	1	1	0	0
+"air"	"p__Chloroflexota||c__Limnocylindria"	7693	18	3	0	1	1	0	0
+"air"	"p__Chloroflexota||c__UBA6077"	7693	18	1	0	1	1	0	0
+"air"	"p__Cloacimonadota||c__Cloacimonadia"	7693	18	17	0	1	1	0	0
+"air"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	18	54	0	1	1	0	0
+"air"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	18	44	0	1	1	0	0
+"air"	"p__Deinococcota||c__Deinococci"	7693	18	12	0	1	1	0	0
+"air"	"p__Dependentiae||c__Babeliae"	7693	18	13	0	1	1	0	0
+"air"	"p__Desulfobacterota_B||c__Binatia"	7693	18	3	0	1	1	0	0
+"air"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	18	23	0	1	1	0	0
+"air"	"p__Desulfobacterota||c__Desulfobaccia"	7693	18	4	0	1	1	0	0
+"air"	"p__Desulfobacterota||c__Desulfobacteria"	7693	18	15	0	1	1	0	0
+"air"	"p__Desulfobacterota||c__Desulfobulbia"	7693	18	4	0	1	1	0	0
+"air"	"p__Desulfobacterota||c__Desulfomonilia"	7693	18	8	0	1	1	0	0
+"air"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	18	27	0	1	1	0	0
+"air"	"p__Desulfobacterota||c__Syntrophia"	7693	18	17	0	1	1	0	0
+"air"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	18	4	0	1	1	0	0
+"air"	"p__DUMJ01||c__DUMJ01"	7693	18	1	0	1	1	0	0
+"air"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	18	4	0	1	1	0	0
+"air"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	18	9	0	1	1	0	0
+"air"	"p__Elusimicrobiota||c__Endomicrobia"	7693	18	1	0	1	1	0	0
+"air"	"p__Elusimicrobiota||c__UBA8919"	7693	18	1	0	1	1	0	0
+"air"	"p__Eremiobacterota||c__Xenobia"	7693	18	8	0	1	1	0	0
+"air"	"p__Fibrobacterota||c__Fibrobacteria"	7693	18	1	0	1	1	0	0
+"air"	"p__Fusobacteriota||c__Fusobacteriia"	7693	18	12	0	1	1	0	0
+"air"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	18	41	0	1	1	0	0
+"air"	"p__Goldbacteria||c__PGYV01"	7693	18	1	0	1	1	0	0
+"air"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	18	3	0	1	1	0	0
+"air"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	18	5	0	1	1	0	0
+"air"	"p__KSB1||c__UBA2214"	7693	18	4	0	1	1	0	0
+"air"	"p__Myxococcota_A||c__UBA9160"	7693	18	5	0	1	1	0	0
+"air"	"p__Myxococcota||c__Bradymonadia"	7693	18	2	0	1	1	0	0
+"air"	"p__Myxococcota||c__Myxococcia"	7693	18	17	0	1	1	0	0
+"air"	"p__Myxococcota||c__Polyangia"	7693	18	82	0	1	1	0	0
+"air"	"p__Myxococcota||c__UBA727"	7693	18	2	0	1	1	0	0
+"air"	"p__Myxococcota||c__UBA796"	7693	18	8	0	1	1	0	0
+"air"	"p__Myxococcota||c__UBA9042"	7693	18	1	0	1	1	0	0
+"air"	"p__Myxococcota||c__WYAZ01"	7693	18	4	0	1	1	0	0
+"air"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	18	1	0	1	1	0	0
+"air"	"p__Nitrospirota||c__Nitrospiria"	7693	18	55	0	1	1	0	0
+"air"	"p__Omnitrophota||c__Koll11"	7693	18	10	0	1	1	0	0
+"air"	"p__Omnitrophota||c__Omnitrophia"	7693	18	3	0	1	1	0	0
+"air"	"p__Patescibacteria||c__ABY1"	7693	18	7	0	1	1	0	0
+"air"	"p__Patescibacteria||c__Dojkabacteria"	7693	18	5	0	1	1	0	0
+"air"	"p__Patescibacteria||c__Doudnabacteria"	7693	18	1	0	1	1	0	0
+"air"	"p__Patescibacteria||c__Gracilibacteria"	7693	18	6	0	1	1	0	0
+"air"	"p__Patescibacteria||c__JAEDAM01"	7693	18	6	0	1	1	0	0
+"air"	"p__Patescibacteria||c__Microgenomatia"	7693	18	8	0	1	1	0	0
+"air"	"p__Patescibacteria||c__Paceibacteria"	7693	18	35	0	1	1	0	0
+"air"	"p__Patescibacteria||c__Saccharimonadia"	7693	18	38	0	1	1	0	0
+"air"	"p__Patescibacteria||c__UBA1384"	7693	18	2	0	1	1	0	0
+"air"	"p__Patescibacteria||c__WWE3"	7693	18	3	0	1	1	0	0
+"air"	"p__Planctomycetota||c__Brocadiia"	7693	18	3	0	1	1	0	0
+"air"	"p__Planctomycetota||c__GCA-2746535"	7693	18	1	0	1	1	0	0
+"air"	"p__Planctomycetota||c__Phycisphaerae"	7693	18	86	0	1	1	0	0
+"air"	"p__Planctomycetota||c__Planctomycetia"	7693	18	62	0	1	1	0	0
+"air"	"p__Planctomycetota||c__Uabimicrobiia"	7693	18	2	0	1	1	0	0
+"air"	"p__Planctomycetota||c__UBA1135"	7693	18	14	0	1	1	0	0
+"air"	"p__Planctomycetota||c__UBA8742"	7693	18	5	0	1	1	0	0
+"air"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	18	804	3	0.289019111140023	1	16.6666666666667	1.59473466003317
+"air"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	18	2008	3	0.886053029478156	1	16.6666666666667	0.638529216467464
+"air"	"p__Riflebacteria||c__Ozemobacteria"	7693	18	4	0	1	1	0	0
+"air"	"p__Spirochaetota||c__Leptospirae"	7693	18	19	0	1	1	0	0
+"air"	"p__Spirochaetota||c__Spirochaetia"	7693	18	38	0	1	1	0	0
+"air"	"p__Spirochaetota||c__UBA4802"	7693	18	3	0	1	1	0	0
+"air"	"p__Sumerlaeota||c__Sumerlaeia"	7693	18	2	0	1	1	0	0
+"air"	"p__Synergistota||c__Synergistia"	7693	18	5	0	1	1	0	0
+"air"	"p__Thermotogota||c__Thermotogae"	7693	18	3	0	1	1	0	0
+"air"	"p__UBA10199||c__UBA10199"	7693	18	2	0	1	1	0	0
+"air"	"p__UBP15||c__UBA6099"	7693	18	2	0	1	1	0	0
+"air"	"p__UBP6||c__UBA1177"	7693	18	2	0	1	1	0	0
+"air"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	18	12	0	1	1	0	0
+"air"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	18	11	0	1	1	0	0
+"air"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	18	100	0	1	1	0	0
+"air"	"p__Wallbacteria||c__UBA9980"	7693	18	1	0	1	1	0	0
+"air"	"p__WOR-3||c__WOR-3"	7693	18	1	0	1	1	0	0
+"air"	"p__Zixibacteria||c__MSB-5A5"	7693	18	3	0	1	1	0	0
+"biofilm"	"p__AABM5-125-24||c__RPQS01"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Acidobacteriota||c__Aminicenantia"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Acidobacteriota||c__Blastocatellia"	7693	260	65	0	1	1	0	0
+"biofilm"	"p__Acidobacteriota||c__Holophagae"	7693	260	3	0	1	1	0	0
+"biofilm"	"p__Acidobacteriota||c__Terriglobia"	7693	260	29	6	0.000346949239503365	0.0251010232405913	2.30769230769231	6.12175066312997
+"biofilm"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	260	19	0	1	1	0	0
+"biofilm"	"p__Acidobacteriota||c__UBA6911"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	260	21	0	1	1	0	0
+"biofilm"	"p__Actinomycetota||c__Acidimicrobiia"	7693	260	64	0	1	1	0	0
+"biofilm"	"p__Actinomycetota||c__Actinomycetia"	7693	260	711	8	0.999980049470402	1	3.07692307692308	0.332922211403224
+"biofilm"	"p__Actinomycetota||c__Coriobacteriia"	7693	260	16	0	1	1	0	0
+"biofilm"	"p__Actinomycetota||c__Rubrobacteria"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Actinomycetota||c__Thermoleophilia"	7693	260	20	0	1	1	0	0
+"biofilm"	"p__Armatimonadota||c__Abditibacteria"	7693	260	3	0	1	1	0	0
+"biofilm"	"p__Armatimonadota||c__Fimbriimonadia"	7693	260	20	0	1	1	0	0
+"biofilm"	"p__Armatimonadota||c__JAAZEB01"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Armatimonadota||c__UBA5377"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Armatimonadota||c__UBA5829"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Atribacterota||c__JS1"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bacillota_A||c__Clostridia"	7693	260	802	0	1	1	0	0
+"biofilm"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	260	4	0	1	1	0	0
+"biofilm"	"p__Bacillota_B||c__Desulfotomaculia"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bacillota_B||c__Moorellia"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Bacillota_B||c__Syntrophomonadia"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Bacillota_B||c__TC1"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bacillota_C||c__Negativicutes"	7693	260	56	0	1	1	0	0
+"biofilm"	"p__Bacillota_D||c__Dethiobacteria"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bacillota_E||c__DTU015"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bacillota_G||c__DTU084"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bacillota_G||c__UBA4882"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bacillota||c__Bacilli"	7693	260	456	0	1	1	0	0
+"biofilm"	"p__Bacteroidota||c__Bacteroidia"	7693	260	1239	36	0.864004308742309	1	13.8461538461538	0.859713168187744
+"biofilm"	"p__Bacteroidota||c__Chlorobia"	7693	260	7	0	1	1	0	0
+"biofilm"	"p__Bacteroidota||c__Ignavibacteria"	7693	260	33	0	1	1	0	0
+"biofilm"	"p__Bacteroidota||c__JABWAT01"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bacteroidota||c__Kapabacteria"	7693	260	20	0	1	1	0	0
+"biofilm"	"p__Bacteroidota||c__Rhodothermia"	7693	260	4	0	1	1	0	0
+"biofilm"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	260	17	0	1	1	0	0
+"biofilm"	"p__Bdellovibrionota||c__FAC87"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bdellovibrionota||c__Oligoflexia"	7693	260	5	0	1	1	0	0
+"biofilm"	"p__Bdellovibrionota||c__UBA1018"	7693	260	4	0	1	1	0	0
+"biofilm"	"p__Bdellovibrionota||c__UBA2361"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Caldisericota||c__Caldisericia"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Campylobacterota||c__Campylobacteria"	7693	260	21	0	1	1	0	0
+"biofilm"	"p__Chlamydiota||c__Chlamydiia"	7693	260	6	3	0.000707597069187161	0.0470976609250974	1.15384615384615	14.7942307692308
+"biofilm"	"p__Chloroflexota||c__Anaerolineae"	7693	260	154	0	1	1	0	0
+"biofilm"	"p__Chloroflexota||c__Chloroflexia"	7693	260	9	0	1	1	0	0
+"biofilm"	"p__Chloroflexota||c__Dehalococcoidia"	7693	260	15	1	0.403214313824784	1	0.384615384615385	1.9725641025641
+"biofilm"	"p__Chloroflexota||c__Limnocylindria"	7693	260	3	0	1	1	0	0
+"biofilm"	"p__Chloroflexota||c__UBA6077"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Cloacimonadota||c__Cloacimonadia"	7693	260	17	1	0.44295041154661	1	0.384615384615385	1.74049773755656
+"biofilm"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	260	54	0	1	1	0	0
+"biofilm"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	260	44	1	0.780651651923236	1	0.384615384615385	0.672465034965035
+"biofilm"	"p__Deinococcota||c__Deinococci"	7693	260	12	0	1	1	0	0
+"biofilm"	"p__Dependentiae||c__Babeliae"	7693	260	13	0	1	1	0	0
+"biofilm"	"p__Desulfobacterota_B||c__Binatia"	7693	260	3	0	1	1	0	0
+"biofilm"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	260	23	1	0.547026683325374	1	0.384615384615385	1.28645484949833
+"biofilm"	"p__Desulfobacterota||c__Desulfobaccia"	7693	260	4	0	1	1	0	0
+"biofilm"	"p__Desulfobacterota||c__Desulfobacteria"	7693	260	15	0	1	1	0	0
+"biofilm"	"p__Desulfobacterota||c__Desulfobulbia"	7693	260	4	0	1	1	0	0
+"biofilm"	"p__Desulfobacterota||c__Desulfomonilia"	7693	260	8	0	1	1	0	0
+"biofilm"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	260	27	1	0.605404551382048	1	0.384615384615385	1.09586894586895
+"biofilm"	"p__Desulfobacterota||c__Syntrophia"	7693	260	17	0	1	1	0	0
+"biofilm"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	260	4	0	1	1	0	0
+"biofilm"	"p__DUMJ01||c__DUMJ01"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	260	4	0	1	1	0	0
+"biofilm"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	260	9	0	1	1	0	0
+"biofilm"	"p__Elusimicrobiota||c__Endomicrobia"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Elusimicrobiota||c__UBA8919"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Eremiobacterota||c__Xenobia"	7693	260	8	0	1	1	0	0
+"biofilm"	"p__Fibrobacterota||c__Fibrobacteria"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Fusobacteriota||c__Fusobacteriia"	7693	260	12	0	1	1	0	0
+"biofilm"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	260	41	0	1	1	0	0
+"biofilm"	"p__Goldbacteria||c__PGYV01"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	260	3	0	1	1	0	0
+"biofilm"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	260	5	1	0.157980310253743	1	0.384615384615385	5.91769230769231
+"biofilm"	"p__KSB1||c__UBA2214"	7693	260	4	0	1	1	0	0
+"biofilm"	"p__Myxococcota_A||c__UBA9160"	7693	260	5	0	1	1	0	0
+"biofilm"	"p__Myxococcota||c__Bradymonadia"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Myxococcota||c__Myxococcia"	7693	260	17	0	1	1	0	0
+"biofilm"	"p__Myxococcota||c__Polyangia"	7693	260	82	0	1	1	0	0
+"biofilm"	"p__Myxococcota||c__UBA727"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Myxococcota||c__UBA796"	7693	260	8	0	1	1	0	0
+"biofilm"	"p__Myxococcota||c__UBA9042"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Myxococcota||c__WYAZ01"	7693	260	4	0	1	1	0	0
+"biofilm"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Nitrospirota||c__Nitrospiria"	7693	260	55	0	1	1	0	0
+"biofilm"	"p__Omnitrophota||c__Koll11"	7693	260	10	0	1	1	0	0
+"biofilm"	"p__Omnitrophota||c__Omnitrophia"	7693	260	3	0	1	1	0	0
+"biofilm"	"p__Patescibacteria||c__ABY1"	7693	260	7	0	1	1	0	0
+"biofilm"	"p__Patescibacteria||c__Dojkabacteria"	7693	260	5	0	1	1	0	0
+"biofilm"	"p__Patescibacteria||c__Doudnabacteria"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Patescibacteria||c__Gracilibacteria"	7693	260	6	0	1	1	0	0
+"biofilm"	"p__Patescibacteria||c__JAEDAM01"	7693	260	6	0	1	1	0	0
+"biofilm"	"p__Patescibacteria||c__Microgenomatia"	7693	260	8	0	1	1	0	0
+"biofilm"	"p__Patescibacteria||c__Paceibacteria"	7693	260	35	0	1	1	0	0
+"biofilm"	"p__Patescibacteria||c__Saccharimonadia"	7693	260	38	0	1	1	0	0
+"biofilm"	"p__Patescibacteria||c__UBA1384"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Patescibacteria||c__WWE3"	7693	260	3	0	1	1	0	0
+"biofilm"	"p__Planctomycetota||c__Brocadiia"	7693	260	3	0	1	1	0	0
+"biofilm"	"p__Planctomycetota||c__GCA-2746535"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Planctomycetota||c__Phycisphaerae"	7693	260	86	0	1	1	0	0
+"biofilm"	"p__Planctomycetota||c__Planctomycetia"	7693	260	62	1	0.882378606570276	1	0.384615384615385	0.477233250620347
+"biofilm"	"p__Planctomycetota||c__Uabimicrobiia"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Planctomycetota||c__UBA1135"	7693	260	14	0	1	1	0	0
+"biofilm"	"p__Planctomycetota||c__UBA8742"	7693	260	5	0	1	1	0	0
+"biofilm"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	260	804	130	7.27912317954323e-61	6.05623048537996e-58	50	4.7842039800995
+"biofilm"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	260	2008	67	0.573630549477872	1	25.7692307692308	0.98726440392277
+"biofilm"	"p__Riflebacteria||c__Ozemobacteria"	7693	260	4	0	1	1	0	0
+"biofilm"	"p__Spirochaetota||c__Leptospirae"	7693	260	19	0	1	1	0	0
+"biofilm"	"p__Spirochaetota||c__Spirochaetia"	7693	260	38	2	0.369547028494108	1	0.769230769230769	1.55728744939271
+"biofilm"	"p__Spirochaetota||c__UBA4802"	7693	260	3	0	1	1	0	0
+"biofilm"	"p__Sumerlaeota||c__Sumerlaeia"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Synergistota||c__Synergistia"	7693	260	5	0	1	1	0	0
+"biofilm"	"p__Thermotogota||c__Thermotogae"	7693	260	3	0	1	1	0	0
+"biofilm"	"p__UBA10199||c__UBA10199"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__UBP15||c__UBA6099"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__UBP6||c__UBA1177"	7693	260	2	0	1	1	0	0
+"biofilm"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	260	12	0	1	1	0	0
+"biofilm"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	260	11	0	1	1	0	0
+"biofilm"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	260	100	1	0.968596450820413	1	0.384615384615385	0.295884615384615
+"biofilm"	"p__Wallbacteria||c__UBA9980"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__WOR-3||c__WOR-3"	7693	260	1	0	1	1	0	0
+"biofilm"	"p__Zixibacteria||c__MSB-5A5"	7693	260	3	0	1	1	0	0
+"bioreactor"	"p__AABM5-125-24||c__RPQS01"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Acidobacteriota||c__Aminicenantia"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Acidobacteriota||c__Blastocatellia"	7693	227	65	6	0.0119655170728265	0.538124875923874	2.6431718061674	3.1282954930532
+"bioreactor"	"p__Acidobacteriota||c__Holophagae"	7693	227	3	0	1	1	0	0
+"bioreactor"	"p__Acidobacteriota||c__Terriglobia"	7693	227	29	1	0.581132448530196	1	0.440528634361233	1.1686161324624
+"bioreactor"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	227	19	0	1	1	0	0
+"bioreactor"	"p__Acidobacteriota||c__UBA6911"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	227	21	2	0.126273436775416	1	0.881057268722467	3.22760646108664
+"bioreactor"	"p__Actinomycetota||c__Acidimicrobiia"	7693	227	64	0	1	1	0	0
+"bioreactor"	"p__Actinomycetota||c__Actinomycetia"	7693	227	711	7	0.999939161585179	1	3.08370044052863	0.333655520238914
+"bioreactor"	"p__Actinomycetota||c__Coriobacteriia"	7693	227	16	1	0.381029719144409	1	0.440528634361233	2.11811674008811
+"bioreactor"	"p__Actinomycetota||c__Rubrobacteria"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Actinomycetota||c__Thermoleophilia"	7693	227	20	0	1	1	0	0
+"bioreactor"	"p__Armatimonadota||c__Abditibacteria"	7693	227	3	0	1	1	0	0
+"bioreactor"	"p__Armatimonadota||c__Fimbriimonadia"	7693	227	20	0	1	1	0	0
+"bioreactor"	"p__Armatimonadota||c__JAAZEB01"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Armatimonadota||c__UBA5377"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Armatimonadota||c__UBA5829"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Atribacterota||c__JS1"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bacillota_A||c__Clostridia"	7693	227	802	32	0.0463350411704634	1	14.0969162995595	1.35221417821086
+"bioreactor"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	227	4	0	1	1	0	0
+"bioreactor"	"p__Bacillota_B||c__Desulfotomaculia"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bacillota_B||c__Moorellia"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Bacillota_B||c__Syntrophomonadia"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Bacillota_B||c__TC1"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bacillota_C||c__Negativicutes"	7693	227	56	0	1	1	0	0
+"bioreactor"	"p__Bacillota_D||c__Dethiobacteria"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bacillota_E||c__DTU015"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bacillota_G||c__DTU084"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bacillota_G||c__UBA4882"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bacillota||c__Bacilli"	7693	227	456	17	0.189545213554976	1	7.48898678414097	1.26343805549115
+"bioreactor"	"p__Bacteroidota||c__Bacteroidia"	7693	227	1239	21	0.999142169929931	1	9.2511013215859	0.57440453968491
+"bioreactor"	"p__Bacteroidota||c__Chlorobia"	7693	227	7	0	1	1	0	0
+"bioreactor"	"p__Bacteroidota||c__Ignavibacteria"	7693	227	33	0	1	1	0	0
+"bioreactor"	"p__Bacteroidota||c__JABWAT01"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bacteroidota||c__Kapabacteria"	7693	227	20	0	1	1	0	0
+"bioreactor"	"p__Bacteroidota||c__Rhodothermia"	7693	227	4	0	1	1	0	0
+"bioreactor"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	227	17	0	1	1	0	0
+"bioreactor"	"p__Bdellovibrionota||c__FAC87"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bdellovibrionota||c__Oligoflexia"	7693	227	5	0	1	1	0	0
+"bioreactor"	"p__Bdellovibrionota||c__UBA1018"	7693	227	4	0	1	1	0	0
+"bioreactor"	"p__Bdellovibrionota||c__UBA2361"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Caldisericota||c__Caldisericia"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Campylobacterota||c__Campylobacteria"	7693	227	21	0	1	1	0	0
+"bioreactor"	"p__Chlamydiota||c__Chlamydiia"	7693	227	6	0	1	1	0	0
+"bioreactor"	"p__Chloroflexota||c__Anaerolineae"	7693	227	154	6	0.302568343634095	1	2.6431718061674	1.32038446135362
+"bioreactor"	"p__Chloroflexota||c__Chloroflexia"	7693	227	9	0	1	1	0	0
+"bioreactor"	"p__Chloroflexota||c__Dehalococcoidia"	7693	227	15	0	1	1	0	0
+"bioreactor"	"p__Chloroflexota||c__Limnocylindria"	7693	227	3	0	1	1	0	0
+"bioreactor"	"p__Chloroflexota||c__UBA6077"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Cloacimonadota||c__Cloacimonadia"	7693	227	17	1	0.399331953578982	1	0.440528634361233	1.99352163772998
+"bioreactor"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	227	54	0	1	1	0	0
+"bioreactor"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	227	44	0	1	1	0	0
+"bioreactor"	"p__Deinococcota||c__Deinococci"	7693	227	12	0	1	1	0	0
+"bioreactor"	"p__Dependentiae||c__Babeliae"	7693	227	13	0	1	1	0	0
+"bioreactor"	"p__Desulfobacterota_B||c__Binatia"	7693	227	3	0	1	1	0	0
+"bioreactor"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	227	23	0	1	1	0	0
+"bioreactor"	"p__Desulfobacterota||c__Desulfobaccia"	7693	227	4	0	1	1	0	0
+"bioreactor"	"p__Desulfobacterota||c__Desulfobacteria"	7693	227	15	0	1	1	0	0
+"bioreactor"	"p__Desulfobacterota||c__Desulfobulbia"	7693	227	4	0	1	1	0	0
+"bioreactor"	"p__Desulfobacterota||c__Desulfomonilia"	7693	227	8	0	1	1	0	0
+"bioreactor"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	227	27	0	1	1	0	0
+"bioreactor"	"p__Desulfobacterota||c__Syntrophia"	7693	227	17	2	0.0881939681912366	1	0.881057268722467	3.98704327545996
+"bioreactor"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	227	4	0	1	1	0	0
+"bioreactor"	"p__DUMJ01||c__DUMJ01"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	227	4	0	1	1	0	0
+"bioreactor"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	227	9	0	1	1	0	0
+"bioreactor"	"p__Elusimicrobiota||c__Endomicrobia"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Elusimicrobiota||c__UBA8919"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Eremiobacterota||c__Xenobia"	7693	227	8	3	0.0012722051593326	0.0814211301972865	1.3215859030837	12.7087004405286
+"bioreactor"	"p__Fibrobacterota||c__Fibrobacteria"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Fusobacteriota||c__Fusobacteriia"	7693	227	12	0	1	1	0	0
+"bioreactor"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	227	41	0	1	1	0	0
+"bioreactor"	"p__Goldbacteria||c__PGYV01"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	227	3	0	1	1	0	0
+"bioreactor"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	227	5	1	0.139117073673685	1	0.440528634361233	6.77797356828194
+"bioreactor"	"p__KSB1||c__UBA2214"	7693	227	4	0	1	1	0	0
+"bioreactor"	"p__Myxococcota_A||c__UBA9160"	7693	227	5	0	1	1	0	0
+"bioreactor"	"p__Myxococcota||c__Bradymonadia"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Myxococcota||c__Myxococcia"	7693	227	17	0	1	1	0	0
+"bioreactor"	"p__Myxococcota||c__Polyangia"	7693	227	82	0	1	1	0	0
+"bioreactor"	"p__Myxococcota||c__UBA727"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Myxococcota||c__UBA796"	7693	227	8	0	1	1	0	0
+"bioreactor"	"p__Myxococcota||c__UBA9042"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Myxococcota||c__WYAZ01"	7693	227	4	0	1	1	0	0
+"bioreactor"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Nitrospirota||c__Nitrospiria"	7693	227	55	5	0.0224953063249267	0.870516040108792	2.20264317180617	3.08089707649179
+"bioreactor"	"p__Omnitrophota||c__Koll11"	7693	227	10	0	1	1	0	0
+"bioreactor"	"p__Omnitrophota||c__Omnitrophia"	7693	227	3	0	1	1	0	0
+"bioreactor"	"p__Patescibacteria||c__ABY1"	7693	227	7	0	1	1	0	0
+"bioreactor"	"p__Patescibacteria||c__Dojkabacteria"	7693	227	5	0	1	1	0	0
+"bioreactor"	"p__Patescibacteria||c__Doudnabacteria"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Patescibacteria||c__Gracilibacteria"	7693	227	6	0	1	1	0	0
+"bioreactor"	"p__Patescibacteria||c__JAEDAM01"	7693	227	6	0	1	1	0	0
+"bioreactor"	"p__Patescibacteria||c__Microgenomatia"	7693	227	8	0	1	1	0	0
+"bioreactor"	"p__Patescibacteria||c__Paceibacteria"	7693	227	35	0	1	1	0	0
+"bioreactor"	"p__Patescibacteria||c__Saccharimonadia"	7693	227	38	0	1	1	0	0
+"bioreactor"	"p__Patescibacteria||c__UBA1384"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Patescibacteria||c__WWE3"	7693	227	3	0	1	1	0	0
+"bioreactor"	"p__Planctomycetota||c__Brocadiia"	7693	227	3	0	1	1	0	0
+"bioreactor"	"p__Planctomycetota||c__GCA-2746535"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Planctomycetota||c__Phycisphaerae"	7693	227	86	2	0.726663185898257	1	0.881057268722467	0.788136461428132
+"bioreactor"	"p__Planctomycetota||c__Planctomycetia"	7693	227	62	0	1	1	0	0
+"bioreactor"	"p__Planctomycetota||c__Uabimicrobiia"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Planctomycetota||c__UBA1135"	7693	227	14	0	1	1	0	0
+"bioreactor"	"p__Planctomycetota||c__UBA8742"	7693	227	5	2	0.00817334258545601	0.388584058919966	0.881057268722467	13.5559471365639
+"bioreactor"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	227	804	21	0.756874097462308	1	9.2511013215859	0.885183115260701
+"bioreactor"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	227	2008	90	4.14450834358446e-06	0.00038313677131803	39.647577092511	1.51896818014286
+"bioreactor"	"p__Riflebacteria||c__Ozemobacteria"	7693	227	4	0	1	1	0	0
+"bioreactor"	"p__Spirochaetota||c__Leptospirae"	7693	227	19	0	1	1	0	0
+"bioreactor"	"p__Spirochaetota||c__Spirochaetia"	7693	227	38	4	0.0248588092574601	0.940114968282128	1.76211453744493	3.56735450962207
+"bioreactor"	"p__Spirochaetota||c__UBA4802"	7693	227	3	0	1	1	0	0
+"bioreactor"	"p__Sumerlaeota||c__Sumerlaeia"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Synergistota||c__Synergistia"	7693	227	5	0	1	1	0	0
+"bioreactor"	"p__Thermotogota||c__Thermotogae"	7693	227	3	0	1	1	0	0
+"bioreactor"	"p__UBA10199||c__UBA10199"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__UBP15||c__UBA6099"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__UBP6||c__UBA1177"	7693	227	2	0	1	1	0	0
+"bioreactor"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	227	12	0	1	1	0	0
+"bioreactor"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	227	11	0	1	1	0	0
+"bioreactor"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	227	100	1	0.950948322331775	1	0.440528634361233	0.338898678414097
+"bioreactor"	"p__Wallbacteria||c__UBA9980"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__WOR-3||c__WOR-3"	7693	227	1	0	1	1	0	0
+"bioreactor"	"p__Zixibacteria||c__MSB-5A5"	7693	227	3	0	1	1	0	0
+"coast"	"p__AABM5-125-24||c__RPQS01"	7693	36	1	0	1	1	0	0
+"coast"	"p__Acidobacteriota||c__Aminicenantia"	7693	36	2	0	1	1	0	0
+"coast"	"p__Acidobacteriota||c__Blastocatellia"	7693	36	65	0	1	1	0	0
+"coast"	"p__Acidobacteriota||c__Holophagae"	7693	36	3	0	1	1	0	0
+"coast"	"p__Acidobacteriota||c__Terriglobia"	7693	36	29	0	1	1	0	0
+"coast"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	36	19	0	1	1	0	0
+"coast"	"p__Acidobacteriota||c__UBA6911"	7693	36	2	0	1	1	0	0
+"coast"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	36	21	0	1	1	0	0
+"coast"	"p__Actinomycetota||c__Acidimicrobiia"	7693	36	64	0	1	1	0	0
+"coast"	"p__Actinomycetota||c__Actinomycetia"	7693	36	711	5	0.235747909489879	1	13.8888888888889	1.50277387091733
+"coast"	"p__Actinomycetota||c__Coriobacteriia"	7693	36	16	0	1	1	0	0
+"coast"	"p__Actinomycetota||c__Rubrobacteria"	7693	36	2	0	1	1	0	0
+"coast"	"p__Actinomycetota||c__Thermoleophilia"	7693	36	20	0	1	1	0	0
+"coast"	"p__Armatimonadota||c__Abditibacteria"	7693	36	3	0	1	1	0	0
+"coast"	"p__Armatimonadota||c__Fimbriimonadia"	7693	36	20	0	1	1	0	0
+"coast"	"p__Armatimonadota||c__JAAZEB01"	7693	36	1	0	1	1	0	0
+"coast"	"p__Armatimonadota||c__UBA5377"	7693	36	1	0	1	1	0	0
+"coast"	"p__Armatimonadota||c__UBA5829"	7693	36	2	0	1	1	0	0
+"coast"	"p__Atribacterota||c__JS1"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bacillota_A||c__Clostridia"	7693	36	802	0	1	1	0	0
+"coast"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	36	4	0	1	1	0	0
+"coast"	"p__Bacillota_B||c__Desulfotomaculia"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bacillota_B||c__Moorellia"	7693	36	2	0	1	1	0	0
+"coast"	"p__Bacillota_B||c__Syntrophomonadia"	7693	36	2	0	1	1	0	0
+"coast"	"p__Bacillota_B||c__TC1"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bacillota_C||c__Negativicutes"	7693	36	56	0	1	1	0	0
+"coast"	"p__Bacillota_D||c__Dethiobacteria"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bacillota_E||c__DTU015"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bacillota_G||c__DTU084"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bacillota_G||c__UBA4882"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bacillota||c__Bacilli"	7693	36	456	1	0.889740976127786	1	2.77777777777778	0.468628167641326
+"coast"	"p__Bacteroidota||c__Bacteroidia"	7693	36	1239	2	0.985944571729036	1	5.55555555555556	0.344946641556811
+"coast"	"p__Bacteroidota||c__Chlorobia"	7693	36	7	0	1	1	0	0
+"coast"	"p__Bacteroidota||c__Ignavibacteria"	7693	36	33	0	1	1	0	0
+"coast"	"p__Bacteroidota||c__JABWAT01"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bacteroidota||c__Kapabacteria"	7693	36	20	1	0.0896512968153882	1	2.77777777777778	10.6847222222222
+"coast"	"p__Bacteroidota||c__Rhodothermia"	7693	36	4	0	1	1	0	0
+"coast"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	36	2	0	1	1	0	0
+"coast"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	36	17	0	1	1	0	0
+"coast"	"p__Bdellovibrionota||c__FAC87"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bdellovibrionota||c__Oligoflexia"	7693	36	5	0	1	1	0	0
+"coast"	"p__Bdellovibrionota||c__UBA1018"	7693	36	4	0	1	1	0	0
+"coast"	"p__Bdellovibrionota||c__UBA2361"	7693	36	1	0	1	1	0	0
+"coast"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	36	1	0	1	1	0	0
+"coast"	"p__Caldisericota||c__Caldisericia"	7693	36	2	0	1	1	0	0
+"coast"	"p__Campylobacterota||c__Campylobacteria"	7693	36	21	0	1	1	0	0
+"coast"	"p__Chlamydiota||c__Chlamydiia"	7693	36	6	0	1	1	0	0
+"coast"	"p__Chloroflexota||c__Anaerolineae"	7693	36	154	0	1	1	0	0
+"coast"	"p__Chloroflexota||c__Chloroflexia"	7693	36	9	0	1	1	0	0
+"coast"	"p__Chloroflexota||c__Dehalococcoidia"	7693	36	15	0	1	1	0	0
+"coast"	"p__Chloroflexota||c__Limnocylindria"	7693	36	3	0	1	1	0	0
+"coast"	"p__Chloroflexota||c__UBA6077"	7693	36	1	0	1	1	0	0
+"coast"	"p__Cloacimonadota||c__Cloacimonadia"	7693	36	17	0	1	1	0	0
+"coast"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	36	54	1	0.224439285380593	1	2.77777777777778	3.95730452674897
+"coast"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	36	44	0	1	1	0	0
+"coast"	"p__Deinococcota||c__Deinococci"	7693	36	12	0	1	1	0	0
+"coast"	"p__Dependentiae||c__Babeliae"	7693	36	13	1	0.0592003106647367	1	2.77777777777778	16.4380341880342
+"coast"	"p__Desulfobacterota_B||c__Binatia"	7693	36	3	0	1	1	0	0
+"coast"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	36	23	1	0.102406385195735	1	2.77777777777778	9.29106280193237
+"coast"	"p__Desulfobacterota||c__Desulfobaccia"	7693	36	4	0	1	1	0	0
+"coast"	"p__Desulfobacterota||c__Desulfobacteria"	7693	36	15	0	1	1	0	0
+"coast"	"p__Desulfobacterota||c__Desulfobulbia"	7693	36	4	0	1	1	0	0
+"coast"	"p__Desulfobacterota||c__Desulfomonilia"	7693	36	8	0	1	1	0	0
+"coast"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	36	27	0	1	1	0	0
+"coast"	"p__Desulfobacterota||c__Syntrophia"	7693	36	17	0	1	1	0	0
+"coast"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	36	4	0	1	1	0	0
+"coast"	"p__DUMJ01||c__DUMJ01"	7693	36	1	0	1	1	0	0
+"coast"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	36	4	0	1	1	0	0
+"coast"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	36	9	0	1	1	0	0
+"coast"	"p__Elusimicrobiota||c__Endomicrobia"	7693	36	1	0	1	1	0	0
+"coast"	"p__Elusimicrobiota||c__UBA8919"	7693	36	1	0	1	1	0	0
+"coast"	"p__Eremiobacterota||c__Xenobia"	7693	36	8	0	1	1	0	0
+"coast"	"p__Fibrobacterota||c__Fibrobacteria"	7693	36	1	0	1	1	0	0
+"coast"	"p__Fusobacteriota||c__Fusobacteriia"	7693	36	12	0	1	1	0	0
+"coast"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	36	41	0	1	1	0	0
+"coast"	"p__Goldbacteria||c__PGYV01"	7693	36	1	0	1	1	0	0
+"coast"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	36	3	0	1	1	0	0
+"coast"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	36	5	0	1	1	0	0
+"coast"	"p__KSB1||c__UBA2214"	7693	36	4	0	1	1	0	0
+"coast"	"p__Myxococcota_A||c__UBA9160"	7693	36	5	0	1	1	0	0
+"coast"	"p__Myxococcota||c__Bradymonadia"	7693	36	2	0	1	1	0	0
+"coast"	"p__Myxococcota||c__Myxococcia"	7693	36	17	0	1	1	0	0
+"coast"	"p__Myxococcota||c__Polyangia"	7693	36	82	0	1	1	0	0
+"coast"	"p__Myxococcota||c__UBA727"	7693	36	2	0	1	1	0	0
+"coast"	"p__Myxococcota||c__UBA796"	7693	36	8	0	1	1	0	0
+"coast"	"p__Myxococcota||c__UBA9042"	7693	36	1	0	1	1	0	0
+"coast"	"p__Myxococcota||c__WYAZ01"	7693	36	4	0	1	1	0	0
+"coast"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	36	1	0	1	1	0	0
+"coast"	"p__Nitrospirota||c__Nitrospiria"	7693	36	55	0	1	1	0	0
+"coast"	"p__Omnitrophota||c__Koll11"	7693	36	10	0	1	1	0	0
+"coast"	"p__Omnitrophota||c__Omnitrophia"	7693	36	3	0	1	1	0	0
+"coast"	"p__Patescibacteria||c__ABY1"	7693	36	7	0	1	1	0	0
+"coast"	"p__Patescibacteria||c__Dojkabacteria"	7693	36	5	0	1	1	0	0
+"coast"	"p__Patescibacteria||c__Doudnabacteria"	7693	36	1	0	1	1	0	0
+"coast"	"p__Patescibacteria||c__Gracilibacteria"	7693	36	6	0	1	1	0	0
+"coast"	"p__Patescibacteria||c__JAEDAM01"	7693	36	6	0	1	1	0	0
+"coast"	"p__Patescibacteria||c__Microgenomatia"	7693	36	8	0	1	1	0	0
+"coast"	"p__Patescibacteria||c__Paceibacteria"	7693	36	35	0	1	1	0	0
+"coast"	"p__Patescibacteria||c__Saccharimonadia"	7693	36	38	2	0.0134669264202837	0.574588860598772	5.55555555555556	11.2470760233918
+"coast"	"p__Patescibacteria||c__UBA1384"	7693	36	2	0	1	1	0	0
+"coast"	"p__Patescibacteria||c__WWE3"	7693	36	3	0	1	1	0	0
+"coast"	"p__Planctomycetota||c__Brocadiia"	7693	36	3	0	1	1	0	0
+"coast"	"p__Planctomycetota||c__GCA-2746535"	7693	36	1	0	1	1	0	0
+"coast"	"p__Planctomycetota||c__Phycisphaerae"	7693	36	86	0	1	1	0	0
+"coast"	"p__Planctomycetota||c__Planctomycetia"	7693	36	62	0	1	1	0	0
+"coast"	"p__Planctomycetota||c__Uabimicrobiia"	7693	36	2	0	1	1	0	0
+"coast"	"p__Planctomycetota||c__UBA1135"	7693	36	14	0	1	1	0	0
+"coast"	"p__Planctomycetota||c__UBA8742"	7693	36	5	0	1	1	0	0
+"coast"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	36	804	1	0.981378616429978	1	2.77777777777778	0.265789110005528
+"coast"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	36	2008	21	4.18459449814641e-05	0.00331579297376935	58.3333333333333	2.23485225763612
+"coast"	"p__Riflebacteria||c__Ozemobacteria"	7693	36	4	0	1	1	0	0
+"coast"	"p__Spirochaetota||c__Leptospirae"	7693	36	19	0	1	1	0	0
+"coast"	"p__Spirochaetota||c__Spirochaetia"	7693	36	38	0	1	1	0	0
+"coast"	"p__Spirochaetota||c__UBA4802"	7693	36	3	0	1	1	0	0
+"coast"	"p__Sumerlaeota||c__Sumerlaeia"	7693	36	2	0	1	1	0	0
+"coast"	"p__Synergistota||c__Synergistia"	7693	36	5	0	1	1	0	0
+"coast"	"p__Thermotogota||c__Thermotogae"	7693	36	3	0	1	1	0	0
+"coast"	"p__UBA10199||c__UBA10199"	7693	36	2	0	1	1	0	0
+"coast"	"p__UBP15||c__UBA6099"	7693	36	2	0	1	1	0	0
+"coast"	"p__UBP6||c__UBA1177"	7693	36	2	0	1	1	0	0
+"coast"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	36	12	0	1	1	0	0
+"coast"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	36	11	0	1	1	0	0
+"coast"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	36	100	0	1	1	0	0
+"coast"	"p__Wallbacteria||c__UBA9980"	7693	36	1	0	1	1	0	0
+"coast"	"p__WOR-3||c__WOR-3"	7693	36	1	0	1	1	0	0
+"coast"	"p__Zixibacteria||c__MSB-5A5"	7693	36	3	0	1	1	0	0
+"Fresh water"	"p__AABM5-125-24||c__RPQS01"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Acidobacteriota||c__Aminicenantia"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Acidobacteriota||c__Blastocatellia"	7693	326	65	0	1	1	0	0
+"Fresh water"	"p__Acidobacteriota||c__Holophagae"	7693	326	3	0	1	1	0	0
+"Fresh water"	"p__Acidobacteriota||c__Terriglobia"	7693	326	29	1	0.715791949555445	1	0.306748466257669	0.813729638248361
+"Fresh water"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	326	19	0	1	1	0	0
+"Fresh water"	"p__Acidobacteriota||c__UBA6911"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	326	21	0	1	1	0	0
+"Fresh water"	"p__Actinomycetota||c__Acidimicrobiia"	7693	326	64	1	0.938139809674041	1	0.306748466257669	0.368721242331288
+"Fresh water"	"p__Actinomycetota||c__Actinomycetia"	7693	326	711	33	0.314836204009621	1	10.1226993865031	1.09527322616551
+"Fresh water"	"p__Actinomycetota||c__Coriobacteriia"	7693	326	16	0	1	1	0	0
+"Fresh water"	"p__Actinomycetota||c__Rubrobacteria"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Actinomycetota||c__Thermoleophilia"	7693	326	20	1	0.579831701778637	1	0.306748466257669	1.17990797546012
+"Fresh water"	"p__Armatimonadota||c__Abditibacteria"	7693	326	3	0	1	1	0	0
+"Fresh water"	"p__Armatimonadota||c__Fimbriimonadia"	7693	326	20	0	1	1	0	0
+"Fresh water"	"p__Armatimonadota||c__JAAZEB01"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Armatimonadota||c__UBA5377"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Armatimonadota||c__UBA5829"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Atribacterota||c__JS1"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bacillota_A||c__Clostridia"	7693	326	802	6	0.99999999989686	1	1.84049079754601	0.176544834233435
+"Fresh water"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	326	4	0	1	1	0	0
+"Fresh water"	"p__Bacillota_B||c__Desulfotomaculia"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bacillota_B||c__Moorellia"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Bacillota_B||c__Syntrophomonadia"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Bacillota_B||c__TC1"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bacillota_C||c__Negativicutes"	7693	326	56	0	1	1	0	0
+"Fresh water"	"p__Bacillota_D||c__Dethiobacteria"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bacillota_E||c__DTU015"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bacillota_G||c__DTU084"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bacillota_G||c__UBA4882"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bacillota||c__Bacilli"	7693	326	456	2	0.999999967856232	1	0.613496932515337	0.103500699601765
+"Fresh water"	"p__Bacteroidota||c__Bacteroidia"	7693	326	1239	59	0.177277249031896	1	18.0981595092025	1.12372188139059
+"Fresh water"	"p__Bacteroidota||c__Chlorobia"	7693	326	7	0	1	1	0	0
+"Fresh water"	"p__Bacteroidota||c__Ignavibacteria"	7693	326	33	0	1	1	0	0
+"Fresh water"	"p__Bacteroidota||c__JABWAT01"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bacteroidota||c__Kapabacteria"	7693	326	20	1	0.579831701778637	1	0.306748466257669	1.17990797546012
+"Fresh water"	"p__Bacteroidota||c__Rhodothermia"	7693	326	4	0	1	1	0	0
+"Fresh water"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	326	17	1	0.521398899740271	1	0.306748466257669	1.38812702995309
+"Fresh water"	"p__Bdellovibrionota||c__FAC87"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bdellovibrionota||c__Oligoflexia"	7693	326	5	0	1	1	0	0
+"Fresh water"	"p__Bdellovibrionota||c__UBA1018"	7693	326	4	0	1	1	0	0
+"Fresh water"	"p__Bdellovibrionota||c__UBA2361"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Caldisericota||c__Caldisericia"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Campylobacterota||c__Campylobacteria"	7693	326	21	3	0.0569914881494367	1	0.920245398773006	3.37116564417178
+"Fresh water"	"p__Chlamydiota||c__Chlamydiia"	7693	326	6	0	1	1	0	0
+"Fresh water"	"p__Chloroflexota||c__Anaerolineae"	7693	326	154	1	0.998813730165729	1	0.306748466257669	0.153234802007808
+"Fresh water"	"p__Chloroflexota||c__Chloroflexia"	7693	326	9	0	1	1	0	0
+"Fresh water"	"p__Chloroflexota||c__Dehalococcoidia"	7693	326	15	0	1	1	0	0
+"Fresh water"	"p__Chloroflexota||c__Limnocylindria"	7693	326	3	0	1	1	0	0
+"Fresh water"	"p__Chloroflexota||c__UBA6077"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Cloacimonadota||c__Cloacimonadia"	7693	326	17	0	1	1	0	0
+"Fresh water"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	326	54	1	0.904294970545619	1	0.306748466257669	0.43700295387412
+"Fresh water"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	326	44	0	1	1	0	0
+"Fresh water"	"p__Deinococcota||c__Deinococci"	7693	326	12	0	1	1	0	0
+"Fresh water"	"p__Dependentiae||c__Babeliae"	7693	326	13	1	0.430702710532536	1	0.306748466257669	1.81524303916942
+"Fresh water"	"p__Desulfobacterota_B||c__Binatia"	7693	326	3	0	1	1	0	0
+"Fresh water"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	326	23	0	1	1	0	0
+"Fresh water"	"p__Desulfobacterota||c__Desulfobaccia"	7693	326	4	0	1	1	0	0
+"Fresh water"	"p__Desulfobacterota||c__Desulfobacteria"	7693	326	15	0	1	1	0	0
+"Fresh water"	"p__Desulfobacterota||c__Desulfobulbia"	7693	326	4	0	1	1	0	0
+"Fresh water"	"p__Desulfobacterota||c__Desulfomonilia"	7693	326	8	1	0.292885887190948	1	0.306748466257669	2.94976993865031
+"Fresh water"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	326	27	0	1	1	0	0
+"Fresh water"	"p__Desulfobacterota||c__Syntrophia"	7693	326	17	1	0.521398899740271	1	0.306748466257669	1.38812702995309
+"Fresh water"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	326	4	0	1	1	0	0
+"Fresh water"	"p__DUMJ01||c__DUMJ01"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	326	4	0	1	1	0	0
+"Fresh water"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	326	9	0	1	1	0	0
+"Fresh water"	"p__Elusimicrobiota||c__Endomicrobia"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Elusimicrobiota||c__UBA8919"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Eremiobacterota||c__Xenobia"	7693	326	8	0	1	1	0	0
+"Fresh water"	"p__Fibrobacterota||c__Fibrobacteria"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Fusobacteriota||c__Fusobacteriia"	7693	326	12	3	0.0124712323823342	0.546108702215899	0.920245398773006	5.89953987730061
+"Fresh water"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	326	41	1	0.831369321697077	1	0.306748466257669	0.575564866078109
+"Fresh water"	"p__Goldbacteria||c__PGYV01"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	326	3	0	1	1	0	0
+"Fresh water"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	326	5	2	0.0164431016512636	0.684033028692567	0.613496932515337	9.43926380368098
+"Fresh water"	"p__KSB1||c__UBA2214"	7693	326	4	0	1	1	0	0
+"Fresh water"	"p__Myxococcota_A||c__UBA9160"	7693	326	5	0	1	1	0	0
+"Fresh water"	"p__Myxococcota||c__Bradymonadia"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Myxococcota||c__Myxococcia"	7693	326	17	0	1	1	0	0
+"Fresh water"	"p__Myxococcota||c__Polyangia"	7693	326	82	0	1	1	0	0
+"Fresh water"	"p__Myxococcota||c__UBA727"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Myxococcota||c__UBA796"	7693	326	8	0	1	1	0	0
+"Fresh water"	"p__Myxococcota||c__UBA9042"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Myxococcota||c__WYAZ01"	7693	326	4	0	1	1	0	0
+"Fresh water"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Nitrospirota||c__Nitrospiria"	7693	326	55	5	0.0823064619629327	1	1.53374233128834	2.14528722810931
+"Fresh water"	"p__Omnitrophota||c__Koll11"	7693	326	10	1	0.351609170906658	1	0.306748466257669	2.35981595092025
+"Fresh water"	"p__Omnitrophota||c__Omnitrophia"	7693	326	3	0	1	1	0	0
+"Fresh water"	"p__Patescibacteria||c__ABY1"	7693	326	7	0	1	1	0	0
+"Fresh water"	"p__Patescibacteria||c__Dojkabacteria"	7693	326	5	0	1	1	0	0
+"Fresh water"	"p__Patescibacteria||c__Doudnabacteria"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Patescibacteria||c__Gracilibacteria"	7693	326	6	0	1	1	0	0
+"Fresh water"	"p__Patescibacteria||c__JAEDAM01"	7693	326	6	0	1	1	0	0
+"Fresh water"	"p__Patescibacteria||c__Microgenomatia"	7693	326	8	0	1	1	0	0
+"Fresh water"	"p__Patescibacteria||c__Paceibacteria"	7693	326	35	2	0.440385082405199	1	0.613496932515337	1.34846625766871
+"Fresh water"	"p__Patescibacteria||c__Saccharimonadia"	7693	326	38	0	1	1	0	0
+"Fresh water"	"p__Patescibacteria||c__UBA1384"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Patescibacteria||c__WWE3"	7693	326	3	0	1	1	0	0
+"Fresh water"	"p__Planctomycetota||c__Brocadiia"	7693	326	3	0	1	1	0	0
+"Fresh water"	"p__Planctomycetota||c__GCA-2746535"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Planctomycetota||c__Phycisphaerae"	7693	326	86	0	1	1	0	0
+"Fresh water"	"p__Planctomycetota||c__Planctomycetia"	7693	326	62	0	1	1	0	0
+"Fresh water"	"p__Planctomycetota||c__Uabimicrobiia"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Planctomycetota||c__UBA1135"	7693	326	14	0	1	1	0	0
+"Fresh water"	"p__Planctomycetota||c__UBA8742"	7693	326	5	0	1	1	0	0
+"Fresh water"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	326	804	27	0.923000315226077	1	8.28220858895705	0.792475505906053
+"Fresh water"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	326	2008	166	1.19418071774511e-22	4.96779178581964e-20	50.920245398773	1.95084386380857
+"Fresh water"	"p__Riflebacteria||c__Ozemobacteria"	7693	326	4	0	1	1	0	0
+"Fresh water"	"p__Spirochaetota||c__Leptospirae"	7693	326	19	0	1	1	0	0
+"Fresh water"	"p__Spirochaetota||c__Spirochaetia"	7693	326	38	0	1	1	0	0
+"Fresh water"	"p__Spirochaetota||c__UBA4802"	7693	326	3	0	1	1	0	0
+"Fresh water"	"p__Sumerlaeota||c__Sumerlaeia"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Synergistota||c__Synergistia"	7693	326	5	0	1	1	0	0
+"Fresh water"	"p__Thermotogota||c__Thermotogae"	7693	326	3	0	1	1	0	0
+"Fresh water"	"p__UBA10199||c__UBA10199"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__UBP15||c__UBA6099"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__UBP6||c__UBA1177"	7693	326	2	0	1	1	0	0
+"Fresh water"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	326	12	0	1	1	0	0
+"Fresh water"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	326	11	0	1	1	0	0
+"Fresh water"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	326	100	6	0.249366715892162	1	1.84049079754601	1.41588957055215
+"Fresh water"	"p__Wallbacteria||c__UBA9980"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__WOR-3||c__WOR-3"	7693	326	1	0	1	1	0	0
+"Fresh water"	"p__Zixibacteria||c__MSB-5A5"	7693	326	3	0	1	1	0	0
+"hospital"	"p__AABM5-125-24||c__RPQS01"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Acidobacteriota||c__Aminicenantia"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Acidobacteriota||c__Blastocatellia"	7693	334	65	0	1	1	0	0
+"hospital"	"p__Acidobacteriota||c__Holophagae"	7693	334	3	0	1	1	0	0
+"hospital"	"p__Acidobacteriota||c__Terriglobia"	7693	334	29	0	1	1	0	0
+"hospital"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	334	19	0	1	1	0	0
+"hospital"	"p__Acidobacteriota||c__UBA6911"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	334	21	0	1	1	0	0
+"hospital"	"p__Actinomycetota||c__Acidimicrobiia"	7693	334	64	0	1	1	0	0
+"hospital"	"p__Actinomycetota||c__Actinomycetia"	7693	334	711	68	1.69902123383186e-10	2.82717133309621e-08	20.3592814371258	2.20286852455427
+"hospital"	"p__Actinomycetota||c__Coriobacteriia"	7693	334	16	0	1	1	0	0
+"hospital"	"p__Actinomycetota||c__Rubrobacteria"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Actinomycetota||c__Thermoleophilia"	7693	334	20	0	1	1	0	0
+"hospital"	"p__Armatimonadota||c__Abditibacteria"	7693	334	3	0	1	1	0	0
+"hospital"	"p__Armatimonadota||c__Fimbriimonadia"	7693	334	20	0	1	1	0	0
+"hospital"	"p__Armatimonadota||c__JAAZEB01"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Armatimonadota||c__UBA5377"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Armatimonadota||c__UBA5829"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Atribacterota||c__JS1"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bacillota_A||c__Clostridia"	7693	334	802	23	0.990989270224177	1	6.88622754491018	0.660545492556035
+"hospital"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	334	4	0	1	1	0	0
+"hospital"	"p__Bacillota_B||c__Desulfotomaculia"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bacillota_B||c__Moorellia"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Bacillota_B||c__Syntrophomonadia"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Bacillota_B||c__TC1"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bacillota_C||c__Negativicutes"	7693	334	56	2	0.706185783525447	1	0.598802395209581	0.822604790419162
+"hospital"	"p__Bacillota_D||c__Dethiobacteria"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bacillota_E||c__DTU015"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bacillota_G||c__DTU084"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bacillota_G||c__UBA4882"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bacillota||c__Bacilli"	7693	334	456	6	0.999954738365239	1	1.79640718562874	0.303064922786007
+"hospital"	"p__Bacteroidota||c__Bacteroidia"	7693	334	1239	47	0.867405047613987	1	14.0718562874251	0.873727122027132
+"hospital"	"p__Bacteroidota||c__Chlorobia"	7693	334	7	0	1	1	0	0
+"hospital"	"p__Bacteroidota||c__Ignavibacteria"	7693	334	33	0	1	1	0	0
+"hospital"	"p__Bacteroidota||c__JABWAT01"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bacteroidota||c__Kapabacteria"	7693	334	20	0	1	1	0	0
+"hospital"	"p__Bacteroidota||c__Rhodothermia"	7693	334	4	0	1	1	0	0
+"hospital"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	334	17	0	1	1	0	0
+"hospital"	"p__Bdellovibrionota||c__FAC87"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bdellovibrionota||c__Oligoflexia"	7693	334	5	0	1	1	0	0
+"hospital"	"p__Bdellovibrionota||c__UBA1018"	7693	334	4	0	1	1	0	0
+"hospital"	"p__Bdellovibrionota||c__UBA2361"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Caldisericota||c__Caldisericia"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Campylobacterota||c__Campylobacteria"	7693	334	21	4	0.0116209386208137	0.537145607362057	1.19760479041916	4.3872255489022
+"hospital"	"p__Chlamydiota||c__Chlamydiia"	7693	334	6	0	1	1	0	0
+"hospital"	"p__Chloroflexota||c__Anaerolineae"	7693	334	154	0	1	1	0	0
+"hospital"	"p__Chloroflexota||c__Chloroflexia"	7693	334	9	0	1	1	0	0
+"hospital"	"p__Chloroflexota||c__Dehalococcoidia"	7693	334	15	0	1	1	0	0
+"hospital"	"p__Chloroflexota||c__Limnocylindria"	7693	334	3	0	1	1	0	0
+"hospital"	"p__Chloroflexota||c__UBA6077"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Cloacimonadota||c__Cloacimonadia"	7693	334	17	0	1	1	0	0
+"hospital"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	334	54	1	0.909767748733976	1	0.29940119760479	0.42653581725438
+"hospital"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	334	44	0	1	1	0	0
+"hospital"	"p__Deinococcota||c__Deinococci"	7693	334	12	0	1	1	0	0
+"hospital"	"p__Dependentiae||c__Babeliae"	7693	334	13	0	1	1	0	0
+"hospital"	"p__Desulfobacterota_B||c__Binatia"	7693	334	3	0	1	1	0	0
+"hospital"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	334	23	0	1	1	0	0
+"hospital"	"p__Desulfobacterota||c__Desulfobaccia"	7693	334	4	0	1	1	0	0
+"hospital"	"p__Desulfobacterota||c__Desulfobacteria"	7693	334	15	0	1	1	0	0
+"hospital"	"p__Desulfobacterota||c__Desulfobulbia"	7693	334	4	0	1	1	0	0
+"hospital"	"p__Desulfobacterota||c__Desulfomonilia"	7693	334	8	0	1	1	0	0
+"hospital"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	334	27	2	0.328750337870809	1	0.598802395209581	1.70614326901752
+"hospital"	"p__Desulfobacterota||c__Syntrophia"	7693	334	17	0	1	1	0	0
+"hospital"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	334	4	0	1	1	0	0
+"hospital"	"p__DUMJ01||c__DUMJ01"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	334	4	0	1	1	0	0
+"hospital"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	334	9	0	1	1	0	0
+"hospital"	"p__Elusimicrobiota||c__Endomicrobia"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Elusimicrobiota||c__UBA8919"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Eremiobacterota||c__Xenobia"	7693	334	8	0	1	1	0	0
+"hospital"	"p__Fibrobacterota||c__Fibrobacteria"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Fusobacteriota||c__Fusobacteriia"	7693	334	12	0	1	1	0	0
+"hospital"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	334	41	0	1	1	0	0
+"hospital"	"p__Goldbacteria||c__PGYV01"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	334	3	0	1	1	0	0
+"hospital"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	334	5	1	0.199078927900192	1	0.29940119760479	4.60658682634731
+"hospital"	"p__KSB1||c__UBA2214"	7693	334	4	0	1	1	0	0
+"hospital"	"p__Myxococcota_A||c__UBA9160"	7693	334	5	0	1	1	0	0
+"hospital"	"p__Myxococcota||c__Bradymonadia"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Myxococcota||c__Myxococcia"	7693	334	17	0	1	1	0	0
+"hospital"	"p__Myxococcota||c__Polyangia"	7693	334	82	0	1	1	0	0
+"hospital"	"p__Myxococcota||c__UBA727"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Myxococcota||c__UBA796"	7693	334	8	0	1	1	0	0
+"hospital"	"p__Myxococcota||c__UBA9042"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Myxococcota||c__WYAZ01"	7693	334	4	0	1	1	0	0
+"hospital"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Nitrospirota||c__Nitrospiria"	7693	334	55	0	1	1	0	0
+"hospital"	"p__Omnitrophota||c__Koll11"	7693	334	10	0	1	1	0	0
+"hospital"	"p__Omnitrophota||c__Omnitrophia"	7693	334	3	0	1	1	0	0
+"hospital"	"p__Patescibacteria||c__ABY1"	7693	334	7	0	1	1	0	0
+"hospital"	"p__Patescibacteria||c__Dojkabacteria"	7693	334	5	0	1	1	0	0
+"hospital"	"p__Patescibacteria||c__Doudnabacteria"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Patescibacteria||c__Gracilibacteria"	7693	334	6	0	1	1	0	0
+"hospital"	"p__Patescibacteria||c__JAEDAM01"	7693	334	6	0	1	1	0	0
+"hospital"	"p__Patescibacteria||c__Microgenomatia"	7693	334	8	0	1	1	0	0
+"hospital"	"p__Patescibacteria||c__Paceibacteria"	7693	334	35	0	1	1	0	0
+"hospital"	"p__Patescibacteria||c__Saccharimonadia"	7693	334	38	1	0.815638840948051	1	0.29940119760479	0.606129845572014
+"hospital"	"p__Patescibacteria||c__UBA1384"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Patescibacteria||c__WWE3"	7693	334	3	0	1	1	0	0
+"hospital"	"p__Planctomycetota||c__Brocadiia"	7693	334	3	0	1	1	0	0
+"hospital"	"p__Planctomycetota||c__GCA-2746535"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Planctomycetota||c__Phycisphaerae"	7693	334	86	0	1	1	0	0
+"hospital"	"p__Planctomycetota||c__Planctomycetia"	7693	334	62	0	1	1	0	0
+"hospital"	"p__Planctomycetota||c__Uabimicrobiia"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Planctomycetota||c__UBA1135"	7693	334	14	0	1	1	0	0
+"hospital"	"p__Planctomycetota||c__UBA8742"	7693	334	5	0	1	1	0	0
+"hospital"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	334	804	43	0.0852031391366903	1	12.874251497006	1.23186090505556
+"hospital"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	334	2008	135	3.78119997774167e-09	5.71992432996557e-07	40.4191616766467	1.54852893813966
+"hospital"	"p__Riflebacteria||c__Ozemobacteria"	7693	334	4	0	1	1	0	0
+"hospital"	"p__Spirochaetota||c__Leptospirae"	7693	334	19	0	1	1	0	0
+"hospital"	"p__Spirochaetota||c__Spirochaetia"	7693	334	38	0	1	1	0	0
+"hospital"	"p__Spirochaetota||c__UBA4802"	7693	334	3	0	1	1	0	0
+"hospital"	"p__Sumerlaeota||c__Sumerlaeia"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Synergistota||c__Synergistia"	7693	334	5	0	1	1	0	0
+"hospital"	"p__Thermotogota||c__Thermotogae"	7693	334	3	0	1	1	0	0
+"hospital"	"p__UBA10199||c__UBA10199"	7693	334	2	0	1	1	0	0
+"hospital"	"p__UBP15||c__UBA6099"	7693	334	2	0	1	1	0	0
+"hospital"	"p__UBP6||c__UBA1177"	7693	334	2	0	1	1	0	0
+"hospital"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	334	12	0	1	1	0	0
+"hospital"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	334	11	0	1	1	0	0
+"hospital"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	334	100	0	1	1	0	0
+"hospital"	"p__Wallbacteria||c__UBA9980"	7693	334	1	0	1	1	0	0
+"hospital"	"p__WOR-3||c__WOR-3"	7693	334	1	0	1	1	0	0
+"hospital"	"p__Zixibacteria||c__MSB-5A5"	7693	334	3	0	1	1	0	0
+"indoor"	"p__AABM5-125-24||c__RPQS01"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Acidobacteriota||c__Aminicenantia"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Acidobacteriota||c__Blastocatellia"	7693	206	65	0	1	1	0	0
+"indoor"	"p__Acidobacteriota||c__Holophagae"	7693	206	3	0	1	1	0	0
+"indoor"	"p__Acidobacteriota||c__Terriglobia"	7693	206	29	1	0.5455158860012	1	0.485436893203884	1.28774690324741
+"indoor"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	206	19	0	1	1	0	0
+"indoor"	"p__Acidobacteriota||c__UBA6911"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	206	21	0	1	1	0	0
+"indoor"	"p__Actinomycetota||c__Acidimicrobiia"	7693	206	64	0	1	1	0	0
+"indoor"	"p__Actinomycetota||c__Actinomycetia"	7693	206	711	106	1.69363094832581e-56	9.39400632671385e-54	51.4563106796117	5.56755834118498
+"indoor"	"p__Actinomycetota||c__Coriobacteriia"	7693	206	16	1	0.352548913487396	1	0.485436893203884	2.33404126213592
+"indoor"	"p__Actinomycetota||c__Rubrobacteria"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Actinomycetota||c__Thermoleophilia"	7693	206	20	0	1	1	0	0
+"indoor"	"p__Armatimonadota||c__Abditibacteria"	7693	206	3	0	1	1	0	0
+"indoor"	"p__Armatimonadota||c__Fimbriimonadia"	7693	206	20	0	1	1	0	0
+"indoor"	"p__Armatimonadota||c__JAAZEB01"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Armatimonadota||c__UBA5377"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Armatimonadota||c__UBA5829"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Atribacterota||c__JS1"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bacillota_A||c__Clostridia"	7693	206	802	0	1	1	0	0
+"indoor"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	206	4	0	1	1	0	0
+"indoor"	"p__Bacillota_B||c__Desulfotomaculia"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bacillota_B||c__Moorellia"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Bacillota_B||c__Syntrophomonadia"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Bacillota_B||c__TC1"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bacillota_C||c__Negativicutes"	7693	206	56	0	1	1	0	0
+"indoor"	"p__Bacillota_D||c__Dethiobacteria"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bacillota_E||c__DTU015"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bacillota_G||c__DTU084"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bacillota_G||c__UBA4882"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bacillota||c__Bacilli"	7693	206	456	6	0.985513951201044	1	2.9126213592233	0.491377107818089
+"indoor"	"p__Bacteroidota||c__Bacteroidia"	7693	206	1239	3	0.999999999999901	1	1.45631067961165	0.0904229060391641
+"indoor"	"p__Bacteroidota||c__Chlorobia"	7693	206	7	0	1	1	0	0
+"indoor"	"p__Bacteroidota||c__Ignavibacteria"	7693	206	33	0	1	1	0	0
+"indoor"	"p__Bacteroidota||c__JABWAT01"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bacteroidota||c__Kapabacteria"	7693	206	20	0	1	1	0	0
+"indoor"	"p__Bacteroidota||c__Rhodothermia"	7693	206	4	0	1	1	0	0
+"indoor"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	206	17	0	1	1	0	0
+"indoor"	"p__Bdellovibrionota||c__FAC87"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bdellovibrionota||c__Oligoflexia"	7693	206	5	0	1	1	0	0
+"indoor"	"p__Bdellovibrionota||c__UBA1018"	7693	206	4	0	1	1	0	0
+"indoor"	"p__Bdellovibrionota||c__UBA2361"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Caldisericota||c__Caldisericia"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Campylobacterota||c__Campylobacteria"	7693	206	21	0	1	1	0	0
+"indoor"	"p__Chlamydiota||c__Chlamydiia"	7693	206	6	0	1	1	0	0
+"indoor"	"p__Chloroflexota||c__Anaerolineae"	7693	206	154	0	1	1	0	0
+"indoor"	"p__Chloroflexota||c__Chloroflexia"	7693	206	9	0	1	1	0	0
+"indoor"	"p__Chloroflexota||c__Dehalococcoidia"	7693	206	15	0	1	1	0	0
+"indoor"	"p__Chloroflexota||c__Limnocylindria"	7693	206	3	0	1	1	0	0
+"indoor"	"p__Chloroflexota||c__UBA6077"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Cloacimonadota||c__Cloacimonadia"	7693	206	17	0	1	1	0	0
+"indoor"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	206	54	0	1	1	0	0
+"indoor"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	206	44	0	1	1	0	0
+"indoor"	"p__Deinococcota||c__Deinococci"	7693	206	12	0	1	1	0	0
+"indoor"	"p__Dependentiae||c__Babeliae"	7693	206	13	0	1	1	0	0
+"indoor"	"p__Desulfobacterota_B||c__Binatia"	7693	206	3	0	1	1	0	0
+"indoor"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	206	23	0	1	1	0	0
+"indoor"	"p__Desulfobacterota||c__Desulfobaccia"	7693	206	4	0	1	1	0	0
+"indoor"	"p__Desulfobacterota||c__Desulfobacteria"	7693	206	15	0	1	1	0	0
+"indoor"	"p__Desulfobacterota||c__Desulfobulbia"	7693	206	4	0	1	1	0	0
+"indoor"	"p__Desulfobacterota||c__Desulfomonilia"	7693	206	8	0	1	1	0	0
+"indoor"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	206	27	0	1	1	0	0
+"indoor"	"p__Desulfobacterota||c__Syntrophia"	7693	206	17	0	1	1	0	0
+"indoor"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	206	4	0	1	1	0	0
+"indoor"	"p__DUMJ01||c__DUMJ01"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	206	4	0	1	1	0	0
+"indoor"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	206	9	0	1	1	0	0
+"indoor"	"p__Elusimicrobiota||c__Endomicrobia"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Elusimicrobiota||c__UBA8919"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Eremiobacterota||c__Xenobia"	7693	206	8	2	0.0179642033926135	0.729083766958752	0.970873786407767	9.33616504854369
+"indoor"	"p__Fibrobacterota||c__Fibrobacteria"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Fusobacteriota||c__Fusobacteriia"	7693	206	12	0	1	1	0	0
+"indoor"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	206	41	0	1	1	0	0
+"indoor"	"p__Goldbacteria||c__PGYV01"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	206	3	0	1	1	0	0
+"indoor"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	206	5	0	1	1	0	0
+"indoor"	"p__KSB1||c__UBA2214"	7693	206	4	0	1	1	0	0
+"indoor"	"p__Myxococcota_A||c__UBA9160"	7693	206	5	0	1	1	0	0
+"indoor"	"p__Myxococcota||c__Bradymonadia"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Myxococcota||c__Myxococcia"	7693	206	17	0	1	1	0	0
+"indoor"	"p__Myxococcota||c__Polyangia"	7693	206	82	0	1	1	0	0
+"indoor"	"p__Myxococcota||c__UBA727"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Myxococcota||c__UBA796"	7693	206	8	0	1	1	0	0
+"indoor"	"p__Myxococcota||c__UBA9042"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Myxococcota||c__WYAZ01"	7693	206	4	0	1	1	0	0
+"indoor"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Nitrospirota||c__Nitrospiria"	7693	206	55	0	1	1	0	0
+"indoor"	"p__Omnitrophota||c__Koll11"	7693	206	10	0	1	1	0	0
+"indoor"	"p__Omnitrophota||c__Omnitrophia"	7693	206	3	0	1	1	0	0
+"indoor"	"p__Patescibacteria||c__ABY1"	7693	206	7	0	1	1	0	0
+"indoor"	"p__Patescibacteria||c__Dojkabacteria"	7693	206	5	0	1	1	0	0
+"indoor"	"p__Patescibacteria||c__Doudnabacteria"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Patescibacteria||c__Gracilibacteria"	7693	206	6	0	1	1	0	0
+"indoor"	"p__Patescibacteria||c__JAEDAM01"	7693	206	6	0	1	1	0	0
+"indoor"	"p__Patescibacteria||c__Microgenomatia"	7693	206	8	0	1	1	0	0
+"indoor"	"p__Patescibacteria||c__Paceibacteria"	7693	206	35	0	1	1	0	0
+"indoor"	"p__Patescibacteria||c__Saccharimonadia"	7693	206	38	0	1	1	0	0
+"indoor"	"p__Patescibacteria||c__UBA1384"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Patescibacteria||c__WWE3"	7693	206	3	0	1	1	0	0
+"indoor"	"p__Planctomycetota||c__Brocadiia"	7693	206	3	0	1	1	0	0
+"indoor"	"p__Planctomycetota||c__GCA-2746535"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Planctomycetota||c__Phycisphaerae"	7693	206	86	0	1	1	0	0
+"indoor"	"p__Planctomycetota||c__Planctomycetia"	7693	206	62	0	1	1	0	0
+"indoor"	"p__Planctomycetota||c__Uabimicrobiia"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Planctomycetota||c__UBA1135"	7693	206	14	0	1	1	0	0
+"indoor"	"p__Planctomycetota||c__UBA8742"	7693	206	5	0	1	1	0	0
+"indoor"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	206	804	50	6.4469985706069e-09	8.93983801790824e-07	24.2718446601942	2.32242911655316
+"indoor"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	206	2008	37	0.997989231897989	1	17.9611650485437	0.688123718717364
+"indoor"	"p__Riflebacteria||c__Ozemobacteria"	7693	206	4	0	1	1	0	0
+"indoor"	"p__Spirochaetota||c__Leptospirae"	7693	206	19	0	1	1	0	0
+"indoor"	"p__Spirochaetota||c__Spirochaetia"	7693	206	38	0	1	1	0	0
+"indoor"	"p__Spirochaetota||c__UBA4802"	7693	206	3	0	1	1	0	0
+"indoor"	"p__Sumerlaeota||c__Sumerlaeia"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Synergistota||c__Synergistia"	7693	206	5	0	1	1	0	0
+"indoor"	"p__Thermotogota||c__Thermotogae"	7693	206	3	0	1	1	0	0
+"indoor"	"p__UBA10199||c__UBA10199"	7693	206	2	0	1	1	0	0
+"indoor"	"p__UBP15||c__UBA6099"	7693	206	2	0	1	1	0	0
+"indoor"	"p__UBP6||c__UBA1177"	7693	206	2	0	1	1	0	0
+"indoor"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	206	12	0	1	1	0	0
+"indoor"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	206	11	0	1	1	0	0
+"indoor"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	206	100	0	1	1	0	0
+"indoor"	"p__Wallbacteria||c__UBA9980"	7693	206	1	0	1	1	0	0
+"indoor"	"p__WOR-3||c__WOR-3"	7693	206	1	0	1	1	0	0
+"indoor"	"p__Zixibacteria||c__MSB-5A5"	7693	206	3	0	1	1	0	0
+"indoor air"	"p__AABM5-125-24||c__RPQS01"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Acidobacteriota||c__Aminicenantia"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Acidobacteriota||c__Blastocatellia"	7693	105	65	0	1	1	0	0
+"indoor air"	"p__Acidobacteriota||c__Holophagae"	7693	105	3	0	1	1	0	0
+"indoor air"	"p__Acidobacteriota||c__Terriglobia"	7693	105	29	0	1	1	0	0
+"indoor air"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	105	19	0	1	1	0	0
+"indoor air"	"p__Acidobacteriota||c__UBA6911"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	105	21	0	1	1	0	0
+"indoor air"	"p__Actinomycetota||c__Acidimicrobiia"	7693	105	64	0	1	1	0	0
+"indoor air"	"p__Actinomycetota||c__Actinomycetia"	7693	105	711	44	3.12433813623158e-19	1.03977973173787e-16	41.9047619047619	4.53408345053915
+"indoor air"	"p__Actinomycetota||c__Coriobacteriia"	7693	105	16	0	1	1	0	0
+"indoor air"	"p__Actinomycetota||c__Rubrobacteria"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Actinomycetota||c__Thermoleophilia"	7693	105	20	0	1	1	0	0
+"indoor air"	"p__Armatimonadota||c__Abditibacteria"	7693	105	3	0	1	1	0	0
+"indoor air"	"p__Armatimonadota||c__Fimbriimonadia"	7693	105	20	0	1	1	0	0
+"indoor air"	"p__Armatimonadota||c__JAAZEB01"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Armatimonadota||c__UBA5377"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Armatimonadota||c__UBA5829"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Atribacterota||c__JS1"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bacillota_A||c__Clostridia"	7693	105	802	1	0.999991222651406	1	0.952380952380952	0.0913549459684123
+"indoor air"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	105	4	0	1	1	0	0
+"indoor air"	"p__Bacillota_B||c__Desulfotomaculia"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bacillota_B||c__Moorellia"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Bacillota_B||c__Syntrophomonadia"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Bacillota_B||c__TC1"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bacillota_C||c__Negativicutes"	7693	105	56	0	1	1	0	0
+"indoor air"	"p__Bacillota_D||c__Dethiobacteria"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bacillota_E||c__DTU015"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bacillota_G||c__DTU084"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bacillota_G||c__UBA4882"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bacillota||c__Bacilli"	7693	105	456	14	0.00344862282833069	0.179328387073196	13.3333333333333	2.24941520467836
+"indoor air"	"p__Bacteroidota||c__Bacteroidia"	7693	105	1239	4	0.999986160949577	1	3.80952380952381	0.23653483992467
+"indoor air"	"p__Bacteroidota||c__Chlorobia"	7693	105	7	0	1	1	0	0
+"indoor air"	"p__Bacteroidota||c__Ignavibacteria"	7693	105	33	0	1	1	0	0
+"indoor air"	"p__Bacteroidota||c__JABWAT01"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bacteroidota||c__Kapabacteria"	7693	105	20	0	1	1	0	0
+"indoor air"	"p__Bacteroidota||c__Rhodothermia"	7693	105	4	0	1	1	0	0
+"indoor air"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	105	17	0	1	1	0	0
+"indoor air"	"p__Bdellovibrionota||c__FAC87"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bdellovibrionota||c__Oligoflexia"	7693	105	5	0	1	1	0	0
+"indoor air"	"p__Bdellovibrionota||c__UBA1018"	7693	105	4	0	1	1	0	0
+"indoor air"	"p__Bdellovibrionota||c__UBA2361"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Caldisericota||c__Caldisericia"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Campylobacterota||c__Campylobacteria"	7693	105	21	0	1	1	0	0
+"indoor air"	"p__Chlamydiota||c__Chlamydiia"	7693	105	6	0	1	1	0	0
+"indoor air"	"p__Chloroflexota||c__Anaerolineae"	7693	105	154	0	1	1	0	0
+"indoor air"	"p__Chloroflexota||c__Chloroflexia"	7693	105	9	0	1	1	0	0
+"indoor air"	"p__Chloroflexota||c__Dehalococcoidia"	7693	105	15	0	1	1	0	0
+"indoor air"	"p__Chloroflexota||c__Limnocylindria"	7693	105	3	0	1	1	0	0
+"indoor air"	"p__Chloroflexota||c__UBA6077"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Cloacimonadota||c__Cloacimonadia"	7693	105	17	0	1	1	0	0
+"indoor air"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	105	54	0	1	1	0	0
+"indoor air"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	105	44	0	1	1	0	0
+"indoor air"	"p__Deinococcota||c__Deinococci"	7693	105	12	0	1	1	0	0
+"indoor air"	"p__Dependentiae||c__Babeliae"	7693	105	13	0	1	1	0	0
+"indoor air"	"p__Desulfobacterota_B||c__Binatia"	7693	105	3	0	1	1	0	0
+"indoor air"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	105	23	0	1	1	0	0
+"indoor air"	"p__Desulfobacterota||c__Desulfobaccia"	7693	105	4	0	1	1	0	0
+"indoor air"	"p__Desulfobacterota||c__Desulfobacteria"	7693	105	15	0	1	1	0	0
+"indoor air"	"p__Desulfobacterota||c__Desulfobulbia"	7693	105	4	0	1	1	0	0
+"indoor air"	"p__Desulfobacterota||c__Desulfomonilia"	7693	105	8	0	1	1	0	0
+"indoor air"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	105	27	0	1	1	0	0
+"indoor air"	"p__Desulfobacterota||c__Syntrophia"	7693	105	17	0	1	1	0	0
+"indoor air"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	105	4	0	1	1	0	0
+"indoor air"	"p__DUMJ01||c__DUMJ01"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	105	4	0	1	1	0	0
+"indoor air"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	105	9	0	1	1	0	0
+"indoor air"	"p__Elusimicrobiota||c__Endomicrobia"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Elusimicrobiota||c__UBA8919"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Eremiobacterota||c__Xenobia"	7693	105	8	0	1	1	0	0
+"indoor air"	"p__Fibrobacterota||c__Fibrobacteria"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Fusobacteriota||c__Fusobacteriia"	7693	105	12	0	1	1	0	0
+"indoor air"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	105	41	0	1	1	0	0
+"indoor air"	"p__Goldbacteria||c__PGYV01"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	105	3	0	1	1	0	0
+"indoor air"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	105	5	0	1	1	0	0
+"indoor air"	"p__KSB1||c__UBA2214"	7693	105	4	0	1	1	0	0
+"indoor air"	"p__Myxococcota_A||c__UBA9160"	7693	105	5	0	1	1	0	0
+"indoor air"	"p__Myxococcota||c__Bradymonadia"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Myxococcota||c__Myxococcia"	7693	105	17	0	1	1	0	0
+"indoor air"	"p__Myxococcota||c__Polyangia"	7693	105	82	0	1	1	0	0
+"indoor air"	"p__Myxococcota||c__UBA727"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Myxococcota||c__UBA796"	7693	105	8	0	1	1	0	0
+"indoor air"	"p__Myxococcota||c__UBA9042"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Myxococcota||c__WYAZ01"	7693	105	4	0	1	1	0	0
+"indoor air"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Nitrospirota||c__Nitrospiria"	7693	105	55	0	1	1	0	0
+"indoor air"	"p__Omnitrophota||c__Koll11"	7693	105	10	0	1	1	0	0
+"indoor air"	"p__Omnitrophota||c__Omnitrophia"	7693	105	3	0	1	1	0	0
+"indoor air"	"p__Patescibacteria||c__ABY1"	7693	105	7	0	1	1	0	0
+"indoor air"	"p__Patescibacteria||c__Dojkabacteria"	7693	105	5	0	1	1	0	0
+"indoor air"	"p__Patescibacteria||c__Doudnabacteria"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Patescibacteria||c__Gracilibacteria"	7693	105	6	0	1	1	0	0
+"indoor air"	"p__Patescibacteria||c__JAEDAM01"	7693	105	6	0	1	1	0	0
+"indoor air"	"p__Patescibacteria||c__Microgenomatia"	7693	105	8	0	1	1	0	0
+"indoor air"	"p__Patescibacteria||c__Paceibacteria"	7693	105	35	0	1	1	0	0
+"indoor air"	"p__Patescibacteria||c__Saccharimonadia"	7693	105	38	0	1	1	0	0
+"indoor air"	"p__Patescibacteria||c__UBA1384"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Patescibacteria||c__WWE3"	7693	105	3	0	1	1	0	0
+"indoor air"	"p__Planctomycetota||c__Brocadiia"	7693	105	3	0	1	1	0	0
+"indoor air"	"p__Planctomycetota||c__GCA-2746535"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Planctomycetota||c__Phycisphaerae"	7693	105	86	0	1	1	0	0
+"indoor air"	"p__Planctomycetota||c__Planctomycetia"	7693	105	62	0	1	1	0	0
+"indoor air"	"p__Planctomycetota||c__Uabimicrobiia"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Planctomycetota||c__UBA1135"	7693	105	14	0	1	1	0	0
+"indoor air"	"p__Planctomycetota||c__UBA8742"	7693	105	5	0	1	1	0	0
+"indoor air"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	105	804	11	0.544192491643512	1	10.4761904761905	1.00240464344942
+"indoor air"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	105	2008	31	0.241667429762833	1	29.5238095238095	1.13110889774236
+"indoor air"	"p__Riflebacteria||c__Ozemobacteria"	7693	105	4	0	1	1	0	0
+"indoor air"	"p__Spirochaetota||c__Leptospirae"	7693	105	19	0	1	1	0	0
+"indoor air"	"p__Spirochaetota||c__Spirochaetia"	7693	105	38	0	1	1	0	0
+"indoor air"	"p__Spirochaetota||c__UBA4802"	7693	105	3	0	1	1	0	0
+"indoor air"	"p__Sumerlaeota||c__Sumerlaeia"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Synergistota||c__Synergistia"	7693	105	5	0	1	1	0	0
+"indoor air"	"p__Thermotogota||c__Thermotogae"	7693	105	3	0	1	1	0	0
+"indoor air"	"p__UBA10199||c__UBA10199"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__UBP15||c__UBA6099"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__UBP6||c__UBA1177"	7693	105	2	0	1	1	0	0
+"indoor air"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	105	12	0	1	1	0	0
+"indoor air"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	105	11	0	1	1	0	0
+"indoor air"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	105	100	0	1	1	0	0
+"indoor air"	"p__Wallbacteria||c__UBA9980"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__WOR-3||c__WOR-3"	7693	105	1	0	1	1	0	0
+"indoor air"	"p__Zixibacteria||c__MSB-5A5"	7693	105	3	0	1	1	0	0
+"outdoor"	"p__AABM5-125-24||c__RPQS01"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Acidobacteriota||c__Aminicenantia"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Acidobacteriota||c__Blastocatellia"	7693	347	65	0	1	1	0	0
+"outdoor"	"p__Acidobacteriota||c__Holophagae"	7693	347	3	0	1	1	0	0
+"outdoor"	"p__Acidobacteriota||c__Terriglobia"	7693	347	29	0	1	1	0	0
+"outdoor"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	347	19	0	1	1	0	0
+"outdoor"	"p__Acidobacteriota||c__UBA6911"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	347	21	0	1	1	0	0
+"outdoor"	"p__Actinomycetota||c__Acidimicrobiia"	7693	347	64	0	1	1	0	0
+"outdoor"	"p__Actinomycetota||c__Actinomycetia"	7693	347	711	86	1.82176332331043e-18	3.7892677124857e-16	24.7838616714697	2.68160686130263
+"outdoor"	"p__Actinomycetota||c__Coriobacteriia"	7693	347	16	0	1	1	0	0
+"outdoor"	"p__Actinomycetota||c__Rubrobacteria"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Actinomycetota||c__Thermoleophilia"	7693	347	20	0	1	1	0	0
+"outdoor"	"p__Armatimonadota||c__Abditibacteria"	7693	347	3	0	1	1	0	0
+"outdoor"	"p__Armatimonadota||c__Fimbriimonadia"	7693	347	20	0	1	1	0	0
+"outdoor"	"p__Armatimonadota||c__JAAZEB01"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Armatimonadota||c__UBA5377"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Armatimonadota||c__UBA5829"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Atribacterota||c__JS1"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bacillota_A||c__Clostridia"	7693	347	802	64	2.89768006991813e-06	0.000301358727271486	18.4438040345821	1.7691793570828
+"outdoor"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	347	4	0	1	1	0	0
+"outdoor"	"p__Bacillota_B||c__Desulfotomaculia"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bacillota_B||c__Moorellia"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Bacillota_B||c__Syntrophomonadia"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Bacillota_B||c__TC1"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bacillota_C||c__Negativicutes"	7693	347	56	0	1	1	0	0
+"outdoor"	"p__Bacillota_D||c__Dethiobacteria"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bacillota_E||c__DTU015"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bacillota_G||c__DTU084"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bacillota_G||c__UBA4882"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bacillota||c__Bacilli"	7693	347	456	13	0.975918211886317	1	3.7463976945245	0.632040295262652
+"outdoor"	"p__Bacteroidota||c__Bacteroidia"	7693	347	1239	88	4.02203272602505e-06	0.00038313677131803	25.3602305475504	1.57462674416711
+"outdoor"	"p__Bacteroidota||c__Chlorobia"	7693	347	7	0	1	1	0	0
+"outdoor"	"p__Bacteroidota||c__Ignavibacteria"	7693	347	33	0	1	1	0	0
+"outdoor"	"p__Bacteroidota||c__JABWAT01"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bacteroidota||c__Kapabacteria"	7693	347	20	0	1	1	0	0
+"outdoor"	"p__Bacteroidota||c__Rhodothermia"	7693	347	4	0	1	1	0	0
+"outdoor"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	347	17	0	1	1	0	0
+"outdoor"	"p__Bdellovibrionota||c__FAC87"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bdellovibrionota||c__Oligoflexia"	7693	347	5	0	1	1	0	0
+"outdoor"	"p__Bdellovibrionota||c__UBA1018"	7693	347	4	0	1	1	0	0
+"outdoor"	"p__Bdellovibrionota||c__UBA2361"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Caldisericota||c__Caldisericia"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Campylobacterota||c__Campylobacteria"	7693	347	21	0	1	1	0	0
+"outdoor"	"p__Chlamydiota||c__Chlamydiia"	7693	347	6	0	1	1	0	0
+"outdoor"	"p__Chloroflexota||c__Anaerolineae"	7693	347	154	1	0.999239237342656	1	0.288184438040346	0.143961226093791
+"outdoor"	"p__Chloroflexota||c__Chloroflexia"	7693	347	9	0	1	1	0	0
+"outdoor"	"p__Chloroflexota||c__Dehalococcoidia"	7693	347	15	0	1	1	0	0
+"outdoor"	"p__Chloroflexota||c__Limnocylindria"	7693	347	3	0	1	1	0	0
+"outdoor"	"p__Chloroflexota||c__UBA6077"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Cloacimonadota||c__Cloacimonadia"	7693	347	17	0	1	1	0	0
+"outdoor"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	347	54	2	0.707361952441037	1	0.576368876080692	0.821112178460882
+"outdoor"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	347	44	0	1	1	0	0
+"outdoor"	"p__Deinococcota||c__Deinococci"	7693	347	12	0	1	1	0	0
+"outdoor"	"p__Dependentiae||c__Babeliae"	7693	347	13	0	1	1	0	0
+"outdoor"	"p__Desulfobacterota_B||c__Binatia"	7693	347	3	0	1	1	0	0
+"outdoor"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	347	23	0	1	1	0	0
+"outdoor"	"p__Desulfobacterota||c__Desulfobaccia"	7693	347	4	0	1	1	0	0
+"outdoor"	"p__Desulfobacterota||c__Desulfobacteria"	7693	347	15	0	1	1	0	0
+"outdoor"	"p__Desulfobacterota||c__Desulfobulbia"	7693	347	4	0	1	1	0	0
+"outdoor"	"p__Desulfobacterota||c__Desulfomonilia"	7693	347	8	0	1	1	0	0
+"outdoor"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	347	27	1	0.713019776287495	1	0.288184438040346	0.821112178460882
+"outdoor"	"p__Desulfobacterota||c__Syntrophia"	7693	347	17	0	1	1	0	0
+"outdoor"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	347	4	0	1	1	0	0
+"outdoor"	"p__DUMJ01||c__DUMJ01"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	347	4	0	1	1	0	0
+"outdoor"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	347	9	0	1	1	0	0
+"outdoor"	"p__Elusimicrobiota||c__Endomicrobia"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Elusimicrobiota||c__UBA8919"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Eremiobacterota||c__Xenobia"	7693	347	8	0	1	1	0	0
+"outdoor"	"p__Fibrobacterota||c__Fibrobacteria"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Fusobacteriota||c__Fusobacteriia"	7693	347	12	0	1	1	0	0
+"outdoor"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	347	41	0	1	1	0	0
+"outdoor"	"p__Goldbacteria||c__PGYV01"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	347	3	0	1	1	0	0
+"outdoor"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	347	5	0	1	1	0	0
+"outdoor"	"p__KSB1||c__UBA2214"	7693	347	4	0	1	1	0	0
+"outdoor"	"p__Myxococcota_A||c__UBA9160"	7693	347	5	0	1	1	0	0
+"outdoor"	"p__Myxococcota||c__Bradymonadia"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Myxococcota||c__Myxococcia"	7693	347	17	0	1	1	0	0
+"outdoor"	"p__Myxococcota||c__Polyangia"	7693	347	82	0	1	1	0	0
+"outdoor"	"p__Myxococcota||c__UBA727"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Myxococcota||c__UBA796"	7693	347	8	0	1	1	0	0
+"outdoor"	"p__Myxococcota||c__UBA9042"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Myxococcota||c__WYAZ01"	7693	347	4	0	1	1	0	0
+"outdoor"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Nitrospirota||c__Nitrospiria"	7693	347	55	0	1	1	0	0
+"outdoor"	"p__Omnitrophota||c__Koll11"	7693	347	10	0	1	1	0	0
+"outdoor"	"p__Omnitrophota||c__Omnitrophia"	7693	347	3	0	1	1	0	0
+"outdoor"	"p__Patescibacteria||c__ABY1"	7693	347	7	0	1	1	0	0
+"outdoor"	"p__Patescibacteria||c__Dojkabacteria"	7693	347	5	0	1	1	0	0
+"outdoor"	"p__Patescibacteria||c__Doudnabacteria"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Patescibacteria||c__Gracilibacteria"	7693	347	6	0	1	1	0	0
+"outdoor"	"p__Patescibacteria||c__JAEDAM01"	7693	347	6	0	1	1	0	0
+"outdoor"	"p__Patescibacteria||c__Microgenomatia"	7693	347	8	0	1	1	0	0
+"outdoor"	"p__Patescibacteria||c__Paceibacteria"	7693	347	35	0	1	1	0	0
+"outdoor"	"p__Patescibacteria||c__Saccharimonadia"	7693	347	38	0	1	1	0	0
+"outdoor"	"p__Patescibacteria||c__UBA1384"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Patescibacteria||c__WWE3"	7693	347	3	0	1	1	0	0
+"outdoor"	"p__Planctomycetota||c__Brocadiia"	7693	347	3	0	1	1	0	0
+"outdoor"	"p__Planctomycetota||c__GCA-2746535"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Planctomycetota||c__Phycisphaerae"	7693	347	86	0	1	1	0	0
+"outdoor"	"p__Planctomycetota||c__Planctomycetia"	7693	347	62	0	1	1	0	0
+"outdoor"	"p__Planctomycetota||c__Uabimicrobiia"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Planctomycetota||c__UBA1135"	7693	347	14	0	1	1	0	0
+"outdoor"	"p__Planctomycetota||c__UBA8742"	7693	347	5	0	1	1	0	0
+"outdoor"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	347	804	38	0.404332257871004	1	10.9510086455331	1.04783718296127
+"outdoor"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	347	2008	44	0.999999999866856	1	12.6801152737752	0.485797444228848
+"outdoor"	"p__Riflebacteria||c__Ozemobacteria"	7693	347	4	0	1	1	0	0
+"outdoor"	"p__Spirochaetota||c__Leptospirae"	7693	347	19	0	1	1	0	0
+"outdoor"	"p__Spirochaetota||c__Spirochaetia"	7693	347	38	10	4.67207328188503e-06	0.000409175260055615	2.88184438040346	5.83421811011679
+"outdoor"	"p__Spirochaetota||c__UBA4802"	7693	347	3	0	1	1	0	0
+"outdoor"	"p__Sumerlaeota||c__Sumerlaeia"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Synergistota||c__Synergistia"	7693	347	5	0	1	1	0	0
+"outdoor"	"p__Thermotogota||c__Thermotogae"	7693	347	3	0	1	1	0	0
+"outdoor"	"p__UBA10199||c__UBA10199"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__UBP15||c__UBA6099"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__UBP6||c__UBA1177"	7693	347	2	0	1	1	0	0
+"outdoor"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	347	12	0	1	1	0	0
+"outdoor"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	347	11	0	1	1	0	0
+"outdoor"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	347	100	0	1	1	0	0
+"outdoor"	"p__Wallbacteria||c__UBA9980"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__WOR-3||c__WOR-3"	7693	347	1	0	1	1	0	0
+"outdoor"	"p__Zixibacteria||c__MSB-5A5"	7693	347	3	0	1	1	0	0
+"sludge"	"p__AABM5-125-24||c__RPQS01"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Acidobacteriota||c__Aminicenantia"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Acidobacteriota||c__Blastocatellia"	7693	686	65	20	4.61509600189309e-07	5.1196798314334e-05	2.91545189504373	3.45054945054945
+"sludge"	"p__Acidobacteriota||c__Holophagae"	7693	686	3	1	0.244398918713565	1	0.145772594752187	3.73809523809524
+"sludge"	"p__Acidobacteriota||c__Terriglobia"	7693	686	29	3	0.485176251288145	1	0.43731778425656	1.16009852216749
+"sludge"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	686	19	2	0.51531594469125	1	0.291545189504373	1.18045112781955
+"sludge"	"p__Acidobacteriota||c__UBA6911"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	686	21	1	0.859718218496588	1	0.145772594752187	0.534013605442177
+"sludge"	"p__Actinomycetota||c__Acidimicrobiia"	7693	686	64	20	3.48129934001142e-07	4.13777292984215e-05	2.91545189504373	3.50446428571429
+"sludge"	"p__Actinomycetota||c__Actinomycetia"	7693	686	711	70	0.198489793631415	1	10.2040816326531	1.10407876230661
+"sludge"	"p__Actinomycetota||c__Coriobacteriia"	7693	686	16	2	0.424273370294484	1	0.291545189504373	1.40178571428571
+"sludge"	"p__Actinomycetota||c__Rubrobacteria"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Actinomycetota||c__Thermoleophilia"	7693	686	20	0	1	1	0	0
+"sludge"	"p__Armatimonadota||c__Abditibacteria"	7693	686	3	0	1	1	0	0
+"sludge"	"p__Armatimonadota||c__Fimbriimonadia"	7693	686	20	1	0.845945025121557	1	0.145772594752187	0.560714285714286
+"sludge"	"p__Armatimonadota||c__JAAZEB01"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Armatimonadota||c__UBA5377"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Armatimonadota||c__UBA5829"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Atribacterota||c__JS1"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bacillota_A||c__Clostridia"	7693	686	802	5	1	1	0.728862973760933	0.0699144994656217
+"sludge"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	686	4	0	1	1	0	0
+"sludge"	"p__Bacillota_B||c__Desulfotomaculia"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bacillota_B||c__Moorellia"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Bacillota_B||c__Syntrophomonadia"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Bacillota_B||c__TC1"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bacillota_C||c__Negativicutes"	7693	686	56	0	1	1	0	0
+"sludge"	"p__Bacillota_D||c__Dethiobacteria"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bacillota_E||c__DTU015"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bacillota_G||c__DTU084"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bacillota_G||c__UBA4882"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bacillota||c__Bacilli"	7693	686	456	2	1	1	0.291545189504373	0.0491854636591479
+"sludge"	"p__Bacteroidota||c__Bacteroidia"	7693	686	1239	101	0.861852369085657	1	14.7230320699708	0.91415888389254
+"sludge"	"p__Bacteroidota||c__Chlorobia"	7693	686	7	0	1	1	0	0
+"sludge"	"p__Bacteroidota||c__Ignavibacteria"	7693	686	33	9	0.0018408864331136	0.113453149063001	1.31195335276968	3.05844155844156
+"sludge"	"p__Bacteroidota||c__JABWAT01"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bacteroidota||c__Kapabacteria"	7693	686	20	0	1	1	0	0
+"sludge"	"p__Bacteroidota||c__Rhodothermia"	7693	686	4	0	1	1	0	0
+"sludge"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	686	17	1	0.79598328048909	1	0.145772594752187	0.659663865546219
+"sludge"	"p__Bdellovibrionota||c__FAC87"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bdellovibrionota||c__Oligoflexia"	7693	686	5	0	1	1	0	0
+"sludge"	"p__Bdellovibrionota||c__UBA1018"	7693	686	4	0	1	1	0	0
+"sludge"	"p__Bdellovibrionota||c__UBA2361"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Caldisericota||c__Caldisericia"	7693	686	2	1	0.170402867070096	1	0.145772594752187	5.60714285714286
+"sludge"	"p__Campylobacterota||c__Campylobacteria"	7693	686	21	2	0.570481157620941	1	0.291545189504373	1.06802721088435
+"sludge"	"p__Chlamydiota||c__Chlamydiia"	7693	686	6	0	1	1	0	0
+"sludge"	"p__Chloroflexota||c__Anaerolineae"	7693	686	154	19	0.090732360883395	1	2.76967930029155	1.38358070500928
+"sludge"	"p__Chloroflexota||c__Chloroflexia"	7693	686	9	2	0.18833458329928	1	0.291545189504373	2.49206349206349
+"sludge"	"p__Chloroflexota||c__Dehalococcoidia"	7693	686	15	1	0.753983244496941	1	0.145772594752187	0.747619047619048
+"sludge"	"p__Chloroflexota||c__Limnocylindria"	7693	686	3	0	1	1	0	0
+"sludge"	"p__Chloroflexota||c__UBA6077"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Cloacimonadota||c__Cloacimonadia"	7693	686	17	1	0.79598328048909	1	0.145772594752187	0.659663865546219
+"sludge"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	686	54	0	1	1	0	0
+"sludge"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	686	44	7	0.0924293551624828	1	1.02040816326531	1.78409090909091
+"sludge"	"p__Deinococcota||c__Deinococci"	7693	686	12	0	1	1	0	0
+"sludge"	"p__Dependentiae||c__Babeliae"	7693	686	13	0	1	1	0	0
+"sludge"	"p__Desulfobacterota_B||c__Binatia"	7693	686	3	0	1	1	0	0
+"sludge"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	686	23	0	1	1	0	0
+"sludge"	"p__Desulfobacterota||c__Desulfobaccia"	7693	686	4	0	1	1	0	0
+"sludge"	"p__Desulfobacterota||c__Desulfobacteria"	7693	686	15	0	1	1	0	0
+"sludge"	"p__Desulfobacterota||c__Desulfobulbia"	7693	686	4	0	1	1	0	0
+"sludge"	"p__Desulfobacterota||c__Desulfomonilia"	7693	686	8	1	0.526482295047064	1	0.145772594752187	1.40178571428571
+"sludge"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	686	27	1	0.920046445965857	1	0.145772594752187	0.415343915343915
+"sludge"	"p__Desulfobacterota||c__Syntrophia"	7693	686	17	2	0.455653859385352	1	0.291545189504373	1.31932773109244
+"sludge"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	686	4	0	1	1	0	0
+"sludge"	"p__DUMJ01||c__DUMJ01"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	686	4	3	0.00263678639339106	0.146253751953424	0.43731778425656	8.41071428571429
+"sludge"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	686	9	3	0.0394288230903455	1	0.43731778425656	3.73809523809524
+"sludge"	"p__Elusimicrobiota||c__Endomicrobia"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Elusimicrobiota||c__UBA8919"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Eremiobacterota||c__Xenobia"	7693	686	8	0	1	1	0	0
+"sludge"	"p__Fibrobacterota||c__Fibrobacteria"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Fusobacteriota||c__Fusobacteriia"	7693	686	12	2	0.290970129704293	1	0.291545189504373	1.86904761904762
+"sludge"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	686	41	5	0.300763069486503	1	0.728862973760933	1.36759581881533
+"sludge"	"p__Goldbacteria||c__PGYV01"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	686	3	0	1	1	0	0
+"sludge"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	686	5	2	0.0662046330731052	1	0.291545189504373	4.48571428571429
+"sludge"	"p__KSB1||c__UBA2214"	7693	686	4	0	1	1	0	0
+"sludge"	"p__Myxococcota_A||c__UBA9160"	7693	686	5	0	1	1	0	0
+"sludge"	"p__Myxococcota||c__Bradymonadia"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Myxococcota||c__Myxococcia"	7693	686	17	2	0.455653859385352	1	0.291545189504373	1.31932773109244
+"sludge"	"p__Myxococcota||c__Polyangia"	7693	686	82	16	0.00208802886743024	0.124088572692997	2.33236151603499	2.18815331010453
+"sludge"	"p__Myxococcota||c__UBA727"	7693	686	2	1	0.170402867070096	1	0.145772594752187	5.60714285714286
+"sludge"	"p__Myxococcota||c__UBA796"	7693	686	8	1	0.526482295047064	1	0.145772594752187	1.40178571428571
+"sludge"	"p__Myxococcota||c__UBA9042"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Myxococcota||c__WYAZ01"	7693	686	4	0	1	1	0	0
+"sludge"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Nitrospirota||c__Nitrospiria"	7693	686	55	31	4.7760120357613e-19	1.3245473379178e-16	4.51895043731778	6.32077922077922
+"sludge"	"p__Omnitrophota||c__Koll11"	7693	686	10	0	1	1	0	0
+"sludge"	"p__Omnitrophota||c__Omnitrophia"	7693	686	3	0	1	1	0	0
+"sludge"	"p__Patescibacteria||c__ABY1"	7693	686	7	0	1	1	0	0
+"sludge"	"p__Patescibacteria||c__Dojkabacteria"	7693	686	5	0	1	1	0	0
+"sludge"	"p__Patescibacteria||c__Doudnabacteria"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Patescibacteria||c__Gracilibacteria"	7693	686	6	0	1	1	0	0
+"sludge"	"p__Patescibacteria||c__JAEDAM01"	7693	686	6	0	1	1	0	0
+"sludge"	"p__Patescibacteria||c__Microgenomatia"	7693	686	8	0	1	1	0	0
+"sludge"	"p__Patescibacteria||c__Paceibacteria"	7693	686	35	0	1	1	0	0
+"sludge"	"p__Patescibacteria||c__Saccharimonadia"	7693	686	38	3	0.671260806224927	1	0.43731778425656	0.885338345864662
+"sludge"	"p__Patescibacteria||c__UBA1384"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Patescibacteria||c__WWE3"	7693	686	3	0	1	1	0	0
+"sludge"	"p__Planctomycetota||c__Brocadiia"	7693	686	3	1	0.244398918713565	1	0.145772594752187	3.73809523809524
+"sludge"	"p__Planctomycetota||c__GCA-2746535"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Planctomycetota||c__Phycisphaerae"	7693	686	86	14	0.0191449346433459	0.758504077298276	2.04081632653061	1.82558139534884
+"sludge"	"p__Planctomycetota||c__Planctomycetia"	7693	686	62	0	1	1	0	0
+"sludge"	"p__Planctomycetota||c__Uabimicrobiia"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Planctomycetota||c__UBA1135"	7693	686	14	2	0.358884970143117	1	0.291545189504373	1.60204081632653
+"sludge"	"p__Planctomycetota||c__UBA8742"	7693	686	5	0	1	1	0	0
+"sludge"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	686	804	58	0.970946737965887	1	8.45481049562682	0.808990760483298
+"sludge"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	686	2008	259	1.35205623172407e-12	2.49980174398761e-10	37.7551020408163	1.44646414342629
+"sludge"	"p__Riflebacteria||c__Ozemobacteria"	7693	686	4	0	1	1	0	0
+"sludge"	"p__Spirochaetota||c__Leptospirae"	7693	686	19	2	0.51531594469125	1	0.291545189504373	1.18045112781955
+"sludge"	"p__Spirochaetota||c__Spirochaetia"	7693	686	38	0	1	1	0	0
+"sludge"	"p__Spirochaetota||c__UBA4802"	7693	686	3	0	1	1	0	0
+"sludge"	"p__Sumerlaeota||c__Sumerlaeia"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Synergistota||c__Synergistia"	7693	686	5	0	1	1	0	0
+"sludge"	"p__Thermotogota||c__Thermotogae"	7693	686	3	0	1	1	0	0
+"sludge"	"p__UBA10199||c__UBA10199"	7693	686	2	0	1	1	0	0
+"sludge"	"p__UBP15||c__UBA6099"	7693	686	2	0	1	1	0	0
+"sludge"	"p__UBP6||c__UBA1177"	7693	686	2	0	1	1	0	0
+"sludge"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	686	12	0	1	1	0	0
+"sludge"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	686	11	0	1	1	0	0
+"sludge"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	686	100	4	0.982093588254214	1	0.583090379008746	0.448571428571429
+"sludge"	"p__Wallbacteria||c__UBA9980"	7693	686	1	0	1	1	0	0
+"sludge"	"p__WOR-3||c__WOR-3"	7693	686	1	0	1	1	0	0
+"sludge"	"p__Zixibacteria||c__MSB-5A5"	7693	686	3	0	1	1	0	0
+"soil"	"p__AABM5-125-24||c__RPQS01"	7693	57	1	0	1	1	0	0
+"soil"	"p__Acidobacteriota||c__Aminicenantia"	7693	57	2	0	1	1	0	0
+"soil"	"p__Acidobacteriota||c__Blastocatellia"	7693	57	65	0	1	1	0	0
+"soil"	"p__Acidobacteriota||c__Holophagae"	7693	57	3	0	1	1	0	0
+"soil"	"p__Acidobacteriota||c__Terriglobia"	7693	57	29	0	1	1	0	0
+"soil"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	57	19	0	1	1	0	0
+"soil"	"p__Acidobacteriota||c__UBA6911"	7693	57	2	0	1	1	0	0
+"soil"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	57	21	1	0.144765365448766	1	1.75438596491228	6.42690058479532
+"soil"	"p__Actinomycetota||c__Acidimicrobiia"	7693	57	64	0	1	1	0	0
+"soil"	"p__Actinomycetota||c__Actinomycetia"	7693	57	711	12	0.00510880588096552	0.250030970174312	21.0526315789474	2.27788881486416
+"soil"	"p__Actinomycetota||c__Coriobacteriia"	7693	57	16	0	1	1	0	0
+"soil"	"p__Actinomycetota||c__Rubrobacteria"	7693	57	2	0	1	1	0	0
+"soil"	"p__Actinomycetota||c__Thermoleophilia"	7693	57	20	3	0.000402073508508898	0.0278770965899503	5.26315789473684	20.2447368421053
+"soil"	"p__Armatimonadota||c__Abditibacteria"	7693	57	3	0	1	1	0	0
+"soil"	"p__Armatimonadota||c__Fimbriimonadia"	7693	57	20	0	1	1	0	0
+"soil"	"p__Armatimonadota||c__JAAZEB01"	7693	57	1	0	1	1	0	0
+"soil"	"p__Armatimonadota||c__UBA5377"	7693	57	1	0	1	1	0	0
+"soil"	"p__Armatimonadota||c__UBA5829"	7693	57	2	0	1	1	0	0
+"soil"	"p__Atribacterota||c__JS1"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bacillota_A||c__Clostridia"	7693	57	802	0	1	1	0	0
+"soil"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	57	4	0	1	1	0	0
+"soil"	"p__Bacillota_B||c__Desulfotomaculia"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bacillota_B||c__Moorellia"	7693	57	2	0	1	1	0	0
+"soil"	"p__Bacillota_B||c__Syntrophomonadia"	7693	57	2	0	1	1	0	0
+"soil"	"p__Bacillota_B||c__TC1"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bacillota_C||c__Negativicutes"	7693	57	56	0	1	1	0	0
+"soil"	"p__Bacillota_D||c__Dethiobacteria"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bacillota_E||c__DTU015"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bacillota_G||c__DTU084"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bacillota_G||c__UBA4882"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bacillota||c__Bacilli"	7693	57	456	3	0.66530222304614	1	5.26315789473684	0.887927054478301
+"soil"	"p__Bacteroidota||c__Bacteroidia"	7693	57	1239	1	0.999956807939118	1	1.75438596491228	0.108930518386361
+"soil"	"p__Bacteroidota||c__Chlorobia"	7693	57	7	0	1	1	0	0
+"soil"	"p__Bacteroidota||c__Ignavibacteria"	7693	57	33	0	1	1	0	0
+"soil"	"p__Bacteroidota||c__JABWAT01"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bacteroidota||c__Kapabacteria"	7693	57	20	0	1	1	0	0
+"soil"	"p__Bacteroidota||c__Rhodothermia"	7693	57	4	0	1	1	0	0
+"soil"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	57	2	0	1	1	0	0
+"soil"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	57	17	0	1	1	0	0
+"soil"	"p__Bdellovibrionota||c__FAC87"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bdellovibrionota||c__Oligoflexia"	7693	57	5	0	1	1	0	0
+"soil"	"p__Bdellovibrionota||c__UBA1018"	7693	57	4	0	1	1	0	0
+"soil"	"p__Bdellovibrionota||c__UBA2361"	7693	57	1	0	1	1	0	0
+"soil"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	57	1	0	1	1	0	0
+"soil"	"p__Caldisericota||c__Caldisericia"	7693	57	2	0	1	1	0	0
+"soil"	"p__Campylobacterota||c__Campylobacteria"	7693	57	21	0	1	1	0	0
+"soil"	"p__Chlamydiota||c__Chlamydiia"	7693	57	6	0	1	1	0	0
+"soil"	"p__Chloroflexota||c__Anaerolineae"	7693	57	154	2	0.316641656449808	1	3.50877192982456	1.75279106858054
+"soil"	"p__Chloroflexota||c__Chloroflexia"	7693	57	9	0	1	1	0	0
+"soil"	"p__Chloroflexota||c__Dehalococcoidia"	7693	57	15	0	1	1	0	0
+"soil"	"p__Chloroflexota||c__Limnocylindria"	7693	57	3	0	1	1	0	0
+"soil"	"p__Chloroflexota||c__UBA6077"	7693	57	1	0	1	1	0	0
+"soil"	"p__Cloacimonadota||c__Cloacimonadia"	7693	57	17	0	1	1	0	0
+"soil"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	57	54	0	1	1	0	0
+"soil"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	57	44	0	1	1	0	0
+"soil"	"p__Deinococcota||c__Deinococci"	7693	57	12	0	1	1	0	0
+"soil"	"p__Dependentiae||c__Babeliae"	7693	57	13	0	1	1	0	0
+"soil"	"p__Desulfobacterota_B||c__Binatia"	7693	57	3	0	1	1	0	0
+"soil"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	57	23	0	1	1	0	0
+"soil"	"p__Desulfobacterota||c__Desulfobaccia"	7693	57	4	0	1	1	0	0
+"soil"	"p__Desulfobacterota||c__Desulfobacteria"	7693	57	15	0	1	1	0	0
+"soil"	"p__Desulfobacterota||c__Desulfobulbia"	7693	57	4	0	1	1	0	0
+"soil"	"p__Desulfobacterota||c__Desulfomonilia"	7693	57	8	0	1	1	0	0
+"soil"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	57	27	0	1	1	0	0
+"soil"	"p__Desulfobacterota||c__Syntrophia"	7693	57	17	0	1	1	0	0
+"soil"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	57	4	0	1	1	0	0
+"soil"	"p__DUMJ01||c__DUMJ01"	7693	57	1	0	1	1	0	0
+"soil"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	57	4	0	1	1	0	0
+"soil"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	57	9	0	1	1	0	0
+"soil"	"p__Elusimicrobiota||c__Endomicrobia"	7693	57	1	0	1	1	0	0
+"soil"	"p__Elusimicrobiota||c__UBA8919"	7693	57	1	0	1	1	0	0
+"soil"	"p__Eremiobacterota||c__Xenobia"	7693	57	8	0	1	1	0	0
+"soil"	"p__Fibrobacterota||c__Fibrobacteria"	7693	57	1	0	1	1	0	0
+"soil"	"p__Fusobacteriota||c__Fusobacteriia"	7693	57	12	0	1	1	0	0
+"soil"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	57	41	0	1	1	0	0
+"soil"	"p__Goldbacteria||c__PGYV01"	7693	57	1	0	1	1	0	0
+"soil"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	57	3	0	1	1	0	0
+"soil"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	57	5	0	1	1	0	0
+"soil"	"p__KSB1||c__UBA2214"	7693	57	4	0	1	1	0	0
+"soil"	"p__Myxococcota_A||c__UBA9160"	7693	57	5	0	1	1	0	0
+"soil"	"p__Myxococcota||c__Bradymonadia"	7693	57	2	0	1	1	0	0
+"soil"	"p__Myxococcota||c__Myxococcia"	7693	57	17	0	1	1	0	0
+"soil"	"p__Myxococcota||c__Polyangia"	7693	57	82	0	1	1	0	0
+"soil"	"p__Myxococcota||c__UBA727"	7693	57	2	0	1	1	0	0
+"soil"	"p__Myxococcota||c__UBA796"	7693	57	8	0	1	1	0	0
+"soil"	"p__Myxococcota||c__UBA9042"	7693	57	1	0	1	1	0	0
+"soil"	"p__Myxococcota||c__WYAZ01"	7693	57	4	0	1	1	0	0
+"soil"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	57	1	0	1	1	0	0
+"soil"	"p__Nitrospirota||c__Nitrospiria"	7693	57	55	2	0.0623926881868006	1	3.50877192982456	4.90781499202552
+"soil"	"p__Omnitrophota||c__Koll11"	7693	57	10	0	1	1	0	0
+"soil"	"p__Omnitrophota||c__Omnitrophia"	7693	57	3	0	1	1	0	0
+"soil"	"p__Patescibacteria||c__ABY1"	7693	57	7	0	1	1	0	0
+"soil"	"p__Patescibacteria||c__Dojkabacteria"	7693	57	5	0	1	1	0	0
+"soil"	"p__Patescibacteria||c__Doudnabacteria"	7693	57	1	0	1	1	0	0
+"soil"	"p__Patescibacteria||c__Gracilibacteria"	7693	57	6	0	1	1	0	0
+"soil"	"p__Patescibacteria||c__JAEDAM01"	7693	57	6	0	1	1	0	0
+"soil"	"p__Patescibacteria||c__Microgenomatia"	7693	57	8	0	1	1	0	0
+"soil"	"p__Patescibacteria||c__Paceibacteria"	7693	57	35	0	1	1	0	0
+"soil"	"p__Patescibacteria||c__Saccharimonadia"	7693	57	38	0	1	1	0	0
+"soil"	"p__Patescibacteria||c__UBA1384"	7693	57	2	0	1	1	0	0
+"soil"	"p__Patescibacteria||c__WWE3"	7693	57	3	0	1	1	0	0
+"soil"	"p__Planctomycetota||c__Brocadiia"	7693	57	3	0	1	1	0	0
+"soil"	"p__Planctomycetota||c__GCA-2746535"	7693	57	1	0	1	1	0	0
+"soil"	"p__Planctomycetota||c__Phycisphaerae"	7693	57	86	0	1	1	0	0
+"soil"	"p__Planctomycetota||c__Planctomycetia"	7693	57	62	1	0.370565635197085	1	1.75438596491228	2.17685342388229
+"soil"	"p__Planctomycetota||c__Uabimicrobiia"	7693	57	2	0	1	1	0	0
+"soil"	"p__Planctomycetota||c__UBA1135"	7693	57	14	0	1	1	0	0
+"soil"	"p__Planctomycetota||c__UBA8742"	7693	57	5	0	1	1	0	0
+"soil"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	57	804	18	1.09920127431466e-05	0.000914535460229797	31.5789473684211	3.02160251374705
+"soil"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	57	2008	14	0.654152443799217	1	24.5614035087719	0.940990424267841
+"soil"	"p__Riflebacteria||c__Ozemobacteria"	7693	57	4	0	1	1	0	0
+"soil"	"p__Spirochaetota||c__Leptospirae"	7693	57	19	0	1	1	0	0
+"soil"	"p__Spirochaetota||c__Spirochaetia"	7693	57	38	0	1	1	0	0
+"soil"	"p__Spirochaetota||c__UBA4802"	7693	57	3	0	1	1	0	0
+"soil"	"p__Sumerlaeota||c__Sumerlaeia"	7693	57	2	0	1	1	0	0
+"soil"	"p__Synergistota||c__Synergistia"	7693	57	5	0	1	1	0	0
+"soil"	"p__Thermotogota||c__Thermotogae"	7693	57	3	0	1	1	0	0
+"soil"	"p__UBA10199||c__UBA10199"	7693	57	2	0	1	1	0	0
+"soil"	"p__UBP15||c__UBA6099"	7693	57	2	0	1	1	0	0
+"soil"	"p__UBP6||c__UBA1177"	7693	57	2	0	1	1	0	0
+"soil"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	57	12	0	1	1	0	0
+"soil"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	57	11	0	1	1	0	0
+"soil"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	57	100	0	1	1	0	0
+"soil"	"p__Wallbacteria||c__UBA9980"	7693	57	1	0	1	1	0	0
+"soil"	"p__WOR-3||c__WOR-3"	7693	57	1	0	1	1	0	0
+"soil"	"p__Zixibacteria||c__MSB-5A5"	7693	57	3	0	1	1	0	0
+"transportation or  hubs"	"p__AABM5-125-24||c__RPQS01"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Acidobacteriota||c__Aminicenantia"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Acidobacteriota||c__Blastocatellia"	7693	231	65	0	1	1	0	0
+"transportation or  hubs"	"p__Acidobacteriota||c__Holophagae"	7693	231	3	0	1	1	0	0
+"transportation or  hubs"	"p__Acidobacteriota||c__Terriglobia"	7693	231	29	0	1	1	0	0
+"transportation or  hubs"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	231	19	0	1	1	0	0
+"transportation or  hubs"	"p__Acidobacteriota||c__UBA6911"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	231	21	0	1	1	0	0
+"transportation or  hubs"	"p__Actinomycetota||c__Acidimicrobiia"	7693	231	64	0	1	1	0	0
+"transportation or  hubs"	"p__Actinomycetota||c__Actinomycetia"	7693	231	711	121	6.86088698338563e-66	1.14165159403537e-62	52.3809523809524	5.66760431317393
+"transportation or  hubs"	"p__Actinomycetota||c__Coriobacteriia"	7693	231	16	0	1	1	0	0
+"transportation or  hubs"	"p__Actinomycetota||c__Rubrobacteria"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Actinomycetota||c__Thermoleophilia"	7693	231	20	0	1	1	0	0
+"transportation or  hubs"	"p__Armatimonadota||c__Abditibacteria"	7693	231	3	0	1	1	0	0
+"transportation or  hubs"	"p__Armatimonadota||c__Fimbriimonadia"	7693	231	20	0	1	1	0	0
+"transportation or  hubs"	"p__Armatimonadota||c__JAAZEB01"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Armatimonadota||c__UBA5377"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Armatimonadota||c__UBA5829"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Atribacterota||c__JS1"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_A||c__Clostridia"	7693	231	802	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	231	4	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_B||c__Desulfotomaculia"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_B||c__Moorellia"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_B||c__Syntrophomonadia"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_B||c__TC1"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_C||c__Negativicutes"	7693	231	56	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_D||c__Dethiobacteria"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_E||c__DTU015"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_G||c__DTU084"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota_G||c__UBA4882"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bacillota||c__Bacilli"	7693	231	456	7	0.986226763663614	1	3.03030303030303	0.511230728335992
+"transportation or  hubs"	"p__Bacteroidota||c__Bacteroidia"	7693	231	1239	5	0.999999999999758	1	2.16450216450216	0.134394795411745
+"transportation or  hubs"	"p__Bacteroidota||c__Chlorobia"	7693	231	7	0	1	1	0	0
+"transportation or  hubs"	"p__Bacteroidota||c__Ignavibacteria"	7693	231	33	0	1	1	0	0
+"transportation or  hubs"	"p__Bacteroidota||c__JABWAT01"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bacteroidota||c__Kapabacteria"	7693	231	20	0	1	1	0	0
+"transportation or  hubs"	"p__Bacteroidota||c__Rhodothermia"	7693	231	4	0	1	1	0	0
+"transportation or  hubs"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	231	17	0	1	1	0	0
+"transportation or  hubs"	"p__Bdellovibrionota||c__FAC87"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bdellovibrionota||c__Oligoflexia"	7693	231	5	0	1	1	0	0
+"transportation or  hubs"	"p__Bdellovibrionota||c__UBA1018"	7693	231	4	0	1	1	0	0
+"transportation or  hubs"	"p__Bdellovibrionota||c__UBA2361"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Caldisericota||c__Caldisericia"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Campylobacterota||c__Campylobacteria"	7693	231	21	0	1	1	0	0
+"transportation or  hubs"	"p__Chlamydiota||c__Chlamydiia"	7693	231	6	0	1	1	0	0
+"transportation or  hubs"	"p__Chloroflexota||c__Anaerolineae"	7693	231	154	0	1	1	0	0
+"transportation or  hubs"	"p__Chloroflexota||c__Chloroflexia"	7693	231	9	0	1	1	0	0
+"transportation or  hubs"	"p__Chloroflexota||c__Dehalococcoidia"	7693	231	15	0	1	1	0	0
+"transportation or  hubs"	"p__Chloroflexota||c__Limnocylindria"	7693	231	3	0	1	1	0	0
+"transportation or  hubs"	"p__Chloroflexota||c__UBA6077"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Cloacimonadota||c__Cloacimonadia"	7693	231	17	0	1	1	0	0
+"transportation or  hubs"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	231	54	2	0.485691965382209	1	0.865800865800866	1.2334455667789
+"transportation or  hubs"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	231	44	0	1	1	0	0
+"transportation or  hubs"	"p__Deinococcota||c__Deinococci"	7693	231	12	1	0.306576289014226	1	0.432900432900433	2.77525252525253
+"transportation or  hubs"	"p__Dependentiae||c__Babeliae"	7693	231	13	0	1	1	0	0
+"transportation or  hubs"	"p__Desulfobacterota_B||c__Binatia"	7693	231	3	0	1	1	0	0
+"transportation or  hubs"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	231	23	0	1	1	0	0
+"transportation or  hubs"	"p__Desulfobacterota||c__Desulfobaccia"	7693	231	4	0	1	1	0	0
+"transportation or  hubs"	"p__Desulfobacterota||c__Desulfobacteria"	7693	231	15	0	1	1	0	0
+"transportation or  hubs"	"p__Desulfobacterota||c__Desulfobulbia"	7693	231	4	0	1	1	0	0
+"transportation or  hubs"	"p__Desulfobacterota||c__Desulfomonilia"	7693	231	8	0	1	1	0	0
+"transportation or  hubs"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	231	27	0	1	1	0	0
+"transportation or  hubs"	"p__Desulfobacterota||c__Syntrophia"	7693	231	17	0	1	1	0	0
+"transportation or  hubs"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	231	4	0	1	1	0	0
+"transportation or  hubs"	"p__DUMJ01||c__DUMJ01"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	231	4	0	1	1	0	0
+"transportation or  hubs"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	231	9	0	1	1	0	0
+"transportation or  hubs"	"p__Elusimicrobiota||c__Endomicrobia"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Elusimicrobiota||c__UBA8919"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Eremiobacterota||c__Xenobia"	7693	231	8	0	1	1	0	0
+"transportation or  hubs"	"p__Fibrobacterota||c__Fibrobacteria"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Fusobacteriota||c__Fusobacteriia"	7693	231	12	0	1	1	0	0
+"transportation or  hubs"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	231	41	0	1	1	0	0
+"transportation or  hubs"	"p__Goldbacteria||c__PGYV01"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	231	3	0	1	1	0	0
+"transportation or  hubs"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	231	5	0	1	1	0	0
+"transportation or  hubs"	"p__KSB1||c__UBA2214"	7693	231	4	0	1	1	0	0
+"transportation or  hubs"	"p__Myxococcota_A||c__UBA9160"	7693	231	5	0	1	1	0	0
+"transportation or  hubs"	"p__Myxococcota||c__Bradymonadia"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Myxococcota||c__Myxococcia"	7693	231	17	0	1	1	0	0
+"transportation or  hubs"	"p__Myxococcota||c__Polyangia"	7693	231	82	0	1	1	0	0
+"transportation or  hubs"	"p__Myxococcota||c__UBA727"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Myxococcota||c__UBA796"	7693	231	8	0	1	1	0	0
+"transportation or  hubs"	"p__Myxococcota||c__UBA9042"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Myxococcota||c__WYAZ01"	7693	231	4	0	1	1	0	0
+"transportation or  hubs"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Nitrospirota||c__Nitrospiria"	7693	231	55	0	1	1	0	0
+"transportation or  hubs"	"p__Omnitrophota||c__Koll11"	7693	231	10	0	1	1	0	0
+"transportation or  hubs"	"p__Omnitrophota||c__Omnitrophia"	7693	231	3	0	1	1	0	0
+"transportation or  hubs"	"p__Patescibacteria||c__ABY1"	7693	231	7	0	1	1	0	0
+"transportation or  hubs"	"p__Patescibacteria||c__Dojkabacteria"	7693	231	5	0	1	1	0	0
+"transportation or  hubs"	"p__Patescibacteria||c__Doudnabacteria"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Patescibacteria||c__Gracilibacteria"	7693	231	6	0	1	1	0	0
+"transportation or  hubs"	"p__Patescibacteria||c__JAEDAM01"	7693	231	6	0	1	1	0	0
+"transportation or  hubs"	"p__Patescibacteria||c__Microgenomatia"	7693	231	8	0	1	1	0	0
+"transportation or  hubs"	"p__Patescibacteria||c__Paceibacteria"	7693	231	35	0	1	1	0	0
+"transportation or  hubs"	"p__Patescibacteria||c__Saccharimonadia"	7693	231	38	0	1	1	0	0
+"transportation or  hubs"	"p__Patescibacteria||c__UBA1384"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Patescibacteria||c__WWE3"	7693	231	3	0	1	1	0	0
+"transportation or  hubs"	"p__Planctomycetota||c__Brocadiia"	7693	231	3	0	1	1	0	0
+"transportation or  hubs"	"p__Planctomycetota||c__GCA-2746535"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Planctomycetota||c__Phycisphaerae"	7693	231	86	0	1	1	0	0
+"transportation or  hubs"	"p__Planctomycetota||c__Planctomycetia"	7693	231	62	0	1	1	0	0
+"transportation or  hubs"	"p__Planctomycetota||c__Uabimicrobiia"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Planctomycetota||c__UBA1135"	7693	231	14	0	1	1	0	0
+"transportation or  hubs"	"p__Planctomycetota||c__UBA8742"	7693	231	5	0	1	1	0	0
+"transportation or  hubs"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	231	804	44	5.08966757136064e-05	0.00384963947215641	19.0476190476191	1.82255389718076
+"transportation or  hubs"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	231	2008	51	0.933895330457637	1	22.0779220779221	0.845843897138718
+"transportation or  hubs"	"p__Riflebacteria||c__Ozemobacteria"	7693	231	4	0	1	1	0	0
+"transportation or  hubs"	"p__Spirochaetota||c__Leptospirae"	7693	231	19	0	1	1	0	0
+"transportation or  hubs"	"p__Spirochaetota||c__Spirochaetia"	7693	231	38	0	1	1	0	0
+"transportation or  hubs"	"p__Spirochaetota||c__UBA4802"	7693	231	3	0	1	1	0	0
+"transportation or  hubs"	"p__Sumerlaeota||c__Sumerlaeia"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Synergistota||c__Synergistia"	7693	231	5	0	1	1	0	0
+"transportation or  hubs"	"p__Thermotogota||c__Thermotogae"	7693	231	3	0	1	1	0	0
+"transportation or  hubs"	"p__UBA10199||c__UBA10199"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__UBP15||c__UBA6099"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__UBP6||c__UBA1177"	7693	231	2	0	1	1	0	0
+"transportation or  hubs"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	231	12	0	1	1	0	0
+"transportation or  hubs"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	231	11	0	1	1	0	0
+"transportation or  hubs"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	231	100	0	1	1	0	0
+"transportation or  hubs"	"p__Wallbacteria||c__UBA9980"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__WOR-3||c__WOR-3"	7693	231	1	0	1	1	0	0
+"transportation or  hubs"	"p__Zixibacteria||c__MSB-5A5"	7693	231	3	0	1	1	0	0
+"wwtp"	"p__AABM5-125-24||c__RPQS01"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Acidobacteriota||c__Aminicenantia"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Acidobacteriota||c__Blastocatellia"	7693	226	65	0	1	1	0	0
+"wwtp"	"p__Acidobacteriota||c__Holophagae"	7693	226	3	0	1	1	0	0
+"wwtp"	"p__Acidobacteriota||c__Terriglobia"	7693	226	29	0	1	1	0	0
+"wwtp"	"p__Acidobacteriota||c__Thermoanaerobaculia"	7693	226	19	0	1	1	0	0
+"wwtp"	"p__Acidobacteriota||c__UBA6911"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Acidobacteriota||c__Vicinamibacteria"	7693	226	21	0	1	1	0	0
+"wwtp"	"p__Actinomycetota||c__Acidimicrobiia"	7693	226	64	5	0.0392986541399696	1	2.21238938053097	2.65936117256637
+"wwtp"	"p__Actinomycetota||c__Actinomycetia"	7693	226	711	20	0.61645094712137	1	8.84955752212389	0.957519634566795
+"wwtp"	"p__Actinomycetota||c__Coriobacteriia"	7693	226	16	1	0.379700565407503	1	0.442477876106195	2.1274889380531
+"wwtp"	"p__Actinomycetota||c__Rubrobacteria"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Actinomycetota||c__Thermoleophilia"	7693	226	20	0	1	1	0	0
+"wwtp"	"p__Armatimonadota||c__Abditibacteria"	7693	226	3	0	1	1	0	0
+"wwtp"	"p__Armatimonadota||c__Fimbriimonadia"	7693	226	20	0	1	1	0	0
+"wwtp"	"p__Armatimonadota||c__JAAZEB01"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Armatimonadota||c__UBA5377"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Armatimonadota||c__UBA5829"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Atribacterota||c__JS1"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bacillota_A||c__Clostridia"	7693	226	802	15	0.982356247078955	1	6.63716814159292	0.636655043806413
+"wwtp"	"p__Bacillota_A||c__Thermoanaerobacteria"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bacillota_A||c__Thermosediminibacteria"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bacillota_B||c__Desulfitobacteriia"	7693	226	4	0	1	1	0	0
+"wwtp"	"p__Bacillota_B||c__Desulfotomaculia"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bacillota_B||c__Moorellia"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Bacillota_B||c__Syntrophomonadia"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Bacillota_B||c__TC1"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bacillota_C||c__Negativicutes"	7693	226	56	1	0.812854567329149	1	0.442477876106195	0.607853982300885
+"wwtp"	"p__Bacillota_D||c__Dethiobacteria"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bacillota_E||c__DTU015"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bacillota_G||c__DTU084"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bacillota_G||c__UBA4882"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bacillota||c__Bacilli"	7693	226	456	7	0.983336855197777	1	3.09734513274336	0.522541142679708
+"wwtp"	"p__Bacteroidota||c__Bacteroidia"	7693	226	1239	27	0.96933015781001	1	11.9469026548673	0.74178791060447
+"wwtp"	"p__Bacteroidota||c__Chlorobia"	7693	226	7	0	1	1	0	0
+"wwtp"	"p__Bacteroidota||c__Ignavibacteria"	7693	226	33	0	1	1	0	0
+"wwtp"	"p__Bacteroidota||c__JABWAT01"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bacteroidota||c__Kapabacteria"	7693	226	20	0	1	1	0	0
+"wwtp"	"p__Bacteroidota||c__Rhodothermia"	7693	226	4	0	1	1	0	0
+"wwtp"	"p__Bdellovibrionota||c__Bacteriovoracia"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Bdellovibrionota||c__Bdellovibrionia"	7693	226	17	0	1	1	0	0
+"wwtp"	"p__Bdellovibrionota||c__FAC87"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bdellovibrionota||c__Oligoflexia"	7693	226	5	0	1	1	0	0
+"wwtp"	"p__Bdellovibrionota||c__UBA1018"	7693	226	4	0	1	1	0	0
+"wwtp"	"p__Bdellovibrionota||c__UBA2361"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Bipolaricaulota||c__Bipolaricaulia"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Caldisericota||c__Caldisericia"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Campylobacterota||c__Campylobacteria"	7693	226	21	4	0.00292816280454556	0.157176222798833	1.76991150442478	6.48377581120944
+"wwtp"	"p__Chlamydiota||c__Chlamydiia"	7693	226	6	0	1	1	0	0
+"wwtp"	"p__Chloroflexota||c__Anaerolineae"	7693	226	154	2	0.944323519195674	1	0.88495575221239	0.442075623491553
+"wwtp"	"p__Chloroflexota||c__Chloroflexia"	7693	226	9	0	1	1	0	0
+"wwtp"	"p__Chloroflexota||c__Dehalococcoidia"	7693	226	15	0	1	1	0	0
+"wwtp"	"p__Chloroflexota||c__Limnocylindria"	7693	226	3	0	1	1	0	0
+"wwtp"	"p__Chloroflexota||c__UBA6077"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Cloacimonadota||c__Cloacimonadia"	7693	226	17	0	1	1	0	0
+"wwtp"	"p__Cyanobacteriota||c__Cyanobacteriia"	7693	226	54	0	1	1	0	0
+"wwtp"	"p__Cyanobacteriota||c__Vampirovibrionia"	7693	226	44	0	1	1	0	0
+"wwtp"	"p__Deinococcota||c__Deinococci"	7693	226	12	0	1	1	0	0
+"wwtp"	"p__Dependentiae||c__Babeliae"	7693	226	13	0	1	1	0	0
+"wwtp"	"p__Desulfobacterota_B||c__Binatia"	7693	226	3	0	1	1	0	0
+"wwtp"	"p__Desulfobacterota_F||c__Desulfuromonadia"	7693	226	23	0	1	1	0	0
+"wwtp"	"p__Desulfobacterota||c__Desulfobaccia"	7693	226	4	0	1	1	0	0
+"wwtp"	"p__Desulfobacterota||c__Desulfobacteria"	7693	226	15	0	1	1	0	0
+"wwtp"	"p__Desulfobacterota||c__Desulfobulbia"	7693	226	4	0	1	1	0	0
+"wwtp"	"p__Desulfobacterota||c__Desulfomonilia"	7693	226	8	0	1	1	0	0
+"wwtp"	"p__Desulfobacterota||c__Desulfovibrionia"	7693	226	27	1	0.553563006020489	1	0.442477876106195	1.26073418551295
+"wwtp"	"p__Desulfobacterota||c__Syntrophia"	7693	226	17	1	0.397961301660975	1	0.442477876106195	2.00234252993233
+"wwtp"	"p__Desulfobacterota||c__Syntrophobacteria"	7693	226	4	0	1	1	0	0
+"wwtp"	"p__DUMJ01||c__DUMJ01"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Eisenbacteria||c__RBG-16-71-46"	7693	226	4	0	1	1	0	0
+"wwtp"	"p__Elusimicrobiota||c__Elusimicrobia"	7693	226	9	0	1	1	0	0
+"wwtp"	"p__Elusimicrobiota||c__Endomicrobia"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Elusimicrobiota||c__UBA8919"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Eremiobacterota||c__Xenobia"	7693	226	8	0	1	1	0	0
+"wwtp"	"p__Fibrobacterota||c__Fibrobacteria"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Fusobacteriota||c__Fusobacteriia"	7693	226	12	3	0.00452253757945985	0.22804553127943	1.32743362831858	8.50995575221239
+"wwtp"	"p__Gemmatimonadota||c__Gemmatimonadetes"	7693	226	41	0	1	1	0	0
+"wwtp"	"p__Goldbacteria||c__PGYV01"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Hydrogenedentota||c__Hydrogenedentia"	7693	226	3	0	1	1	0	0
+"wwtp"	"p__Krumholzibacteriota||c__Krumholzibacteria"	7693	226	5	1	0.13854022904334	1	0.442477876106195	6.80796460176991
+"wwtp"	"p__KSB1||c__UBA2214"	7693	226	4	0	1	1	0	0
+"wwtp"	"p__Myxococcota_A||c__UBA9160"	7693	226	5	0	1	1	0	0
+"wwtp"	"p__Myxococcota||c__Bradymonadia"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Myxococcota||c__Myxococcia"	7693	226	17	0	1	1	0	0
+"wwtp"	"p__Myxococcota||c__Polyangia"	7693	226	82	0	1	1	0	0
+"wwtp"	"p__Myxococcota||c__UBA727"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Myxococcota||c__UBA796"	7693	226	8	0	1	1	0	0
+"wwtp"	"p__Myxococcota||c__UBA9042"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Myxococcota||c__WYAZ01"	7693	226	4	0	1	1	0	0
+"wwtp"	"p__Nitrospirota||c__9FT-COMBO-42-15"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Nitrospirota||c__Nitrospiria"	7693	226	55	0	1	1	0	0
+"wwtp"	"p__Omnitrophota||c__Koll11"	7693	226	10	0	1	1	0	0
+"wwtp"	"p__Omnitrophota||c__Omnitrophia"	7693	226	3	0	1	1	0	0
+"wwtp"	"p__Patescibacteria||c__ABY1"	7693	226	7	0	1	1	0	0
+"wwtp"	"p__Patescibacteria||c__Dojkabacteria"	7693	226	5	0	1	1	0	0
+"wwtp"	"p__Patescibacteria||c__Doudnabacteria"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Patescibacteria||c__Gracilibacteria"	7693	226	6	0	1	1	0	0
+"wwtp"	"p__Patescibacteria||c__JAEDAM01"	7693	226	6	0	1	1	0	0
+"wwtp"	"p__Patescibacteria||c__Microgenomatia"	7693	226	8	0	1	1	0	0
+"wwtp"	"p__Patescibacteria||c__Paceibacteria"	7693	226	35	0	1	1	0	0
+"wwtp"	"p__Patescibacteria||c__Saccharimonadia"	7693	226	38	0	1	1	0	0
+"wwtp"	"p__Patescibacteria||c__UBA1384"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Patescibacteria||c__WWE3"	7693	226	3	0	1	1	0	0
+"wwtp"	"p__Planctomycetota||c__Brocadiia"	7693	226	3	0	1	1	0	0
+"wwtp"	"p__Planctomycetota||c__GCA-2746535"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Planctomycetota||c__Phycisphaerae"	7693	226	86	0	1	1	0	0
+"wwtp"	"p__Planctomycetota||c__Planctomycetia"	7693	226	62	0	1	1	0	0
+"wwtp"	"p__Planctomycetota||c__Uabimicrobiia"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Planctomycetota||c__UBA1135"	7693	226	14	0	1	1	0	0
+"wwtp"	"p__Planctomycetota||c__UBA8742"	7693	226	5	0	1	1	0	0
+"wwtp"	"p__Pseudomonadota||c__Alphaproteobacteria"	7693	226	804	16	0.968996989618539	1	7.07964601769912	0.677409413111434
+"wwtp"	"p__Pseudomonadota||c__Gammaproteobacteria"	7693	226	2008	120	1.74689316571457e-18	3.7892677124857e-16	53.0973451327434	2.03425237104679
+"wwtp"	"p__Riflebacteria||c__Ozemobacteria"	7693	226	4	0	1	1	0	0
+"wwtp"	"p__Spirochaetota||c__Leptospirae"	7693	226	19	0	1	1	0	0
+"wwtp"	"p__Spirochaetota||c__Spirochaetia"	7693	226	38	0	1	1	0	0
+"wwtp"	"p__Spirochaetota||c__UBA4802"	7693	226	3	0	1	1	0	0
+"wwtp"	"p__Sumerlaeota||c__Sumerlaeia"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Synergistota||c__Synergistia"	7693	226	5	0	1	1	0	0
+"wwtp"	"p__Thermotogota||c__Thermotogae"	7693	226	3	0	1	1	0	0
+"wwtp"	"p__UBA10199||c__UBA10199"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__UBP15||c__UBA6099"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__UBP6||c__UBA1177"	7693	226	2	0	1	1	0	0
+"wwtp"	"p__Verrucomicrobiota||c__Kiritimatiellia"	7693	226	12	0	1	1	0	0
+"wwtp"	"p__Verrucomicrobiota||c__Lentisphaeria"	7693	226	11	0	1	1	0	0
+"wwtp"	"p__Verrucomicrobiota||c__Verrucomicrobiae"	7693	226	100	0	1	1	0	0
+"wwtp"	"p__Wallbacteria||c__UBA9980"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__WOR-3||c__WOR-3"	7693	226	1	0	1	1	0	0
+"wwtp"	"p__Zixibacteria||c__MSB-5A5"	7693	226	3	0	1	1	0	0

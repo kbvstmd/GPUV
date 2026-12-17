@@ -1,0 +1,7 @@
+context	loci
+called_viral_full_overlap	758
+full_reference_no_detected_virus_at_hit	67
+called_viral_partial_overlap	32
+plasmid_context	10
+window_no_detected_virus_at_hit	9
+window_no_virus_but_nearby_hallmark	2

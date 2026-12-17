@@ -1,0 +1,3 @@
+subset	metric	n_loci	n_sources	n_votu	n_references	closer_votu	closer_bacterial	median_distance_votu	median_distance_bacterial	mean_source_median_contrast	CI95_low	CI95_high	p	p_method	Q_BH_five_tests	viral_pct
+common_1kb	gc	307	141	154	205	168	139	1.99416826672562	2.1892695032755	0.830012354904719	0.176398192355282	1.6218837806475	0.01378	49999_sign_flips_plus_one	0.017225	54.7231270358306
+common_1kb	k4	307	141	154	205	201	106	0.140888391537963	0.152815597110777	0.0159313508998541	0.00692543228217115	0.027191767444929	0.00024	49999_sign_flips_plus_one	4e-04	65.4723127035831

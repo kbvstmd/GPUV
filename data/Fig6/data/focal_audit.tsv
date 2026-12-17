@@ -1,0 +1,150 @@
+﻿id	family	code	completeness	retained	method	CheckV_quality	L1_reference	L1_identity	SG	max_ref_coverage_of_candidate_pct
+k119_10622_flag=1_multi=8.0000_len=7099_ERR1332584	Papillomaviridae		99.43	1	AAI-based (high-confidence)	High-quality				
+k119_39887_flag=1_multi=26.9088_len=7861_ERR1332587	Papillomaviridae	PV09	100.0	1	AAI-based (high-confidence)	High-quality	HPV107_L1|lcl|Human	99.344		
+k119_57660_flag=3_multi=10.0014_len=7382_ERR1332587	Papillomaviridae		100.0	1	DTR (high-confidence)	Complete				
+k119_57661_flag=3_multi=11.0015_len=7464_ERR1332587	Papillomaviridae		100.0	1	DTR (high-confidence)	Complete				
+k119_57662_flag=3_multi=46.0064_len=7355_ERR1332587	Papillomaviridae		100.0	1	DTR (high-confidence)	Complete				
+k119_57664_flag=3_multi=30.0039_len=7782_ERR1332587	Papillomaviridae	PV10	100.0	1	DTR (high-confidence)	Complete	HPV8_L1|lcl|Human	99.806		
+k119_57665_flag=3_multi=18.0025_len=7221_ERR1332587	Papillomaviridae		100.0	1	DTR (high-confidence)	Complete				
+k119_57668_flag=3_multi=36.0049_len=7493_ERR1332587	Papillomaviridae	PV11	100.0	1	DTR (high-confidence)	Complete	HPV142_L1|lcl|Human	99.808		
+k119_57670_flag=3_multi=82.0112_len=7424_ERR1332587	Papillomaviridae	PV12	100.0	1	DTR (high-confidence)	Complete	HPV178_L1|lcl|Human	79.585		
+k119_57672_flag=3_multi=27.0037_len=7352_ERR1332587	Papillomaviridae	PV13	100.0	1	DTR (high-confidence)	Complete	HPV148_L1|lcl|Human	74.854		
+k119_57673_flag=3_multi=9.0012_len=7381_ERR1332587	Papillomaviridae		100.0	1	DTR (high-confidence)	Complete				
+k119_57677_flag=3_multi=16.0022_len=7448_ERR1332587	Papillomaviridae	PV14	100.0	1	DTR (high-confidence)	Complete	HPV123_L1|lcl|Human	99.936		
+k119_19472_flag=1_multi=266.0000_len=10034_ERR1332587	Papillomaviridae	PV15	100.0	1	AAI-based (high-confidence)	High-quality	HPV15_L1|lcl|Human	96.189		
+k119_185074_flag=3_multi=10.0013_len=7570_ERR1332588	Papillomaviridae	PV16	100.0	1	DTR (high-confidence)	Complete	HPV24_L1|lcl|Human	97.141		
+k119_185085_flag=3_multi=14.0019_len=7408_ERR1332588	Papillomaviridae		100.0	1	DTR (high-confidence)	Complete				
+k119_20559_flag=3_multi=16.0022_len=7542_ERR1332589	Papillomaviridae	PV17	100.0	1	DTR (high-confidence)	Complete	HPV110_L1|lcl|Human	100.000		
+k119_20560_flag=3_multi=16.0022_len=7528_ERR1332589	Papillomaviridae	PV18	100.0	1	DTR (high-confidence)	Complete	HPV182_L1|lcl|Human	93.233		
+k119_3228_flag=1_multi=17.0000_len=7541_ERR1332589	Papillomaviridae	PV19	100.0	1	AAI-based (high-confidence)	High-quality	HPV75_L1|lcl|Human	98.301		
+k119_128055_flag=3_multi=15.0021_len=7433_ERR1332591	Papillomaviridae	PV20	100.0	1	DTR (high-confidence)	Complete	HPV229_L1|lcl|Human	88.939		
+k119_128062_flag=3_multi=13.0026_len=5058_ERR1332591	Polyomaviridae		100.0	1	DTR (high-confidence)	Complete				
+k119_128080_flag=3_multi=67.0091_len=7447_ERR1332591	Papillomaviridae	PV21	100.0	1	DTR (high-confidence)	Complete	HPV225_L1|lcl|Human	91.747		
+k119_128082_flag=3_multi=91.0125_len=7407_ERR1332591	Papillomaviridae	PV22	100.0	1	DTR (high-confidence)	Complete	HPV116_L1|lcl|Human	72.901		
+k119_128084_flag=3_multi=90.0125_len=7345_ERR1332591	Papillomaviridae	PV23	100.0	1	DTR (high-confidence)	Complete	HPV112_L1|lcl|Human	90.265		
+k119_28499_flag=1_multi=69.0537_len=7555_ERR1332595	Papillomaviridae	PV24	100.0	1	AAI-based (high-confidence)	High-quality	HPV38_L1|lcl|Human	99.935		
+k119_22678_flag=3_multi=78.0097_len=8152_ERR1332596	Papillomaviridae	PV25	100.0	1	DTR (high-confidence)	Complete	HPV90_L1|lcl|Human	100.000		
+k119_2966_flag=1_multi=487.8070_len=15256_ERR1332599	Papillomaviridae	PV26	100.0	1	AAI-based (high-confidence)	High-quality	HPV21_L1|lcl|Human	99.615		
+k119_14736_flag=1_multi=10.0000_len=7220_ERR1332599	Papillomaviridae		99.35	1	AAI-based (high-confidence)	High-quality				
+k119_55312_flag=1_multi=14.9610_len=8012_ERR1332599	Papillomaviridae	PV27	100.0	1	AAI-based (high-confidence)	High-quality	HPV82_L1|lcl|Human	92.394		
+k119_59479_flag=3_multi=12.0016_len=7433_ERR1332599	Papillomaviridae	PV28	100.0	1	DTR (high-confidence)	Complete	HPV178_L1|lcl|Human	99.284		
+k119_59541_flag=3_multi=13.0018_len=7419_ERR1332599	Papillomaviridae	PV29	100.0	1	DTR (high-confidence)	Complete	HPV230_L1|lcl|Human	99.805		
+k119_292927_flag=1_multi=53.0000_len=7455_ERR1332600	Papillomaviridae	PV30	99.56	1	AAI-based (high-confidence)	High-quality	HPV23_L1|lcl|Human	85.265		
+k119_10938_flag=3_multi=9.6608_len=7522_ERR1332601	Papillomaviridae	PV31	100.0	1	DTR (high-confidence)	Complete	HPV209_L1|lcl|Human	96.063		
+k119_198659_flag=3_multi=18.0025_len=7252_ERR1332604	Papillomaviridae	PV32	100.0	1	DTR (high-confidence)	Complete	HPV200_L1|lcl|Human	90.485		
+k119_38349_flag=3_multi=14.0019_len=7574_ERR1332607	Papillomaviridae	PV33	100.0	1	DTR (high-confidence)	Complete	HPV92_L1|lcl|Human	99.935		
+k119_33593_flag=1_multi=18.0000_len=7409_ERR1332607	Papillomaviridae	PV34	98.78	1	AAI-based (high-confidence)	High-quality	HPV182_L1|lcl|Human	98.299		
+k119_710910_flag=3_multi=10.0013_len=7540_ERR1332615	Papillomaviridae	PV35	100.0	1	DTR (high-confidence)	Complete	HPV37_L1|lcl|Human	100.000		
+k119_20405_flag=3_multi=144.0184_len=7939_ERR1332636	Papillomaviridae	PV36	100.0	1	DTR (high-confidence)	Complete	HPV3_L1|lcl|Human	99.472		
+k141_58085_flag=0_multi=10.1964_len=5238_SRR13740823	Herpesviridae	H27		0		Not-determined			0.00980926	2.6346
+k141_230844_flag=1_multi=6.0000_len=6654_SRR14141931	Parvoviridae		96.13	1	HMM-based (lower-bound)	High-quality				
+k141_171430_flag=1_multi=28.1412_len=10787_SRR16123787	Poxviridae	P07	100.0	1	HMM-based (lower-bound)	High-quality			0.01255168	3.838
+NODE_431_length_7215_cov_4.101816_ERR2699811	Papillomaviridae		99.76	1	AAI-based (high-confidence)	High-quality				
+NODE_263_length_7591_cov_8.65857_haib18CEM5332_HK7G5CCXY_SL310941	Papillomaviridae		100.0	1	DTR (high-confidence)	Complete				
+NODE_3_length_7951_cov_6.60461_haib18CEM5332_HK7G5CCXY_SL311028	Papillomaviridae	PV01	100.0	1	DTR (high-confidence)	Complete	HPV117_L1|lcl|Human	100.000		
+NODE_5_length_7567_cov_11.3032_haib18CEM5332_HMCMJCCXY_SL335711	Papillomaviridae	PV02	100.0	1	AAI-based (high-confidence)	High-quality	HPV115_L1|lcl|Human	99.610		
+NODE_6_length_7317_cov_68.4393_haib18CEM5332_HMCMJCCXY_SL335711	Papillomaviridae		100.0	1	DTR (high-confidence)	Complete				
+NODE_246_length_7886_cov_12.1499_haib18CEM5332_HMCMJCCXY_SL335728	Papillomaviridae	PV03	100.0	1	DTR (high-confidence)	Complete	HPV27_L1|lcl|Human	99.732		
+NODE_5_length_7604_cov_8.65293_haib18CEM5332_HMGW3CCXY_SL342429	Papillomaviridae	PV04	100.0	1	DTR (high-confidence)	Complete	HPV76_L1|lcl|Human	99.804		
+NODE_3_length_7568_cov_18.2895_haib18CEM5332_HMGW3CCXY_SL342430	Papillomaviridae	PV05	100.0	1	DTR (high-confidence)	Complete	HPV196_L1|lcl|Human	80.561		
+NODE_1954_length_8307_cov_14.469583_SRR10613511	Papillomaviridae	PV06	100.0	1	AAI-based (high-confidence)	High-quality	CPV21_L1|lcl|Canis	99.606		
+k141_924560_flag=1_multi=17.5101_len=5718_SRR10613527	Poxviridae	P15		0		Not-determined			0.0	0
+k141_1991193_flag=1_multi=5.0000_len=5438_SRR10769902	Papillomaviridae			0		Not-determined				
+NODE_26_length_7505_cov_7.105503_SRR11177103	Papillomaviridae	PV07	100.0	1	DTR (high-confidence)	Complete	HPV209_L1|lcl|Human	79.135		
+NODE_45_length_5392_cov_6.639123_SRR12002718	Polyomaviridae		100.0	1	DTR (high-confidence)	Complete				
+NODE_4_length_7925_cov_9.088691_SRR12002739	Herpesviridae	H03	100.0	1	AAI-based (medium-confidence)	High-quality			0.00675076	1.4385
+k141_336980_flag=0_multi=16.2719_len=77380_SRR5460459	Herpesviridae	H22	100.0	1	HMM-based (lower-bound)	High-quality			0.01898048	1.4577
+k141_556946_flag=1_multi=3697.0000_len=30875_SRR6399488	Herpesviridae	H26	100.0	1	HMM-based (lower-bound)	High-quality			0.0	0
+k141_12887_flag=1_multi=40.6716_len=6567_SRR6399529	Herpesviridae	H16		0		Not-determined			0.00726341	1.5075
+k141_106700_flag=1_multi=20.3060_len=5160_SRR6399746	Herpesviridae	H14		0		Not-determined			0.0	0
+k141_90621_flag=0_multi=2050.0000_len=48211_SRR6399988	Parvoviridae		100.0	1	HMM-based (lower-bound)	High-quality				
+k141_4076276_flag=0_multi=13.4926_len=47577_SRR6837555	Herpesviridae	H24	100.0	1	HMM-based (lower-bound)	High-quality			0.01195368	1.589
+k141_624129_flag=1_multi=130.8990_len=5685_SRR6846446	Parvoviridae		100.0	1	AAI-based (high-confidence)	High-quality				
+k141_3989_flag=3_multi=10.0013_len=8001_SRR8188224	Papillomaviridae	PV08	100.0	1	DTR (high-confidence)	Complete	HPV2_L1|lcl|Human	99.933		
+k141_6577269_flag=0_multi=10.5940_len=11061_SRR8239393	Poxviridae	P13		0		Not-determined			0.0	0
+k141_5433_flag=1_multi=86.7118_len=5447_SRR8299389	Parvoviridae		93.43	1	AAI-based (medium-confidence)	High-quality				
+k141_29287_flag=1_multi=12.9948_len=51275_SRR9827768	Poxviridae	P11	100.0	1	HMM-based (lower-bound)	High-quality			0.00658679	1.492
+k141_2238379_flag=1_multi=6.0000_len=5057_SRR9852173	Poxviridae	P08		0		Not-determined			0.0	0
+NODE_60_length_12254_cov_28.0283_haib17DB4959_H3MGVCCXY_SL259899	Papillomaviridae	PV38	100.0	1	AAI-based (high-confidence)	High-quality	HPV47_L1|lcl|Human	98.123		
+NODE_133_length_7784_cov_82.9918_haib17DB4959_H3MGVCCXY_SL259899	Papillomaviridae	PV39	100.0	1	DTR (high-confidence)	Complete	HPV20_L1|lcl|Human	98.644		
+NODE_88_length_7284_cov_16.1804_haib17DB4959_H3MGVCCXY_SL259987	Papillomaviridae	PV40	100.0	1	DTR (high-confidence)	Complete	HPV175_L1|lcl|Human	99.010		
+NODE_1_length_9971_cov_15.7193_haib17DB4959_HTWH2CCXY_SL363939	Papillomaviridae	PV41	100.0	1	DTR (high-confidence)	Complete	HPV206_L1|lcl|Human	96.647		
+NODE_7_length_7417_cov_14.3165_haib17KIU4866_HTWH2CCXY_SL364069	Papillomaviridae	PV42	100.0	1	DTR (high-confidence)	Complete	HPV174_L1|lcl|Human	93.639		
+NODE_3_length_7971_cov_1126.59_haib17KIU4866_HTWH2CCXY_SL364145	Parvoviridae		100.0	1	AAI-based (medium-confidence)	High-quality				
+NODE_353_length_7413_cov_7.12965_sossowski_BarcelonaNov2018_CSD16-BCN-170-29786-TGCAGCTA-CCTAGAGT	Papillomaviridae	PV43	100.0	1	DTR (high-confidence)	Complete	HPV133_L1|lcl|Human	99.615		
+NODE_251_length_7112_cov_4.15446_sossowski_BarcelonaNov2018_MS054-29787-CGAGGCTG-TATCCTCT	Papillomaviridae	PV44	94.81	1	AAI-based (high-confidence)	High-quality	HPV111_L1|lcl|Human	99.869		
+NODE_10474_length_5309_cov_75.974115_ERR1713358	Parvoviridae		90.3	1	AAI-based (medium-confidence)	High-quality				
+NODE_11385_length_5006_cov_7.208852_ERR1713358	Parvoviridae		93.02	1	AAI-based (medium-confidence)	High-quality				
+NODE_1358_length_9042_cov_3.271615_ERR1713364	Poxviridae	P03		0		Not-determined			0.0	0
+NODE_83_length_46577_cov_9.583401_ERR2592253	Herpesviridae	H10	80.64	0	HMM-based (lower-bound)	Medium-quality			0.00114571	0.1932
+k141_2216838_flag=3_multi=30.0039_len=7890_ERR2592283	Papillomaviridae	PV37	100.0	1	DTR (high-confidence)	Complete	HPV5_L1|lcl|Human	96.003		
+k141_352668_flag=3_multi=26.2172_len=5380_ERR2592333	Parvoviridae		100.0	1	DTR (high-confidence)	Complete				
+k141_1524618_flag=0_multi=6.0000_len=5487_SRR11088448	Poxviridae	P06		0		Not-determined			0.0	0
+k141_94475_flag=1_multi=409.0000_len=5487_SRR13347738	Parvoviridae		100.0	1	AAI-based (high-confidence)	High-quality				
+k141_117305_flag=0_multi=9.9927_len=54704_SRR13867565	Herpesviridae	H15	100.0	1	HMM-based (lower-bound)	High-quality			0.00401223	1.1626
+k141_342406_flag=0_multi=132.3610_len=133190_SRR6837556	Herpesviridae	H23	100.0	1	HMM-based (lower-bound)	High-quality			0.01962865	2.9304
+k141_3633029_flag=1_multi=315.0076_len=6172_SRR6846452	Parvoviridae		100.0	1	AAI-based (medium-confidence)	High-quality				
+k141_3195432_flag=1_multi=37.0000_len=5008_SRR6846453	Parvoviridae		96.94	1	AAI-based (high-confidence)	High-quality				
+k141_26548_flag=1_multi=39.0000_len=5951_SRR6846453	Parvoviridae		96.06	1	HMM-based (lower-bound)	High-quality				
+k141_97673_flag=0_multi=29.7672_len=5622_SRR8573790	Parvoviridae		100.0	1	ITR (high-confidence)	Complete				
+k141_274174_flag=3_multi=10.0005_len=19297_SRR8573790	Herpesviridae	H19	100.0	1	DTR (high-confidence)	Complete			0.00378515	0.7929
+NODE_2_length_7856_cov_10.5383_haib18CEM5432_HTVVJCCXY_SL366924	Papillomaviridae	PV45	100.0	1	DTR (high-confidence)	Complete	HPV1_L1|lcl|Human	99.867		
+NODE_42_length_5374_cov_722.896_haib18CEM5432_HTVVJCCXY_SL366956	Parvoviridae		100.0	1	ITR (high-confidence)	Complete				
+NODE_3_length_7279_cov_9.28862_haib18CEM5453_HMCMJCCXY_SL336423	Papillomaviridae	PV46	100.0	1	DTR (high-confidence)	Complete	HPV147_L1|lcl|Human	99.745		
+NODE_9_length_119343_cov_9.72925_haib18CEM5453_HMGN5CCXY_SL344671	Herpesviridae	H01	69.78	0	HMM-based (lower-bound)	Medium-quality			0.00207026	0.2187
+NODE_21_length_5201_cov_14.5305_haib18CEM5453_HMGN5CCXY_SL344676	Parvoviridae		100.0	1	ITR (high-confidence)	Complete				
+NODE_263_length_5332_cov_16.5903_haib18CEM5453_HMGN5CCXY_SL344691	Polyomaviridae		100.0	1	DTR (high-confidence)	Complete				
+NODE_43_length_7434_cov_19.5105_haib18CEM5453_HMGW3CCXY_SL342338	Papillomaviridae	PV47	100.0	1	DTR (high-confidence)	Complete	HPV100_L1|lcl|Human	99.408		
+NODE_7_length_8335_cov_8.11449_haib18CEM5453_HNGH3CCXY_SL344529	Papillomaviridae	PV48	100.0	1	AAI-based (high-confidence)	High-quality	HPV14_L1|lcl|Human	98.523		
+NODE_90_length_7979_cov_10.1073_haib18CEM5453_HNHKFCCXY_SL345924	Papillomaviridae	PV49	100.0	1	AAI-based (high-confidence)	High-quality	HPV94_L1|lcl|Human	99.538		
+NODE_109_length_7554_cov_36.8225_haib18CEM5453_HT5YVCCXY_SL357347	Papillomaviridae	PV50	100.0	1	DTR (high-confidence)	Complete	HPV152_L1|lcl|Human	93.815		
+NODE_1_length_18539_cov_26.4273_haib18CEM5453_HTWHWCCXY_SL363407	Herpesviridae	H05	100.0	1	HMM-based (lower-bound)	High-quality			0.01071987	1.5373
+k141_251878_flag=0_multi=20.5207_len=24469_SRR10083242	Herpesviridae	H18		0		Not-determined			0.00188056	0.5517
+k141_1396288_flag=1_multi=38.7746_len=8065_SRR10083272	Herpesviridae	H17	94.66	1	AAI-based (medium-confidence)	High-quality			0.0	0
+k141_598862_flag=1_multi=10.1243_len=24532_SRR12632058	Herpesviridae	H28	100.0	1	AAI-based (medium-confidence)	High-quality			0.00198999	0.3424
+k141_316163_flag=0_multi=8.9939_len=28953_SRR1506987	Herpesviridae	H20	91.54	1	AAI-based (medium-confidence)	High-quality			0.00876686	1.9376
+k141_1210258_flag=0_multi=7.9985_len=106191_SRR15237815	Poxviridae	P05	100.0	1	HMM-based (lower-bound)	High-quality			0.27056019	1.0283
+k141_900614_flag=0_multi=7.0000_len=7874_SRR5423073	Herpesviridae	H31		0		Not-determined			0.01240915	3.0099
+k141_67303_flag=1_multi=1.0000_len=5366_SRR5487605	Herpesviridae	H30		0		Not-determined			0.02012712	3.5781
+NODE_514_length_5466_cov_9.78488_haib17CEM4890_H2NYMCCXY_SL254800	Polyomaviridae		100.0	1	AAI-based (high-confidence)	High-quality				
+NODE_8_length_185081_cov_15.6822_haib17CEM4890_H3KHWCCXY_SL263319	Herpesviridae	H08		0		Not-determined			0.00160021	0.3128
+NODE_119_length_7475_cov_12.8987_haib17CEM4890_H3KHWCCXY_SL263360	Papillomaviridae	PV51	100.0	1	AAI-based (high-confidence)	High-quality	HPV149_L1|lcl|Human	83.614		
+NODE_9_length_7236_cov_5.75491_haib17CEM4890_H75CGCCXY_SL263691	Papillomaviridae	PV52	97.46	1	AAI-based (high-confidence)	High-quality	HPV224_L1|lcl|Human	98.184		
+NODE_24_length_7364_cov_4.40129_haib17CEM4890_H75CGCCXY_SL263715	Papillomaviridae	PV53	98.17	1	AAI-based (high-confidence)	High-quality	HPV122_L1|lcl|Human	99.869		
+NODE_6_length_7728_cov_5.01199_haib17CEM4890_H7KYMCCXY_SL273054	Papillomaviridae	PV54	100.0	1	DTR (high-confidence)	Complete	HPV12_L1|lcl|Human	100.000		
+NODE_40_length_7448_cov_15.2593_haib17CEM4890_H7KYMCCXY_SL273121	Herpesviridae	H04	100.0	1	AAI-based (medium-confidence)	High-quality			0.0	0
+NODE_716_length_10959_cov_18.7015_haib17CEM4890_HKC32ALXX_SL254711	Papillomaviridae	PV55	100.0	1	DTR (high-confidence)	Complete	HPV23_L1|lcl|Human	99.671		
+NODE_1086_length_7974_cov_44.568_haib17CEM4890_HKC32ALXX_SL254711	Papillomaviridae	PV56	100.0	1	DTR (high-confidence)	Complete	HPV10_L1|lcl|Human	100.000		
+NODE_1278_length_6972_cov_8.82319_haib17CEM4890_HKC32ALXX_SL254711	Papillomaviridae	PV57	93.04	1	AAI-based (high-confidence)	High-quality	HPV151_L1|lcl|Human	83.151		
+NODE_623_length_5284_cov_12.8812_haib17CEM4890_HKC32ALXX_SL254721	Polyomaviridae		100.0	1	DTR (high-confidence)	Complete				
+NODE_543_length_7456_cov_8.69261_haib17CEM4890_HKC32ALXX_SL254738	Papillomaviridae	PV58	99.05	1	AAI-based (high-confidence)	High-quality	HPV152_L1|lcl|Human	99.935		
+NODE_4140_length_7363_cov_14.4793_haib17CEM4890_HKC32ALXX_SL254761	Papillomaviridae	PV59	100.0	1	DTR (high-confidence)	Complete	HPV65_L1|lcl|Human	100.000		
+NODE_5_length_101871_cov_8.74189_haib17CEM4890_HTVVJCCXY_SL367009	Herpesviridae	H06		0		Not-determined			0.00242093	0.5801
+NODE_34_length_349258_cov_13.8791_haib17CEM4890_HTVVJCCXY_SL367014	Herpesviridae	H07		0		Not-determined			0.00107617	0.1185
+NODE_14_length_148817_cov_15.6393_haib17CEM4890_HTVVJCCXY_SL367032	Herpesviridae	H02	100.0	1	HMM-based (lower-bound)	High-quality			0.00249481	0.6612
+NODE_9_length_7411_cov_9.17251_haib17CEM5106_HCCGHCCXY_SL270213	Papillomaviridae	PV60	100.0	1	DTR (high-confidence)	Complete	HPV4_L1|lcl|Human	99.758		
+NODE_184_length_7293_cov_3.4913_haib17CEM5106_HCCGHCCXY_SL270464	Papillomaviridae	PV61	100.0	1	AAI-based (high-confidence)	High-quality	HPV190_L1|lcl|Human	87.695		
+NODE_40_length_107799_cov_22.8267_haib17CEM5106_HCY5JCCXY_SL269524	Poxviridae	P01	93.37	1	HMM-based (lower-bound)	High-quality			0.00354723	0.846
+NODE_2_length_7136_cov_7.22356_haib17CEM5241_HMGMHCCXY_SL343478	Papillomaviridae		94.58	1	AAI-based (medium-confidence)	High-quality				
+k141_1171530_flag=1_multi=5.0000_len=9609_SRR10036027	Poxviridae	P04		0		Not-determined			0.0	0
+k141_2480226_flag=1_multi=4.9201_len=11960_SRR10036030	Poxviridae	P09		0		Not-determined			0.0	0
+k141_1354480_flag=0_multi=8.9354_len=5589_SRR10036048	Parvoviridae		100.0	1	ITR (high-confidence)	Complete				
+k141_442263_flag=0_multi=19.0000_len=96597_SRR10036056	Herpesviridae	H25	100.0	1	HMM-based (lower-bound)	High-quality			0.00415413	1.0062
+NODE_6426_length_11053_cov_3.146481_SRR10036065	Herpesviridae	H13		0		Not-determined			0.0	0
+NODE_844_length_16778_cov_4.990672_SRR10036066	Herpesviridae	H12		0		Not-determined			0.0	0
+NODE_4938_length_5620_cov_3.514286_SRR10036067	Herpesviridae	H09		0		Not-determined			0.0	0
+k141_687822_flag=0_multi=5.6730_len=8407_SRR10036078	Poxviridae	P14		0		Not-determined			0.0	0
+k141_400248_flag=3_multi=11.0015_len=7506_SRR11177077	Papillomaviridae	PV62	100.0	1	DTR (high-confidence)	Complete	HPV22_L1|lcl|Human	97.429		
+k141_171357_flag=3_multi=24.0048_len=5093_SRR11177084	Polyomaviridae		100.0	1	DTR (high-confidence)	Complete				
+k141_3106071_flag=0_multi=12.8656_len=20197_SRR11674031	Poxviridae	P12	100.0	1	HMM-based (lower-bound)	High-quality			0.00742297	1.9904
+k141_2506179_flag=1_multi=4.0000_len=5269_SRR12404958	Poxviridae	P10		0		Not-determined			0.0	0
+k141_327078_flag=1_multi=5.0000_len=7746_SRR12404963	Herpesviridae	H21		0		Not-determined			0.0	0
+k141_970487_flag=3_multi=9.0012_len=7866_SRR19742209	Papillomaviridae	PV63	100.0	1	DTR (high-confidence)	Complete	RnPV3_L1|lcl|Rattus	84.887		
+k141_2401349_flag=3_multi=8.0011_len=7256_SRR19742211	Papillomaviridae	PV64	100.0	1	DTR (high-confidence)	Complete	HPV199_L1|lcl|Human	73.717		
+k141_926271_flag=3_multi=16.0000_len=8015_SRR19742214	Papillomaviridae	PV65	100.0	1	DTR (high-confidence)	Complete	HPV82_L1|lcl|Human	99.603		
+k141_857528_flag=1_multi=9.0000_len=7133_SRR19742214	Papillomaviridae	PV66	98.35	1	AAI-based (high-confidence)	High-quality	HPV200_L1|lcl|Human	85.714		
+k141_868885_flag=0_multi=16.3273_len=5057_SRR20930613	Parvoviridae		90.94	1	HMM-based (lower-bound)	High-quality				
+k141_81436_flag=0_multi=9.4157_len=5132_SRR20930613	Parvoviridae		92.29	1	HMM-based (lower-bound)	High-quality				
+NODE_725_length_7528_cov_5.965877_SRR5278608	Herpesviridae	H11		0		Not-determined			0.0097468	2.7099
+NODE_3786_length_13554_cov_3.852730_SRR9030900	Poxviridae	P02		0		Not-determined			0.0	0
+k141_66762_flag=1_multi=8237.0000_len=8250_SRR6399692	Herpesviridae	H29	100.0	1	AAI-based (medium-confidence)	High-quality			0.0	0

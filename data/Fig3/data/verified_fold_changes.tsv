@@ -1,0 +1,7 @@
+habitat	host_class	group_present	bacterial_present	group_background	bacterial_background	percent	fold	all_background_for_figure
+indoor	Actinomycetia	106	206	711	7693	51.5	5.57	19713
+indoor air	Actinomycetia	44	105	711	7693	41.9	4.53	19713
+wwtp	Gammaproteobacteria	120	226	2008	7693	53.1	2.03	19713
+Fresh water	Gammaproteobacteria	166	326	2008	7693	50.9	1.95	19713
+hospital	Gammaproteobacteria	135	334	2008	7693	40.4	1.55	19713
+sludge	Gammaproteobacteria	259	686	2008	7693	37.8	1.45	19713

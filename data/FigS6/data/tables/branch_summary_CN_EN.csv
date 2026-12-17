@@ -1,0 +1,6 @@
+﻿group,label_CN,label_EN,n_sequences,positive_sequences,positive_percent,total_hits,mean_hits,median_hits,query_type_richness
+B01,B01分支,B01 branch,45,26,57.77777777777778,85,1.8888888888888888,1.0,34
+B02,B02分支,B02 branch,11,1,9.090909090909092,4,0.36363636363636365,0.0,2
+B03,B03分支,B03 branch,5,2,40.0,3,0.6,0.0,3
+B04,B04分支,B04 branch,4,0,0.0,0,0.0,0.0,0
+Reference,参考集合,Reference set,223,31,13.90134529147982,57,0.2556053811659193,0.0,9

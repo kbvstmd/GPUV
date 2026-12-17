@@ -1,0 +1,39 @@
+cohort	factor	group	n	positive	mean	q1	median	q3	maximum	projects
+all	environment	Air (unspecified)	310	120	1.31935483870968	0	0	2	21	11
+all	environment	Biofilm	43	40	4.11627906976744	2	4	5	14	3
+all	environment	Bioreactor	82	55	3.76829268292683	0	1	3.75	20	17
+all	environment	Coast	13	5	0.692307692307692	0	0	1	3	2
+all	environment	Freshwater	277	197	6.97111913357401	0	2	7	68	19
+all	environment	Hospital	60	42	13.55	0	3	25	76	4
+all	environment	Indoor	485	399	6.03505154639175	2	5	9	27	3
+all	environment	Indoor air	175	117	5.17142857142857	0	2	5	56	6
+all	environment	Outdoor	404	234	3.98267326732673	0	1	4	49	2
+all	environment	Sludge	541	495	6.04436229205176	2	4	9	34	52
+all	environment	Soil	128	15	0.1796875	0	0	0	6	8
+all	environment	Transport hubs	2757	2051	5.87812840043526	0	3	8	70	1
+all	environment	WWTP	1026	965	13.8352826510721	3	7	20	79	79
+all	continent	Africa	382	314	12.6492146596859	1	7	17.75	79	24
+all	continent	Asia	2625	1952	6.28380952380952	0	3	9	76	69
+all	continent	Europe	1653	1318	7.58439201451906	1	4	10	68	28
+all	continent	North America	1606	1168	5.42714819427148	0	2	6	72	59
+all	continent	Oceania	154	105	3.69480519480519	0	1	3	52	4
+all	continent	South America	395	235	7.35949367088608	0	2	8	70	7
+positive	environment	Air (unspecified)	120	120	3.40833333333333	1	2	4	21	9
+positive	environment	Biofilm	40	40	4.425	3	4	5.25	14	3
+positive	environment	Bioreactor	55	55	5.61818181818182	1	2	10.5	20	11
+positive	environment	Coast	5	5	1.8	1	2	2	3	1
+positive	environment	Freshwater	197	197	9.80203045685279	1	5	11	68	16
+positive	environment	Hospital	42	42	19.3571428571429	3	12	28	76	4
+positive	environment	Indoor	399	399	7.33583959899749	3	6	11	27	3
+positive	environment	Indoor air	117	117	7.73504273504274	2	3	8	56	6
+positive	environment	Outdoor	234	234	6.87606837606838	2	3	7	49	2
+positive	environment	Sludge	495	495	6.60606060606061	2	5	10	34	47
+positive	environment	Soil	15	15	1.53333333333333	1	1	1	6	4
+positive	environment	Transport hubs	2051	2051	7.90151145782545	2	5	11	70	1
+positive	environment	WWTP	965	965	14.7098445595855	4	8	22	79	69
+positive	continent	Africa	314	314	15.3885350318471	3	11	22	79	12
+positive	continent	Asia	1952	1952	8.45030737704918	2	5	11	76	61
+positive	continent	Europe	1318	1318	9.51213960546282	3	6	13	68	27
+positive	continent	North America	1168	1168	7.46232876712329	2	4	9	72	53
+positive	continent	Oceania	105	105	5.41904761904762	1	2	5	52	4
+positive	continent	South America	235	235	12.3702127659574	2	6	14.5	70	7

@@ -1,0 +1,85 @@
+node	city	country	lat	lon	degree	label_color
+Argentina||Buenos Aires	Buenos Aires	Argentina	-34.6037181	-58.38153	12	#34454A
+Australia||Brisbane	Brisbane	Australia	-27.4689682	153.0234991	15	#34454A
+Australia||Sydney	Sydney	Australia	-33.8698439	151.2082848	22	#34454A
+Austria||Vienna	Vienna	Austria	48.2083537	16.3725042	20	#34454A
+Brazil||Ribeirao Preto	Ribeirao Preto	Brazil	-21.1776315	-47.8100983	18	#34454A
+Brazil||Rio de Janeiro	Rio de Janeiro	Brazil	-22.9110137	-43.2093727	24	#34454A
+Brazil||Sao Paulo	Sao Paulo	Brazil	-23.5506507	-46.6333824	21	#34454A
+Bulgaria||Sofia	Sofia	Bulgaria	42.6977	23.3219	23	#34454A
+Canada||Calgary	Calgary	Canada	51.0456064	-114.057541	15	#34454A
+Canada||Greater Sudbury	Greater Sudbury	Canada	46.65	-81.32	1	#34454A
+Canada||Nanton	Nanton	Canada	50.34	-113.77	4	#34454A
+Canada||Vegreville	Vegreville	Canada	53.5	-112.06	4	#34454A
+Canada||Yellowhead	Yellowhead	Canada	53.93	-116.58	3	#34454A
+Chile||Santiago	Santiago	Chile	-33.51574925	-70.62345825	20	#34454A
+China||Beijing	Beijing	China	40.190632	116.412144	7	#34454A
+China||Donggang	Donggang	China	39.8617	124.15	2	#34454A
+China||Gaoan	Gaoan	China	28.22	115.47	1	#34454A
+China||Guangzhou	Guangzhou	China	23.1301964	113.2592945	16	#34454A
+China||Hangzhou	Hangzhou	China	30.2489634	120.2052342	5	#34454A
+China||Huizhou	Huizhou	China	23.1125153	114.4127007	2	#34454A
+China||Nanjing	Nanjing	China	32.0438284	118.7788631	7	#34454A
+China||Shanghai	Shanghai	China	31.2323437	121.4691024	6	#34454A
+China||Zhangjiagang	Zhangjiagang	China	31.82	120.82	2	#34454A
+China||Zhanjiang	Zhanjiang	China	21.2737079	110.3548318	3	#34454A
+Colombia||Bogota	Bogota	Colombia	4.6533816	-74.0836333	30	#34454A
+Denmark||Odense	Odense	Denmark	55.3997225	10.3852104	11	#34454A
+France||Marseille	Marseille	France	43.2961743	5.3699525	25	#34454A
+France||Paris	Paris	France	48.8588897	2.320041022	30	#34454A
+Germany||Berlin	Berlin	Germany	52.5170365	13.3888599	19	#34454A
+Germany||Eschbach	Eschbach	Germany	48	8	17	#34454A
+Germany||Goettingen	Goettingen	Germany	51.5328328	9.9351811	15	#34454A
+Germany||Greifswald	Greifswald	Germany	54.095791	13.3815238	15	#34454A
+Hong Kong||Hong Kong	Hong Kong	Hong Kong	22.2793278	114.1628131	25	#34454A
+India||Medchal	Medchal	India	17.6297	78.4814	2	#34454A
+Israel||Tel Aviv	Tel Aviv	Israel	32.0852997	34.7818064	11	#34454A
+Italy||Naples	Naples	Italy	40.8358846	14.2487679	31	#34454A
+Japan||Sendai	Sendai	Japan	38.2677554	140.8691498	23	#34454A
+Japan||Tokyo	Tokyo	Japan	35.6821936	139.762221	12	#34454A
+Japan||Yamaguchi	Yamaguchi	Japan	34.2379614	131.5873845	19	#34454A
+Luxembourg||Schifflange	Schifflange	Luxembourg	49.5062732	6.0118175	12	#34454A
+Malaysia||Kuala Lumpur	Kuala Lumpur	Malaysia	3.1516964	101.6942371	22	#34454A
+Nigeria||Ilorin	Ilorin	Nigeria	8.4963657	4.5480484	16	#34454A
+Nigeria||Offa	Offa	Nigeria	8.1560008	4.7227435	4	#34454A
+Norway||Oslo	Oslo	Norway	59.9133301	10.7389701	19	#34454A
+Peru||Lima	Lima	Peru	-12.0621065	-77.0365256	14	#34454A
+Portugal||Lisbon	Lisbon	Portugal	38.7077507	-9.1365919	4	#34454A
+Portugal||Porto	Porto	Portugal	41.1494512	-8.6107884	18	#34454A
+Qatar||Doha	Doha	Qatar	25.2856329	51.5264162	17	#34454A
+Singapore||Singapore	Singapore	Singapore	1.357107	103.8194992	17	#923F78
+South Korea||Seoul	Seoul	South Korea	37.5666791	126.9782914	35	#34454A
+Spain||Barcelona	Barcelona	Spain	41.3828939	2.1774322	21	#34454A
+Spain||Girona	Girona	Spain	41.9793006	2.8199439	7	#34454A
+Sweden||Malmo	Malmo	Sweden	55.633	13.042	7	#34454A
+Sweden||Stockholm	Stockholm	Sweden	59.3251172	18.0710935	16	#34454A
+Switzerland||Zurich	Zurich	Switzerland	47.3744489	8.5410422	34	#34454A
+Taiwan||Taipei	Taipei	Taiwan	25.0375198	121.5636796	20	#34454A
+USA||Ann Arbor	Ann Arbor	USA	42.2813722	-83.7484616	4	#34454A
+USA||Charlottesville	Charlottesville	USA	38.029306	-78.4766781	1	#34454A
+USA||Chicago	Chicago	USA	41.8755616	-87.6244212	14	#34454A
+USA||Denver	Denver	USA	39.7392364	-104.984862	24	#34454A
+USA||El Paso	El Paso	USA	31.8111305	-106.5013494	14	#34454A
+USA||Fairbanks	Fairbanks	USA	64.837845	-147.716675	16	#923F78
+USA||Honolulu	Honolulu	USA	21.304547	-157.855676	22	#923F78
+USA||Kansas City	Kansas City	USA	38.9929033	-94.5426767	2	#34454A
+USA||Leawood	Leawood	USA	38.921515275	-94.629919025	3	#34454A
+USA||Madison	Madison	USA	43.074761	-89.3837613	4	#34454A
+USA||Manitowoc	Manitowoc	USA	44.0998341	-87.827992	12	#34454A
+USA||Minneapolis	Minneapolis	USA	44.9772995	-93.2654692	27	#34454A
+USA||New York City	New York City	USA	40.7127281	-74.0060152	34	#34454A
+USA||Overland Park	Overland Park	USA	38.8844228571429	-94.6760437142857	3	#34454A
+USA||Pasadena	Pasadena	USA	34.1476507	-118.144155	1	#34454A
+USA||Platteville	Platteville	USA	40.21	-104.8	3	#34454A
+USA||Portland	Portland	USA	45.5202471	-122.674194	13	#34454A
+USA||Salt Lake City	Salt Lake City	USA	40.7596198	-111.886797	1	#34454A
+USA||San Francisco	San Francisco	USA	37.7792588	-122.4193286	24	#34454A
+USA||Sharon	Sharon	USA	43.727094	-72.425964	9	#34454A
+USA||Sheboygan	Sheboygan	USA	43.7128967	-87.9370433	9	#34454A
+USA||Wellington	Wellington	USA	40.7	-105	4	#34454A
+Uganda||Kampala	Kampala	Uganda	0.3177137	32.5813539	7	#34454A
+Ukraine||Kyiv	Kyiv	Ukraine	50.4500336	30.5241361	34	#34454A
+United Kingdom||Cholsey	Cholsey	United Kingdom	51.5751616	-1.1535181	12	#34454A
+United Kingdom||London	London	United Kingdom	51.5074456	-0.1277653	23	#34454A
+United Kingdom||Newcastle upon Tyne	Newcastle upon Tyne	United Kingdom	54.9692923333333	-1.6072535	1	#34454A
+Vietnam||Hanoi	Hanoi	Vietnam	21.0283334	105.854041	16	#34454A

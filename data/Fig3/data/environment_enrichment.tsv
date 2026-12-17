@@ -1,0 +1,794 @@
+Environment	group_key	N	K	M	k	p_value	testable	p_adj	logp	Host_Phylum	Host_Class
+Fresh water	Acidobacteriota||Aminicenantia	19713	2	576	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+Fresh water	Acidobacteriota||Blastocatellia	19713	65	576	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+Fresh water	Acidobacteriota||Holophagae	19713	3	576	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+Fresh water	Acidobacteriota||Polarisedimenticolia	19713	0	576	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+Fresh water	Acidobacteriota||Terriglobia	19713	29	576	1	0.57709440503308	TRUE	1	0	Acidobacteriota	Terriglobia
+Fresh water	Acidobacteriota||Thermoanaerobaculia	19713	19	576	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+Fresh water	Acidobacteriota||UBA6911	19713	2	576	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+Fresh water	Acidobacteriota||Vicinamibacteria	19713	21	576	0	1	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+Fresh water	Actinomycetota||Acidimicrobiia	19713	64	576	1	0.850578564966801	TRUE	1	0	Actinomycetota	Acidimicrobiia
+Fresh water	Actinomycetota||Actinomycetia	19713	711	576	33	0.00622969012803625	TRUE	0.0975137209837512	1.01093427119097	Actinomycetota	Actinomycetia
+Fresh water	Actinomycetota||Coriobacteriia	19713	16	576	0	1	TRUE	1	0	Actinomycetota	Coriobacteriia
+Fresh water	Actinomycetota||Rubrobacteria	19713	2	576	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+Fresh water	Actinomycetota||Thermoleophilia	19713	20	576	1	0.447545360073748	TRUE	1	0	Actinomycetota	Thermoleophilia
+Fresh water	Bacillota_A||Clostridia	19713	802	576	6	0.999997125032855	TRUE	1	0	Bacillota_A	Clostridia
+Fresh water	Bacillota_A||Thermoanaerobacteria	19713	1	576	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+Fresh water	Bacillota_A||Thermosediminibacteria	19713	1	576	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+Fresh water	Bacillota||Bacilli	19713	456	576	2	0.999982814685466	TRUE	1	0	Bacillota	Bacilli
+Fresh water	Bacteroidota||Bacteroidia	19713	1239	576	59	0.00014875198660733	TRUE	0.0029836685683704	2.52524942078451	Bacteroidota	Bacteroidia
+Fresh water	Bacteroidota||Chlorobia	19713	7	576	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+Fresh water	Bacteroidota||Ignavibacteria	19713	33	576	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+Fresh water	Bacteroidota||JABWAT01	19713	1	576	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+Fresh water	Bacteroidota||Kapabacteria	19713	20	576	1	0.447545360073748	TRUE	1	0	Bacteroidota	Kapabacteria
+Fresh water	Bacteroidota||Rhodothermia	19713	4	576	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+Fresh water	Bacteroidota||SZUA-365	19713	0	576	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+Fresh water	Chloroflexota||Anaerolineae	19713	154	576	1	0.989795273439563	TRUE	1	0	Chloroflexota	Anaerolineae
+Fresh water	Chloroflexota||Chloroflexia	19713	9	576	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+Fresh water	Chloroflexota||Dehalococcoidia	19713	15	576	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+Fresh water	Chloroflexota||Limnocylindria	19713	3	576	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+Fresh water	Chloroflexota||UBA6077	19713	1	576	0	1	TRUE	1	0	Chloroflexota	UBA6077
+Fresh water	Halobacteriota||Bog-38	19713	2	576	0	1	TRUE	1	0	Halobacteriota	Bog-38
+Fresh water	Halobacteriota||Halobacteria	19713	1	576	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+Fresh water	Halobacteriota||Methanomicrobia	19713	6	576	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+Fresh water	Halobacteriota||Methanosarcinia	19713	21	576	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+Fresh water	Halobacteriota||UBA148	19713	1	576	0	1	TRUE	1	0	Halobacteriota	UBA148
+Fresh water	Methanobacteriota||Methanobacteria	19713	16	576	1	0.377902372922642	TRUE	1	0	Methanobacteriota	Methanobacteria
+Fresh water	Nanoarchaeota||Nanoarchaeia	19713	14	576	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+Fresh water	Patescibacteria||ABY1	19713	7	576	0	1	TRUE	1	0	Patescibacteria	ABY1
+Fresh water	Patescibacteria||Dojkabacteria	19713	5	576	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+Fresh water	Patescibacteria||Doudnabacteria	19713	1	576	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+Fresh water	Patescibacteria||Gracilibacteria	19713	6	576	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+Fresh water	Patescibacteria||JAEDAM01	19713	6	576	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+Fresh water	Patescibacteria||Microgenomatia	19713	8	576	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+Fresh water	Patescibacteria||Paceibacteria	19713	35	576	2	0.272678183907878	TRUE	1	0	Patescibacteria	Paceibacteria
+Fresh water	Patescibacteria||Saccharimonadia	19713	38	576	0	1	TRUE	1	0	Patescibacteria	Saccharimonadia
+Fresh water	Patescibacteria||UBA1384	19713	2	576	0	1	TRUE	1	0	Patescibacteria	UBA1384
+Fresh water	Patescibacteria||WWE3	19713	3	576	0	1	TRUE	1	0	Patescibacteria	WWE3
+Fresh water	Planctomycetota||Brocadiia	19713	3	576	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+Fresh water	Planctomycetota||GCA-2746535	19713	1	576	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+Fresh water	Planctomycetota||Phycisphaerae	19713	86	576	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+Fresh water	Planctomycetota||Planctomycetia	19713	62	576	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+Fresh water	Planctomycetota||UBA1135	19713	14	576	0	1	TRUE	1	0	Planctomycetota	UBA1135
+Fresh water	Planctomycetota||UBA8742	19713	5	576	0	1	TRUE	1	0	Planctomycetota	UBA8742
+Fresh water	Planctomycetota||Uabimicrobiia	19713	2	576	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+Fresh water	Pseudomonadota||Alphaproteobacteria	19713	804	576	27	0.254242291480377	TRUE	1	0	Pseudomonadota	Alphaproteobacteria
+Fresh water	Pseudomonadota||Gammaproteobacteria	19713	2008	576	166	4.84039654098844e-37	TRUE	4.64073018367266e-35	34.3334136811282	Pseudomonadota	Gammaproteobacteria
+Fresh water	Unhosted||Unhosted	19713	11926	576	249	1	TRUE	1	0	Unhosted	Unhosted
+Fresh water	Verrucomicrobiota||Kiritimatiellia	19713	12	576	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+Fresh water	Verrucomicrobiota||Lentisphaeria	19713	11	576	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+Fresh water	Verrucomicrobiota||Verrucomicrobiae	19713	100	576	6	0.0727998248213982	TRUE	0.886308978381149	0.0524148512354052	Verrucomicrobiota	Verrucomicrobiae
+Fresh water	other__Archaea||Other_class	19713	33	576	0	1	TRUE	1	0	other__Archaea	Other_class
+Fresh water	other__Bacteria||Other_class	19713	774	576	20	0.745770970992552	TRUE	1	0	other__Bacteria	Other_class
+air	Acidobacteriota||Aminicenantia	19713	2	24	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+air	Acidobacteriota||Blastocatellia	19713	65	24	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+air	Acidobacteriota||Holophagae	19713	3	24	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+air	Acidobacteriota||Polarisedimenticolia	19713	0	24	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+air	Acidobacteriota||Terriglobia	19713	29	24	0	1	TRUE	1	0	Acidobacteriota	Terriglobia
+air	Acidobacteriota||Thermoanaerobaculia	19713	19	24	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+air	Acidobacteriota||UBA6911	19713	2	24	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+air	Acidobacteriota||Vicinamibacteria	19713	21	24	0	1	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+air	Actinomycetota||Acidimicrobiia	19713	64	24	0	1	TRUE	1	0	Actinomycetota	Acidimicrobiia
+air	Actinomycetota||Actinomycetia	19713	711	24	11	2.02435878657623e-10	TRUE	7.76341594651985e-09	8.10994714468303	Actinomycetota	Actinomycetia
+air	Actinomycetota||Coriobacteriia	19713	16	24	0	1	TRUE	1	0	Actinomycetota	Coriobacteriia
+air	Actinomycetota||Rubrobacteria	19713	2	24	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+air	Actinomycetota||Thermoleophilia	19713	20	24	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+air	Bacillota_A||Clostridia	19713	802	24	0	1	TRUE	1	0	Bacillota_A	Clostridia
+air	Bacillota_A||Thermoanaerobacteria	19713	1	24	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+air	Bacillota_A||Thermosediminibacteria	19713	1	24	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+air	Bacillota||Bacilli	19713	456	24	0	1	TRUE	1	0	Bacillota	Bacilli
+air	Bacteroidota||Bacteroidia	19713	1239	24	0	1	TRUE	1	0	Bacteroidota	Bacteroidia
+air	Bacteroidota||Chlorobia	19713	7	24	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+air	Bacteroidota||Ignavibacteria	19713	33	24	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+air	Bacteroidota||JABWAT01	19713	1	24	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+air	Bacteroidota||Kapabacteria	19713	20	24	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+air	Bacteroidota||Rhodothermia	19713	4	24	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+air	Bacteroidota||SZUA-365	19713	0	24	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+air	Chloroflexota||Anaerolineae	19713	154	24	0	1	TRUE	1	0	Chloroflexota	Anaerolineae
+air	Chloroflexota||Chloroflexia	19713	9	24	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+air	Chloroflexota||Dehalococcoidia	19713	15	24	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+air	Chloroflexota||Limnocylindria	19713	3	24	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+air	Chloroflexota||UBA6077	19713	1	24	0	1	TRUE	1	0	Chloroflexota	UBA6077
+air	Halobacteriota||Bog-38	19713	2	24	0	1	TRUE	1	0	Halobacteriota	Bog-38
+air	Halobacteriota||Halobacteria	19713	1	24	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+air	Halobacteriota||Methanomicrobia	19713	6	24	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+air	Halobacteriota||Methanosarcinia	19713	21	24	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+air	Halobacteriota||UBA148	19713	1	24	0	1	TRUE	1	0	Halobacteriota	UBA148
+air	Methanobacteriota||Methanobacteria	19713	16	24	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+air	Nanoarchaeota||Nanoarchaeia	19713	14	24	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+air	Patescibacteria||ABY1	19713	7	24	0	1	TRUE	1	0	Patescibacteria	ABY1
+air	Patescibacteria||Dojkabacteria	19713	5	24	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+air	Patescibacteria||Doudnabacteria	19713	1	24	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+air	Patescibacteria||Gracilibacteria	19713	6	24	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+air	Patescibacteria||JAEDAM01	19713	6	24	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+air	Patescibacteria||Microgenomatia	19713	8	24	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+air	Patescibacteria||Paceibacteria	19713	35	24	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+air	Patescibacteria||Saccharimonadia	19713	38	24	0	1	TRUE	1	0	Patescibacteria	Saccharimonadia
+air	Patescibacteria||UBA1384	19713	2	24	0	1	TRUE	1	0	Patescibacteria	UBA1384
+air	Patescibacteria||WWE3	19713	3	24	0	1	TRUE	1	0	Patescibacteria	WWE3
+air	Planctomycetota||Brocadiia	19713	3	24	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+air	Planctomycetota||GCA-2746535	19713	1	24	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+air	Planctomycetota||Phycisphaerae	19713	86	24	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+air	Planctomycetota||Planctomycetia	19713	62	24	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+air	Planctomycetota||UBA1135	19713	14	24	0	1	TRUE	1	0	Planctomycetota	UBA1135
+air	Planctomycetota||UBA8742	19713	5	24	0	1	TRUE	1	0	Planctomycetota	UBA8742
+air	Planctomycetota||Uabimicrobiia	19713	2	24	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+air	Pseudomonadota||Alphaproteobacteria	19713	804	24	3	0.0724471667714342	TRUE	0.886308978381149	0.0524148512354052	Pseudomonadota	Alphaproteobacteria
+air	Pseudomonadota||Gammaproteobacteria	19713	2008	24	3	0.4481128890923	TRUE	1	0	Pseudomonadota	Gammaproteobacteria
+air	Unhosted||Unhosted	19713	11926	24	6	0.999912347221735	TRUE	1	0	Unhosted	Unhosted
+air	Verrucomicrobiota||Kiritimatiellia	19713	12	24	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+air	Verrucomicrobiota||Lentisphaeria	19713	11	24	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+air	Verrucomicrobiota||Verrucomicrobiae	19713	100	24	0	1	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+air	other__Archaea||Other_class	19713	33	24	0	1	TRUE	1	0	other__Archaea	Other_class
+air	other__Bacteria||Other_class	19713	774	24	1	0.617831374283858	TRUE	1	0	other__Bacteria	Other_class
+biofilm	Acidobacteriota||Aminicenantia	19713	2	340	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+biofilm	Acidobacteriota||Blastocatellia	19713	65	340	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+biofilm	Acidobacteriota||Holophagae	19713	3	340	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+biofilm	Acidobacteriota||Polarisedimenticolia	19713	0	340	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+biofilm	Acidobacteriota||Terriglobia	19713	29	340	6	8.55852920278018e-06	TRUE	0.000211754577372013	3.6741671930118	Acidobacteriota	Terriglobia
+biofilm	Acidobacteriota||Thermoanaerobaculia	19713	19	340	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+biofilm	Acidobacteriota||UBA6911	19713	2	340	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+biofilm	Acidobacteriota||Vicinamibacteria	19713	21	340	0	1	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+biofilm	Actinomycetota||Acidimicrobiia	19713	64	340	0	1	TRUE	1	0	Actinomycetota	Acidimicrobiia
+biofilm	Actinomycetota||Actinomycetia	19713	711	340	8	0.926834435911482	TRUE	1	0	Actinomycetota	Actinomycetia
+biofilm	Actinomycetota||Coriobacteriia	19713	16	340	0	1	TRUE	1	0	Actinomycetota	Coriobacteriia
+biofilm	Actinomycetota||Rubrobacteria	19713	2	340	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+biofilm	Actinomycetota||Thermoleophilia	19713	20	340	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+biofilm	Bacillota_A||Clostridia	19713	802	340	0	1	TRUE	1	0	Bacillota_A	Clostridia
+biofilm	Bacillota_A||Thermoanaerobacteria	19713	1	340	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+biofilm	Bacillota_A||Thermosediminibacteria	19713	1	340	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+biofilm	Bacillota||Bacilli	19713	456	340	0	1	TRUE	1	0	Bacillota	Bacilli
+biofilm	Bacteroidota||Bacteroidia	19713	1239	340	36	0.00154304796270547	TRUE	0.0275236694743046	1.56029366614128	Bacteroidota	Bacteroidia
+biofilm	Bacteroidota||Chlorobia	19713	7	340	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+biofilm	Bacteroidota||Ignavibacteria	19713	33	340	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+biofilm	Bacteroidota||JABWAT01	19713	1	340	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+biofilm	Bacteroidota||Kapabacteria	19713	20	340	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+biofilm	Bacteroidota||Rhodothermia	19713	4	340	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+biofilm	Bacteroidota||SZUA-365	19713	0	340	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+biofilm	Chloroflexota||Anaerolineae	19713	154	340	0	1	TRUE	1	0	Chloroflexota	Anaerolineae
+biofilm	Chloroflexota||Chloroflexia	19713	9	340	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+biofilm	Chloroflexota||Dehalococcoidia	19713	15	340	1	0.229767693925031	TRUE	1	0	Chloroflexota	Dehalococcoidia
+biofilm	Chloroflexota||Limnocylindria	19713	3	340	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+biofilm	Chloroflexota||UBA6077	19713	1	340	0	1	TRUE	1	0	Chloroflexota	UBA6077
+biofilm	Halobacteriota||Bog-38	19713	2	340	0	1	TRUE	1	0	Halobacteriota	Bog-38
+biofilm	Halobacteriota||Halobacteria	19713	1	340	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+biofilm	Halobacteriota||Methanomicrobia	19713	6	340	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+biofilm	Halobacteriota||Methanosarcinia	19713	21	340	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+biofilm	Halobacteriota||UBA148	19713	1	340	0	1	TRUE	1	0	Halobacteriota	UBA148
+biofilm	Methanobacteriota||Methanobacteria	19713	16	340	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+biofilm	Nanoarchaeota||Nanoarchaeia	19713	14	340	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+biofilm	Patescibacteria||ABY1	19713	7	340	0	1	TRUE	1	0	Patescibacteria	ABY1
+biofilm	Patescibacteria||Dojkabacteria	19713	5	340	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+biofilm	Patescibacteria||Doudnabacteria	19713	1	340	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+biofilm	Patescibacteria||Gracilibacteria	19713	6	340	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+biofilm	Patescibacteria||JAEDAM01	19713	6	340	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+biofilm	Patescibacteria||Microgenomatia	19713	8	340	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+biofilm	Patescibacteria||Paceibacteria	19713	35	340	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+biofilm	Patescibacteria||Saccharimonadia	19713	38	340	0	1	TRUE	1	0	Patescibacteria	Saccharimonadia
+biofilm	Patescibacteria||UBA1384	19713	2	340	0	1	TRUE	1	0	Patescibacteria	UBA1384
+biofilm	Patescibacteria||WWE3	19713	3	340	0	1	TRUE	1	0	Patescibacteria	WWE3
+biofilm	Planctomycetota||Brocadiia	19713	3	340	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+biofilm	Planctomycetota||GCA-2746535	19713	1	340	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+biofilm	Planctomycetota||Phycisphaerae	19713	86	340	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+biofilm	Planctomycetota||Planctomycetia	19713	62	340	1	0.660527169854067	TRUE	1	0	Planctomycetota	Planctomycetia
+biofilm	Planctomycetota||UBA1135	19713	14	340	0	1	TRUE	1	0	Planctomycetota	UBA1135
+biofilm	Planctomycetota||UBA8742	19713	5	340	0	1	TRUE	1	0	Planctomycetota	UBA8742
+biofilm	Planctomycetota||Uabimicrobiia	19713	2	340	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+biofilm	Pseudomonadota||Alphaproteobacteria	19713	804	340	130	2.77242424387107e-92	TRUE	1.06322469752456e-89	88.9733749437715	Pseudomonadota	Alphaproteobacteria
+biofilm	Pseudomonadota||Gammaproteobacteria	19713	2008	340	67	8.87487421903345e-08	TRUE	2.72281141039946e-06	5.56498243807951	Pseudomonadota	Gammaproteobacteria
+biofilm	Unhosted||Unhosted	19713	11926	340	80	1	TRUE	1	0	Unhosted	Unhosted
+biofilm	Verrucomicrobiota||Kiritimatiellia	19713	12	340	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+biofilm	Verrucomicrobiota||Lentisphaeria	19713	11	340	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+biofilm	Verrucomicrobiota||Verrucomicrobiae	19713	100	340	1	0.825218591103102	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+biofilm	other__Archaea||Other_class	19713	33	340	0	1	TRUE	1	0	other__Archaea	Other_class
+biofilm	other__Bacteria||Other_class	19713	774	340	10	0.863380714840932	TRUE	1	0	other__Bacteria	Other_class
+bioreactor	Acidobacteriota||Aminicenantia	19713	2	244	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+bioreactor	Acidobacteriota||Blastocatellia	19713	65	244	6	0.00015171196110358	TRUE	0.0029836685683704	2.52524942078451	Acidobacteriota	Blastocatellia
+bioreactor	Acidobacteriota||Holophagae	19713	3	244	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+bioreactor	Acidobacteriota||Polarisedimenticolia	19713	0	244	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+bioreactor	Acidobacteriota||Terriglobia	19713	29	244	1	0.303334082014707	TRUE	1	0	Acidobacteriota	Terriglobia
+bioreactor	Acidobacteriota||Thermoanaerobaculia	19713	19	244	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+bioreactor	Acidobacteriota||UBA6911	19713	2	244	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+bioreactor	Acidobacteriota||Vicinamibacteria	19713	21	244	2	0.0274492598415754	TRUE	0.389881153675709	0.409067757508764	Acidobacteriota	Vicinamibacteria
+bioreactor	Actinomycetota||Acidimicrobiia	19713	64	244	0	1	TRUE	1	0	Actinomycetota	Acidimicrobiia
+bioreactor	Actinomycetota||Actinomycetia	19713	711	244	7	0.781114939337756	TRUE	1	0	Actinomycetota	Actinomycetia
+bioreactor	Actinomycetota||Coriobacteriia	19713	16	244	1	0.180740245542539	TRUE	1	0	Actinomycetota	Coriobacteriia
+bioreactor	Actinomycetota||Rubrobacteria	19713	2	244	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+bioreactor	Actinomycetota||Thermoleophilia	19713	20	244	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+bioreactor	Bacillota_A||Clostridia	19713	802	244	32	5.36853730694199e-09	TRUE	1.79029048453239e-07	6.74707649662111	Bacillota_A	Clostridia
+bioreactor	Bacillota_A||Thermoanaerobacteria	19713	1	244	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+bioreactor	Bacillota_A||Thermosediminibacteria	19713	1	244	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+bioreactor	Bacillota||Bacilli	19713	456	244	17	5.76143678397601e-05	TRUE	0.00122750611480822	2.91097633576642	Bacillota	Bacilli
+bioreactor	Bacteroidota||Bacteroidia	19713	1239	244	21	0.0894461056122403	TRUE	1	0	Bacteroidota	Bacteroidia
+bioreactor	Bacteroidota||Chlorobia	19713	7	244	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+bioreactor	Bacteroidota||Ignavibacteria	19713	33	244	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+bioreactor	Bacteroidota||JABWAT01	19713	1	244	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+bioreactor	Bacteroidota||Kapabacteria	19713	20	244	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+bioreactor	Bacteroidota||Rhodothermia	19713	4	244	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+bioreactor	Bacteroidota||SZUA-365	19713	0	244	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+bioreactor	Chloroflexota||Anaerolineae	19713	154	244	6	0.0124507574947356	TRUE	0.18018360374457	0.744284731266139	Chloroflexota	Anaerolineae
+bioreactor	Chloroflexota||Chloroflexia	19713	9	244	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+bioreactor	Chloroflexota||Dehalococcoidia	19713	15	244	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+bioreactor	Chloroflexota||Limnocylindria	19713	3	244	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+bioreactor	Chloroflexota||UBA6077	19713	1	244	0	1	TRUE	1	0	Chloroflexota	UBA6077
+bioreactor	Halobacteriota||Bog-38	19713	2	244	0	1	TRUE	1	0	Halobacteriota	Bog-38
+bioreactor	Halobacteriota||Halobacteria	19713	1	244	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+bioreactor	Halobacteriota||Methanomicrobia	19713	6	244	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+bioreactor	Halobacteriota||Methanosarcinia	19713	21	244	1	0.230247045727376	TRUE	1	0	Halobacteriota	Methanosarcinia
+bioreactor	Halobacteriota||UBA148	19713	1	244	0	1	TRUE	1	0	Halobacteriota	UBA148
+bioreactor	Methanobacteriota||Methanobacteria	19713	16	244	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+bioreactor	Nanoarchaeota||Nanoarchaeia	19713	14	244	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+bioreactor	Patescibacteria||ABY1	19713	7	244	0	1	TRUE	1	0	Patescibacteria	ABY1
+bioreactor	Patescibacteria||Dojkabacteria	19713	5	244	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+bioreactor	Patescibacteria||Doudnabacteria	19713	1	244	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+bioreactor	Patescibacteria||Gracilibacteria	19713	6	244	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+bioreactor	Patescibacteria||JAEDAM01	19713	6	244	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+bioreactor	Patescibacteria||Microgenomatia	19713	8	244	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+bioreactor	Patescibacteria||Paceibacteria	19713	35	244	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+bioreactor	Patescibacteria||Saccharimonadia	19713	38	244	0	1	TRUE	1	0	Patescibacteria	Saccharimonadia
+bioreactor	Patescibacteria||UBA1384	19713	2	244	0	1	TRUE	1	0	Patescibacteria	UBA1384
+bioreactor	Patescibacteria||WWE3	19713	3	244	0	1	TRUE	1	0	Patescibacteria	WWE3
+bioreactor	Planctomycetota||Brocadiia	19713	3	244	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+bioreactor	Planctomycetota||GCA-2746535	19713	1	244	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+bioreactor	Planctomycetota||Phycisphaerae	19713	86	244	2	0.288129313092355	TRUE	1	0	Planctomycetota	Phycisphaerae
+bioreactor	Planctomycetota||Planctomycetia	19713	62	244	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+bioreactor	Planctomycetota||UBA1135	19713	14	244	0	1	TRUE	1	0	Planctomycetota	UBA1135
+bioreactor	Planctomycetota||UBA8742	19713	5	244	2	0.00148872840473942	TRUE	0.0271870163436936	1.56563845171999	Planctomycetota	UBA8742
+bioreactor	Planctomycetota||Uabimicrobiia	19713	2	244	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+bioreactor	Pseudomonadota||Alphaproteobacteria	19713	804	244	21	0.00107360604938284	TRUE	0.020084288777479	1.69714354284619	Pseudomonadota	Alphaproteobacteria
+bioreactor	Pseudomonadota||Gammaproteobacteria	19713	2008	244	90	3.95573368436671e-29	TRUE	3.03404773590927e-27	26.5179775905635	Pseudomonadota	Gammaproteobacteria
+bioreactor	Unhosted||Unhosted	19713	11926	244	16	1	TRUE	1	0	Unhosted	Unhosted
+bioreactor	Verrucomicrobiota||Kiritimatiellia	19713	12	244	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+bioreactor	Verrucomicrobiota||Lentisphaeria	19713	11	244	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+bioreactor	Verrucomicrobiota||Verrucomicrobiae	19713	100	244	1	0.713106344224659	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+bioreactor	other__Archaea||Other_class	19713	33	244	0	1	TRUE	1	0	other__Archaea	Other_class
+bioreactor	other__Bacteria||Other_class	19713	774	244	18	0.00794290355962691	TRUE	0.119455039808507	0.922795522642008	other__Bacteria	Other_class
+coast	Acidobacteriota||Aminicenantia	19713	2	139	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+coast	Acidobacteriota||Blastocatellia	19713	65	139	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+coast	Acidobacteriota||Holophagae	19713	3	139	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+coast	Acidobacteriota||Polarisedimenticolia	19713	0	139	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+coast	Acidobacteriota||Terriglobia	19713	29	139	0	1	TRUE	1	0	Acidobacteriota	Terriglobia
+coast	Acidobacteriota||Thermoanaerobaculia	19713	19	139	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+coast	Acidobacteriota||UBA6911	19713	2	139	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+coast	Acidobacteriota||Vicinamibacteria	19713	21	139	0	1	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+coast	Actinomycetota||Acidimicrobiia	19713	64	139	0	1	TRUE	1	0	Actinomycetota	Acidimicrobiia
+coast	Actinomycetota||Actinomycetia	19713	711	139	5	0.565733343404812	TRUE	1	0	Actinomycetota	Actinomycetia
+coast	Actinomycetota||Coriobacteriia	19713	16	139	0	1	TRUE	1	0	Actinomycetota	Coriobacteriia
+coast	Actinomycetota||Rubrobacteria	19713	2	139	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+coast	Actinomycetota||Thermoleophilia	19713	20	139	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+coast	Bacillota_A||Clostridia	19713	802	139	0	1	TRUE	1	0	Bacillota_A	Clostridia
+coast	Bacillota_A||Thermoanaerobacteria	19713	1	139	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+coast	Bacillota_A||Thermosediminibacteria	19713	1	139	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+coast	Bacillota||Bacilli	19713	456	139	1	0.961791150070635	TRUE	1	0	Bacillota	Bacilli
+coast	Bacteroidota||Bacteroidia	19713	1239	139	2	0.99878710733506	TRUE	1	0	Bacteroidota	Bacteroidia
+coast	Bacteroidota||Chlorobia	19713	7	139	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+coast	Bacteroidota||Ignavibacteria	19713	33	139	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+coast	Bacteroidota||JABWAT01	19713	1	139	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+coast	Bacteroidota||Kapabacteria	19713	20	139	1	0.132024439693366	TRUE	1	0	Bacteroidota	Kapabacteria
+coast	Bacteroidota||Rhodothermia	19713	4	139	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+coast	Bacteroidota||SZUA-365	19713	0	139	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+coast	Chloroflexota||Anaerolineae	19713	154	139	0	1	TRUE	1	0	Chloroflexota	Anaerolineae
+coast	Chloroflexota||Chloroflexia	19713	9	139	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+coast	Chloroflexota||Dehalococcoidia	19713	15	139	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+coast	Chloroflexota||Limnocylindria	19713	3	139	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+coast	Chloroflexota||UBA6077	19713	1	139	0	1	TRUE	1	0	Chloroflexota	UBA6077
+coast	Halobacteriota||Bog-38	19713	2	139	0	1	TRUE	1	0	Halobacteriota	Bog-38
+coast	Halobacteriota||Halobacteria	19713	1	139	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+coast	Halobacteriota||Methanomicrobia	19713	6	139	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+coast	Halobacteriota||Methanosarcinia	19713	21	139	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+coast	Halobacteriota||UBA148	19713	1	139	0	1	TRUE	1	0	Halobacteriota	UBA148
+coast	Methanobacteriota||Methanobacteria	19713	16	139	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+coast	Nanoarchaeota||Nanoarchaeia	19713	14	139	2	0.00424932872745762	TRUE	0.0679007319574999	1.168125544079	Nanoarchaeota	Nanoarchaeia
+coast	Patescibacteria||ABY1	19713	7	139	0	1	TRUE	1	0	Patescibacteria	ABY1
+coast	Patescibacteria||Dojkabacteria	19713	5	139	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+coast	Patescibacteria||Doudnabacteria	19713	1	139	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+coast	Patescibacteria||Gracilibacteria	19713	6	139	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+coast	Patescibacteria||JAEDAM01	19713	6	139	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+coast	Patescibacteria||Microgenomatia	19713	8	139	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+coast	Patescibacteria||Paceibacteria	19713	35	139	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+coast	Patescibacteria||Saccharimonadia	19713	38	139	2	0.0294072588486891	TRUE	0.41009759158081	0.387112781227599	Patescibacteria	Saccharimonadia
+coast	Patescibacteria||UBA1384	19713	2	139	0	1	TRUE	1	0	Patescibacteria	UBA1384
+coast	Patescibacteria||WWE3	19713	3	139	0	1	TRUE	1	0	Patescibacteria	WWE3
+coast	Planctomycetota||Brocadiia	19713	3	139	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+coast	Planctomycetota||GCA-2746535	19713	1	139	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+coast	Planctomycetota||Phycisphaerae	19713	86	139	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+coast	Planctomycetota||Planctomycetia	19713	62	139	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+coast	Planctomycetota||UBA1135	19713	14	139	0	1	TRUE	1	0	Planctomycetota	UBA1135
+coast	Planctomycetota||UBA8742	19713	5	139	0	1	TRUE	1	0	Planctomycetota	UBA8742
+coast	Planctomycetota||Uabimicrobiia	19713	2	139	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+coast	Pseudomonadota||Alphaproteobacteria	19713	804	139	1	0.996998942829387	TRUE	1	0	Pseudomonadota	Alphaproteobacteria
+coast	Pseudomonadota||Gammaproteobacteria	19713	2008	139	21	0.0427462359087983	TRUE	0.565282119690488	0.247734751392112	Pseudomonadota	Gammaproteobacteria
+coast	Unhosted||Unhosted	19713	11926	139	101	0.00177287693600311	TRUE	0.0309044684071451	1.50997872237887	Unhosted	Unhosted
+coast	Verrucomicrobiota||Kiritimatiellia	19713	12	139	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+coast	Verrucomicrobiota||Lentisphaeria	19713	11	139	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+coast	Verrucomicrobiota||Verrucomicrobiae	19713	100	139	0	1	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+coast	other__Archaea||Other_class	19713	33	139	0	1	TRUE	1	0	other__Archaea	Other_class
+coast	other__Bacteria||Other_class	19713	774	139	3	0.914057426584766	TRUE	1	0	other__Bacteria	Other_class
+hospital	Acidobacteriota||Aminicenantia	19713	2	384	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+hospital	Acidobacteriota||Blastocatellia	19713	65	384	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+hospital	Acidobacteriota||Holophagae	19713	3	384	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+hospital	Acidobacteriota||Polarisedimenticolia	19713	0	384	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+hospital	Acidobacteriota||Terriglobia	19713	29	384	0	1	TRUE	1	0	Acidobacteriota	Terriglobia
+hospital	Acidobacteriota||Thermoanaerobaculia	19713	19	384	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+hospital	Acidobacteriota||UBA6911	19713	2	384	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+hospital	Acidobacteriota||Vicinamibacteria	19713	21	384	0	1	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+hospital	Actinomycetota||Acidimicrobiia	19713	64	384	0	1	TRUE	1	0	Actinomycetota	Acidimicrobiia
+hospital	Actinomycetota||Actinomycetia	19713	711	384	68	3.66324906122131e-28	TRUE	2.55428366359704e-26	25.5927308742245	Actinomycetota	Actinomycetia
+hospital	Actinomycetota||Coriobacteriia	19713	16	384	0	1	TRUE	1	0	Actinomycetota	Coriobacteriia
+hospital	Actinomycetota||Rubrobacteria	19713	2	384	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+hospital	Actinomycetota||Thermoleophilia	19713	20	384	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+hospital	Bacillota_A||Clostridia	19713	802	384	23	0.0422639613266752	TRUE	0.565282119690488	0.247734751392112	Bacillota_A	Clostridia
+hospital	Bacillota_A||Thermoanaerobacteria	19713	1	384	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+hospital	Bacillota_A||Thermosediminibacteria	19713	1	384	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+hospital	Bacillota||Bacilli	19713	456	384	6	0.882294184205565	TRUE	1	0	Bacillota	Bacilli
+hospital	Bacteroidota||Bacteroidia	19713	1239	384	47	9.24043780628472e-06	TRUE	0.000221481743669387	3.65466206605674	Bacteroidota	Bacteroidia
+hospital	Bacteroidota||Chlorobia	19713	7	384	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+hospital	Bacteroidota||Ignavibacteria	19713	33	384	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+hospital	Bacteroidota||JABWAT01	19713	1	384	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+hospital	Bacteroidota||Kapabacteria	19713	20	384	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+hospital	Bacteroidota||Rhodothermia	19713	4	384	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+hospital	Bacteroidota||SZUA-365	19713	0	384	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+hospital	Chloroflexota||Anaerolineae	19713	154	384	0	1	TRUE	1	0	Chloroflexota	Anaerolineae
+hospital	Chloroflexota||Chloroflexia	19713	9	384	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+hospital	Chloroflexota||Dehalococcoidia	19713	15	384	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+hospital	Chloroflexota||Limnocylindria	19713	3	384	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+hospital	Chloroflexota||UBA6077	19713	1	384	0	1	TRUE	1	0	Chloroflexota	UBA6077
+hospital	Halobacteriota||Bog-38	19713	2	384	0	1	TRUE	1	0	Halobacteriota	Bog-38
+hospital	Halobacteriota||Halobacteria	19713	1	384	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+hospital	Halobacteriota||Methanomicrobia	19713	6	384	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+hospital	Halobacteriota||Methanosarcinia	19713	21	384	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+hospital	Halobacteriota||UBA148	19713	1	384	0	1	TRUE	1	0	Halobacteriota	UBA148
+hospital	Methanobacteriota||Methanobacteria	19713	16	384	1	0.270115606719105	TRUE	1	0	Methanobacteriota	Methanobacteria
+hospital	Nanoarchaeota||Nanoarchaeia	19713	14	384	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+hospital	Patescibacteria||ABY1	19713	7	384	0	1	TRUE	1	0	Patescibacteria	ABY1
+hospital	Patescibacteria||Dojkabacteria	19713	5	384	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+hospital	Patescibacteria||Doudnabacteria	19713	1	384	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+hospital	Patescibacteria||Gracilibacteria	19713	6	384	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+hospital	Patescibacteria||JAEDAM01	19713	6	384	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+hospital	Patescibacteria||Microgenomatia	19713	8	384	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+hospital	Patescibacteria||Paceibacteria	19713	35	384	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+hospital	Patescibacteria||Saccharimonadia	19713	38	384	1	0.526799541728959	TRUE	1	0	Patescibacteria	Saccharimonadia
+hospital	Patescibacteria||UBA1384	19713	2	384	0	1	TRUE	1	0	Patescibacteria	UBA1384
+hospital	Patescibacteria||WWE3	19713	3	384	0	1	TRUE	1	0	Patescibacteria	WWE3
+hospital	Planctomycetota||Brocadiia	19713	3	384	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+hospital	Planctomycetota||GCA-2746535	19713	1	384	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+hospital	Planctomycetota||Phycisphaerae	19713	86	384	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+hospital	Planctomycetota||Planctomycetia	19713	62	384	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+hospital	Planctomycetota||UBA1135	19713	14	384	0	1	TRUE	1	0	Planctomycetota	UBA1135
+hospital	Planctomycetota||UBA8742	19713	5	384	0	1	TRUE	1	0	Planctomycetota	UBA8742
+hospital	Planctomycetota||Uabimicrobiia	19713	2	384	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+hospital	Pseudomonadota||Alphaproteobacteria	19713	804	384	43	2.12347823217082e-09	TRUE	7.7557514479763e-08	7.11037611739916	Pseudomonadota	Alphaproteobacteria
+hospital	Pseudomonadota||Gammaproteobacteria	19713	2008	384	135	1.55188142924021e-40	TRUE	1.98382176037874e-38	37.7024973503075	Pseudomonadota	Gammaproteobacteria
+hospital	Unhosted||Unhosted	19713	11926	384	49	1	TRUE	1	0	Unhosted	Unhosted
+hospital	Verrucomicrobiota||Kiritimatiellia	19713	12	384	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+hospital	Verrucomicrobiota||Lentisphaeria	19713	11	384	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+hospital	Verrucomicrobiota||Verrucomicrobiae	19713	100	384	0	1	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+hospital	other__Archaea||Other_class	19713	33	384	0	1	TRUE	1	0	other__Archaea	Other_class
+hospital	other__Bacteria||Other_class	19713	774	384	11	0.892328489225597	TRUE	1	0	other__Bacteria	Other_class
+indoor	Acidobacteriota||Aminicenantia	19713	2	272	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+indoor	Acidobacteriota||Blastocatellia	19713	65	272	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+indoor	Acidobacteriota||Holophagae	19713	3	272	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+indoor	Acidobacteriota||Polarisedimenticolia	19713	0	272	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+indoor	Acidobacteriota||Terriglobia	19713	29	272	1	0.331832715638724	TRUE	1	0	Acidobacteriota	Terriglobia
+indoor	Acidobacteriota||Thermoanaerobaculia	19713	19	272	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+indoor	Acidobacteriota||UBA6911	19713	2	272	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+indoor	Acidobacteriota||Vicinamibacteria	19713	21	272	0	1	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+indoor	Actinomycetota||Acidimicrobiia	19713	64	272	0	1	TRUE	1	0	Actinomycetota	Acidimicrobiia
+indoor	Actinomycetota||Actinomycetia	19713	711	272	106	1.06288897041815e-81	TRUE	2.71745280103573e-79	78.5658379903614	Actinomycetota	Actinomycetia
+indoor	Actinomycetota||Coriobacteriia	19713	16	272	1	0.199397308179442	TRUE	1	0	Actinomycetota	Coriobacteriia
+indoor	Actinomycetota||Rubrobacteria	19713	2	272	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+indoor	Actinomycetota||Thermoleophilia	19713	20	272	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+indoor	Bacillota_A||Clostridia	19713	802	272	0	1	TRUE	1	0	Bacillota_A	Clostridia
+indoor	Bacillota_A||Thermoanaerobacteria	19713	1	272	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+indoor	Bacillota_A||Thermosediminibacteria	19713	1	272	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+indoor	Bacillota||Bacilli	19713	456	272	6	0.60365543435743	TRUE	1	0	Bacillota	Bacilli
+indoor	Bacteroidota||Bacteroidia	19713	1239	272	3	0.999996403498992	TRUE	1	0	Bacteroidota	Bacteroidia
+indoor	Bacteroidota||Chlorobia	19713	7	272	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+indoor	Bacteroidota||Ignavibacteria	19713	33	272	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+indoor	Bacteroidota||JABWAT01	19713	1	272	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+indoor	Bacteroidota||Kapabacteria	19713	20	272	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+indoor	Bacteroidota||Rhodothermia	19713	4	272	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+indoor	Bacteroidota||SZUA-365	19713	0	272	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+indoor	Chloroflexota||Anaerolineae	19713	154	272	0	1	TRUE	1	0	Chloroflexota	Anaerolineae
+indoor	Chloroflexota||Chloroflexia	19713	9	272	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+indoor	Chloroflexota||Dehalococcoidia	19713	15	272	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+indoor	Chloroflexota||Limnocylindria	19713	3	272	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+indoor	Chloroflexota||UBA6077	19713	1	272	0	1	TRUE	1	0	Chloroflexota	UBA6077
+indoor	Halobacteriota||Bog-38	19713	2	272	0	1	TRUE	1	0	Halobacteriota	Bog-38
+indoor	Halobacteriota||Halobacteria	19713	1	272	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+indoor	Halobacteriota||Methanomicrobia	19713	6	272	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+indoor	Halobacteriota||Methanosarcinia	19713	21	272	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+indoor	Halobacteriota||UBA148	19713	1	272	0	1	TRUE	1	0	Halobacteriota	UBA148
+indoor	Methanobacteriota||Methanobacteria	19713	16	272	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+indoor	Nanoarchaeota||Nanoarchaeia	19713	14	272	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+indoor	Patescibacteria||ABY1	19713	7	272	0	1	TRUE	1	0	Patescibacteria	ABY1
+indoor	Patescibacteria||Dojkabacteria	19713	5	272	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+indoor	Patescibacteria||Doudnabacteria	19713	1	272	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+indoor	Patescibacteria||Gracilibacteria	19713	6	272	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+indoor	Patescibacteria||JAEDAM01	19713	6	272	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+indoor	Patescibacteria||Microgenomatia	19713	8	272	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+indoor	Patescibacteria||Paceibacteria	19713	35	272	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+indoor	Patescibacteria||Saccharimonadia	19713	38	272	0	1	TRUE	1	0	Patescibacteria	Saccharimonadia
+indoor	Patescibacteria||UBA1384	19713	2	272	0	1	TRUE	1	0	Patescibacteria	UBA1384
+indoor	Patescibacteria||WWE3	19713	3	272	0	1	TRUE	1	0	Patescibacteria	WWE3
+indoor	Planctomycetota||Brocadiia	19713	3	272	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+indoor	Planctomycetota||GCA-2746535	19713	1	272	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+indoor	Planctomycetota||Phycisphaerae	19713	86	272	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+indoor	Planctomycetota||Planctomycetia	19713	62	272	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+indoor	Planctomycetota||UBA1135	19713	14	272	0	1	TRUE	1	0	Planctomycetota	UBA1135
+indoor	Planctomycetota||UBA8742	19713	5	272	0	1	TRUE	1	0	Planctomycetota	UBA8742
+indoor	Planctomycetota||Uabimicrobiia	19713	2	272	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+indoor	Pseudomonadota||Alphaproteobacteria	19713	804	272	50	2.12280560648448e-19	TRUE	1.16299421440971e-17	16.934422445767	Pseudomonadota	Alphaproteobacteria
+indoor	Pseudomonadota||Gammaproteobacteria	19713	2008	272	37	0.0420635862142334	TRUE	0.565282119690488	0.247734751392112	Pseudomonadota	Gammaproteobacteria
+indoor	Unhosted||Unhosted	19713	11926	272	66	1	TRUE	1	0	Unhosted	Unhosted
+indoor	Verrucomicrobiota||Kiritimatiellia	19713	12	272	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+indoor	Verrucomicrobiota||Lentisphaeria	19713	11	272	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+indoor	Verrucomicrobiota||Verrucomicrobiae	19713	100	272	0	1	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+indoor	other__Archaea||Other_class	19713	33	272	0	1	TRUE	1	0	other__Archaea	Other_class
+indoor	other__Bacteria||Other_class	19713	774	272	2	0.999789143485884	TRUE	1	0	other__Bacteria	Other_class
+indoor air	Acidobacteriota||Aminicenantia	19713	2	113	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+indoor air	Acidobacteriota||Blastocatellia	19713	65	113	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+indoor air	Acidobacteriota||Holophagae	19713	3	113	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+indoor air	Acidobacteriota||Polarisedimenticolia	19713	0	113	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+indoor air	Acidobacteriota||Terriglobia	19713	29	113	0	1	TRUE	1	0	Acidobacteriota	Terriglobia
+indoor air	Acidobacteriota||Thermoanaerobaculia	19713	19	113	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+indoor air	Acidobacteriota||UBA6911	19713	2	113	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+indoor air	Acidobacteriota||Vicinamibacteria	19713	21	113	0	1	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+indoor air	Actinomycetota||Acidimicrobiia	19713	64	113	0	1	TRUE	1	0	Actinomycetota	Acidimicrobiia
+indoor air	Actinomycetota||Actinomycetia	19713	711	113	44	4.19807262109592e-34	TRUE	3.57769077820063e-32	31.4463971984597	Actinomycetota	Actinomycetia
+indoor air	Actinomycetota||Coriobacteriia	19713	16	113	0	1	TRUE	1	0	Actinomycetota	Coriobacteriia
+indoor air	Actinomycetota||Rubrobacteria	19713	2	113	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+indoor air	Actinomycetota||Thermoleophilia	19713	20	113	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+indoor air	Bacillota_A||Clostridia	19713	802	113	1	0.990968811115665	TRUE	1	0	Bacillota_A	Clostridia
+indoor air	Bacillota_A||Thermoanaerobacteria	19713	1	113	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+indoor air	Bacillota_A||Thermosediminibacteria	19713	1	113	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+indoor air	Bacillota||Bacilli	19713	456	113	14	3.5006688457296e-07	TRUE	9.94449260990594e-06	5.00241737064306	Bacillota	Bacilli
+indoor air	Bacteroidota||Bacteroidia	19713	1239	113	4	0.930337834946553	TRUE	1	0	Bacteroidota	Bacteroidia
+indoor air	Bacteroidota||Chlorobia	19713	7	113	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+indoor air	Bacteroidota||Ignavibacteria	19713	33	113	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+indoor air	Bacteroidota||JABWAT01	19713	1	113	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+indoor air	Bacteroidota||Kapabacteria	19713	20	113	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+indoor air	Bacteroidota||Rhodothermia	19713	4	113	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+indoor air	Bacteroidota||SZUA-365	19713	0	113	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+indoor air	Chloroflexota||Anaerolineae	19713	154	113	0	1	TRUE	1	0	Chloroflexota	Anaerolineae
+indoor air	Chloroflexota||Chloroflexia	19713	9	113	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+indoor air	Chloroflexota||Dehalococcoidia	19713	15	113	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+indoor air	Chloroflexota||Limnocylindria	19713	3	113	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+indoor air	Chloroflexota||UBA6077	19713	1	113	0	1	TRUE	1	0	Chloroflexota	UBA6077
+indoor air	Halobacteriota||Bog-38	19713	2	113	0	1	TRUE	1	0	Halobacteriota	Bog-38
+indoor air	Halobacteriota||Halobacteria	19713	1	113	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+indoor air	Halobacteriota||Methanomicrobia	19713	6	113	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+indoor air	Halobacteriota||Methanosarcinia	19713	21	113	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+indoor air	Halobacteriota||UBA148	19713	1	113	0	1	TRUE	1	0	Halobacteriota	UBA148
+indoor air	Methanobacteriota||Methanobacteria	19713	16	113	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+indoor air	Nanoarchaeota||Nanoarchaeia	19713	14	113	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+indoor air	Patescibacteria||ABY1	19713	7	113	0	1	TRUE	1	0	Patescibacteria	ABY1
+indoor air	Patescibacteria||Dojkabacteria	19713	5	113	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+indoor air	Patescibacteria||Doudnabacteria	19713	1	113	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+indoor air	Patescibacteria||Gracilibacteria	19713	6	113	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+indoor air	Patescibacteria||JAEDAM01	19713	6	113	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+indoor air	Patescibacteria||Microgenomatia	19713	8	113	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+indoor air	Patescibacteria||Paceibacteria	19713	35	113	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+indoor air	Patescibacteria||Saccharimonadia	19713	38	113	0	1	TRUE	1	0	Patescibacteria	Saccharimonadia
+indoor air	Patescibacteria||UBA1384	19713	2	113	0	1	TRUE	1	0	Patescibacteria	UBA1384
+indoor air	Patescibacteria||WWE3	19713	3	113	0	1	TRUE	1	0	Patescibacteria	WWE3
+indoor air	Planctomycetota||Brocadiia	19713	3	113	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+indoor air	Planctomycetota||GCA-2746535	19713	1	113	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+indoor air	Planctomycetota||Phycisphaerae	19713	86	113	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+indoor air	Planctomycetota||Planctomycetia	19713	62	113	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+indoor air	Planctomycetota||UBA1135	19713	14	113	0	1	TRUE	1	0	Planctomycetota	UBA1135
+indoor air	Planctomycetota||UBA8742	19713	5	113	0	1	TRUE	1	0	Planctomycetota	UBA8742
+indoor air	Planctomycetota||Uabimicrobiia	19713	2	113	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+indoor air	Pseudomonadota||Alphaproteobacteria	19713	804	113	11	0.00645177084684934	TRUE	0.0989701647906688	1.00449570661063	Pseudomonadota	Alphaproteobacteria
+indoor air	Pseudomonadota||Gammaproteobacteria	19713	2008	113	31	1.90698612224769e-07	TRUE	5.62560906063067e-06	5.24983045146518	Pseudomonadota	Gammaproteobacteria
+indoor air	Unhosted||Unhosted	19713	11926	113	8	1	TRUE	1	0	Unhosted	Unhosted
+indoor air	Verrucomicrobiota||Kiritimatiellia	19713	12	113	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+indoor air	Verrucomicrobiota||Lentisphaeria	19713	11	113	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+indoor air	Verrucomicrobiota||Verrucomicrobiae	19713	100	113	0	1	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+indoor air	other__Archaea||Other_class	19713	33	113	0	1	TRUE	1	0	other__Archaea	Other_class
+indoor air	other__Bacteria||Other_class	19713	774	113	0	1	TRUE	1	0	other__Bacteria	Other_class
+outdoor	Acidobacteriota||Aminicenantia	19713	2	424	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+outdoor	Acidobacteriota||Blastocatellia	19713	65	424	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+outdoor	Acidobacteriota||Holophagae	19713	3	424	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+outdoor	Acidobacteriota||Polarisedimenticolia	19713	0	424	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+outdoor	Acidobacteriota||Terriglobia	19713	29	424	0	1	TRUE	1	0	Acidobacteriota	Terriglobia
+outdoor	Acidobacteriota||Thermoanaerobaculia	19713	19	424	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+outdoor	Acidobacteriota||UBA6911	19713	2	424	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+outdoor	Acidobacteriota||Vicinamibacteria	19713	21	424	0	1	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+outdoor	Actinomycetota||Acidimicrobiia	19713	64	424	0	1	TRUE	1	0	Actinomycetota	Acidimicrobiia
+outdoor	Actinomycetota||Actinomycetia	19713	711	424	86	3.0038165549147e-40	TRUE	3.29132471088511e-38	37.4826292695777	Actinomycetota	Actinomycetia
+outdoor	Actinomycetota||Coriobacteriia	19713	16	424	0	1	TRUE	1	0	Actinomycetota	Coriobacteriia
+outdoor	Actinomycetota||Rubrobacteria	19713	2	424	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+outdoor	Actinomycetota||Thermoleophilia	19713	20	424	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+outdoor	Bacillota_A||Clostridia	19713	802	424	64	7.29229838555026e-20	TRUE	4.30245604747465e-18	17.3662835575923	Bacillota_A	Clostridia
+outdoor	Bacillota_A||Thermoanaerobacteria	19713	1	424	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+outdoor	Bacillota_A||Thermosediminibacteria	19713	1	424	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+outdoor	Bacillota||Bacilli	19713	456	424	13	0.186041775039889	TRUE	1	0	Bacillota	Bacilli
+outdoor	Bacteroidota||Bacteroidia	19713	1239	424	88	7.93524172220175e-24	TRUE	5.07194200077395e-22	21.2948257213897	Bacteroidota	Bacteroidia
+outdoor	Bacteroidota||Chlorobia	19713	7	424	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+outdoor	Bacteroidota||Ignavibacteria	19713	33	424	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+outdoor	Bacteroidota||JABWAT01	19713	1	424	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+outdoor	Bacteroidota||Kapabacteria	19713	20	424	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+outdoor	Bacteroidota||Rhodothermia	19713	4	424	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+outdoor	Bacteroidota||SZUA-365	19713	0	424	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+outdoor	Chloroflexota||Anaerolineae	19713	154	424	1	0.965323014670984	TRUE	1	0	Chloroflexota	Anaerolineae
+outdoor	Chloroflexota||Chloroflexia	19713	9	424	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+outdoor	Chloroflexota||Dehalococcoidia	19713	15	424	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+outdoor	Chloroflexota||Limnocylindria	19713	3	424	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+outdoor	Chloroflexota||UBA6077	19713	1	424	0	1	TRUE	1	0	Chloroflexota	UBA6077
+outdoor	Halobacteriota||Bog-38	19713	2	424	0	1	TRUE	1	0	Halobacteriota	Bog-38
+outdoor	Halobacteriota||Halobacteria	19713	1	424	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+outdoor	Halobacteriota||Methanomicrobia	19713	6	424	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+outdoor	Halobacteriota||Methanosarcinia	19713	21	424	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+outdoor	Halobacteriota||UBA148	19713	1	424	0	1	TRUE	1	0	Halobacteriota	UBA148
+outdoor	Methanobacteriota||Methanobacteria	19713	16	424	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+outdoor	Nanoarchaeota||Nanoarchaeia	19713	14	424	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+outdoor	Patescibacteria||ABY1	19713	7	424	0	1	TRUE	1	0	Patescibacteria	ABY1
+outdoor	Patescibacteria||Dojkabacteria	19713	5	424	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+outdoor	Patescibacteria||Doudnabacteria	19713	1	424	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+outdoor	Patescibacteria||Gracilibacteria	19713	6	424	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+outdoor	Patescibacteria||JAEDAM01	19713	6	424	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+outdoor	Patescibacteria||Microgenomatia	19713	8	424	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+outdoor	Patescibacteria||Paceibacteria	19713	35	424	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+outdoor	Patescibacteria||Saccharimonadia	19713	38	424	0	1	TRUE	1	0	Patescibacteria	Saccharimonadia
+outdoor	Patescibacteria||UBA1384	19713	2	424	0	1	TRUE	1	0	Patescibacteria	UBA1384
+outdoor	Patescibacteria||WWE3	19713	3	424	0	1	TRUE	1	0	Patescibacteria	WWE3
+outdoor	Planctomycetota||Brocadiia	19713	3	424	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+outdoor	Planctomycetota||GCA-2746535	19713	1	424	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+outdoor	Planctomycetota||Phycisphaerae	19713	86	424	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+outdoor	Planctomycetota||Planctomycetia	19713	62	424	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+outdoor	Planctomycetota||UBA1135	19713	14	424	0	1	TRUE	1	0	Planctomycetota	UBA1135
+outdoor	Planctomycetota||UBA8742	19713	5	424	0	1	TRUE	1	0	Planctomycetota	UBA8742
+outdoor	Planctomycetota||Uabimicrobiia	19713	2	424	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+outdoor	Pseudomonadota||Alphaproteobacteria	19713	804	424	38	5.08997373509224e-06	TRUE	0.000134621029476405	3.87088709262185	Pseudomonadota	Alphaproteobacteria
+outdoor	Pseudomonadota||Gammaproteobacteria	19713	2008	424	44	0.471693761518389	TRUE	1	0	Pseudomonadota	Gammaproteobacteria
+outdoor	Unhosted||Unhosted	19713	11926	424	76	1	TRUE	1	0	Unhosted	Unhosted
+outdoor	Verrucomicrobiota||Kiritimatiellia	19713	12	424	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+outdoor	Verrucomicrobiota||Lentisphaeria	19713	11	424	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+outdoor	Verrucomicrobiota||Verrucomicrobiae	19713	100	424	0	1	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+outdoor	other__Archaea||Other_class	19713	33	424	1	0.512331471123314	TRUE	1	0	other__Archaea	Other_class
+outdoor	other__Bacteria||Other_class	19713	774	424	13	0.854240398766257	TRUE	1	0	other__Bacteria	Other_class
+sludge	Acidobacteriota||Aminicenantia	19713	2	918	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+sludge	Acidobacteriota||Blastocatellia	19713	65	918	20	7.26651103323918e-12	TRUE	3.09634109027469e-10	9.5091512038468	Acidobacteriota	Blastocatellia
+sludge	Acidobacteriota||Holophagae	19713	3	918	1	0.13330638719702	TRUE	1	0	Acidobacteriota	Holophagae
+sludge	Acidobacteriota||Polarisedimenticolia	19713	0	918	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+sludge	Acidobacteriota||Terriglobia	19713	29	918	3	0.150781090057799	TRUE	1	0	Acidobacteriota	Terriglobia
+sludge	Acidobacteriota||Thermoanaerobaculia	19713	19	918	2	0.220836353589653	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+sludge	Acidobacteriota||UBA6911	19713	2	918	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+sludge	Acidobacteriota||Vicinamibacteria	19713	21	918	1	0.632839764214509	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+sludge	Actinomycetota||Acidimicrobiia	19713	64	918	20	5.25837857306062e-12	TRUE	2.37245668561029e-10	9.62480170782466	Actinomycetota	Acidimicrobiia
+sludge	Actinomycetota||Actinomycetia	19713	711	918	70	2.59252790133796e-09	TRUE	9.03849500148281e-08	7.0439038778172	Actinomycetota	Actinomycetia
+sludge	Actinomycetota||Coriobacteriia	19713	16	918	2	0.169310525983572	TRUE	1	0	Actinomycetota	Coriobacteriia
+sludge	Actinomycetota||Rubrobacteria	19713	2	918	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+sludge	Actinomycetota||Thermoleophilia	19713	20	918	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+sludge	Bacillota_A||Clostridia	19713	802	918	5	0.999999999998621	TRUE	1	0	Bacillota_A	Clostridia
+sludge	Bacillota_A||Thermoanaerobacteria	19713	1	918	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+sludge	Bacillota_A||Thermosediminibacteria	19713	1	918	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+sludge	Bacillota||Bacilli	19713	456	918	2	0.999999993398099	TRUE	1	0	Bacillota	Bacilli
+sludge	Bacteroidota||Bacteroidia	19713	1239	918	101	2.21129960905723e-08	TRUE	7.06694500061208e-07	6.15076828862353	Bacteroidota	Bacteroidia
+sludge	Bacteroidota||Chlorobia	19713	7	918	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+sludge	Bacteroidota||Ignavibacteria	19713	33	918	9	1.38957807307111e-05	TRUE	0.000322971630922891	3.4908356234111	Bacteroidota	Ignavibacteria
+sludge	Bacteroidota||JABWAT01	19713	1	918	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+sludge	Bacteroidota||Kapabacteria	19713	20	918	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+sludge	Bacteroidota||Rhodothermia	19713	4	918	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+sludge	Bacteroidota||SZUA-365	19713	0	918	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+sludge	Chloroflexota||Anaerolineae	19713	154	918	19	0.000101826837677891	TRUE	0.00211084282429573	2.67554410353856	Chloroflexota	Anaerolineae
+sludge	Chloroflexota||Chloroflexia	19713	9	918	2	0.0627369358126877	TRUE	0.801987162805524	0.0958325832960652	Chloroflexota	Chloroflexia
+sludge	Chloroflexota||Dehalococcoidia	19713	15	918	1	0.511087568448201	TRUE	1	0	Chloroflexota	Dehalococcoidia
+sludge	Chloroflexota||Limnocylindria	19713	3	918	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+sludge	Chloroflexota||UBA6077	19713	1	918	0	1	TRUE	1	0	Chloroflexota	UBA6077
+sludge	Halobacteriota||Bog-38	19713	2	918	0	1	TRUE	1	0	Halobacteriota	Bog-38
+sludge	Halobacteriota||Halobacteria	19713	1	918	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+sludge	Halobacteriota||Methanomicrobia	19713	6	918	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+sludge	Halobacteriota||Methanosarcinia	19713	21	918	3	0.0717217023380275	TRUE	0.886308978381149	0.0524148512354052	Halobacteriota	Methanosarcinia
+sludge	Halobacteriota||UBA148	19713	1	918	0	1	TRUE	1	0	Halobacteriota	UBA148
+sludge	Methanobacteriota||Methanobacteria	19713	16	918	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+sludge	Nanoarchaeota||Nanoarchaeia	19713	14	918	2	0.136288262007831	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+sludge	Patescibacteria||ABY1	19713	7	918	0	1	TRUE	1	0	Patescibacteria	ABY1
+sludge	Patescibacteria||Dojkabacteria	19713	5	918	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+sludge	Patescibacteria||Doudnabacteria	19713	1	918	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+sludge	Patescibacteria||Gracilibacteria	19713	6	918	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+sludge	Patescibacteria||JAEDAM01	19713	6	918	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+sludge	Patescibacteria||Microgenomatia	19713	8	918	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+sludge	Patescibacteria||Paceibacteria	19713	35	918	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+sludge	Patescibacteria||Saccharimonadia	19713	38	918	3	0.259637350835962	TRUE	1	0	Patescibacteria	Saccharimonadia
+sludge	Patescibacteria||UBA1384	19713	2	918	0	1	TRUE	1	0	Patescibacteria	UBA1384
+sludge	Patescibacteria||WWE3	19713	3	918	0	1	TRUE	1	0	Patescibacteria	WWE3
+sludge	Planctomycetota||Brocadiia	19713	3	918	1	0.13330638719702	TRUE	1	0	Planctomycetota	Brocadiia
+sludge	Planctomycetota||GCA-2746535	19713	1	918	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+sludge	Planctomycetota||Phycisphaerae	19713	86	918	14	4.064124684356e-05	TRUE	0.000890623895114585	3.05030565708578	Planctomycetota	Phycisphaerae
+sludge	Planctomycetota||Planctomycetia	19713	62	918	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+sludge	Planctomycetota||UBA1135	19713	14	918	2	0.136288262007831	TRUE	1	0	Planctomycetota	UBA1135
+sludge	Planctomycetota||UBA8742	19713	5	918	0	1	TRUE	1	0	Planctomycetota	UBA8742
+sludge	Planctomycetota||Uabimicrobiia	19713	2	918	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+sludge	Pseudomonadota||Alphaproteobacteria	19713	804	918	58	0.00064012400500281	TRUE	0.0122743777959289	1.9110005135955	Pseudomonadota	Alphaproteobacteria
+sludge	Pseudomonadota||Gammaproteobacteria	19713	2008	918	259	3.98854799674311e-56	TRUE	7.64804078375491e-54	53.1164498048177	Pseudomonadota	Gammaproteobacteria
+sludge	Unhosted||Unhosted	19713	11926	918	227	1	TRUE	1	0	Unhosted	Unhosted
+sludge	Verrucomicrobiota||Kiritimatiellia	19713	12	918	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+sludge	Verrucomicrobiota||Lentisphaeria	19713	11	918	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+sludge	Verrucomicrobiota||Verrucomicrobiae	19713	100	918	4	0.69045157632851	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+sludge	other__Archaea||Other_class	19713	33	918	0	1	TRUE	1	0	other__Archaea	Other_class
+sludge	other__Bacteria||Other_class	19713	774	918	87	1.73423585713412e-14	TRUE	8.3134931401367e-13	12.0802164572356	other__Bacteria	Other_class
+soil	Acidobacteriota||Aminicenantia	19713	2	60	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+soil	Acidobacteriota||Blastocatellia	19713	65	60	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+soil	Acidobacteriota||Holophagae	19713	3	60	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+soil	Acidobacteriota||Polarisedimenticolia	19713	0	60	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+soil	Acidobacteriota||Terriglobia	19713	29	60	0	1	TRUE	1	0	Acidobacteriota	Terriglobia
+soil	Acidobacteriota||Thermoanaerobaculia	19713	19	60	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+soil	Acidobacteriota||UBA6911	19713	2	60	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+soil	Acidobacteriota||Vicinamibacteria	19713	21	60	1	0.0620392985509524	TRUE	0.801987162805524	0.0958325832960652	Acidobacteriota	Vicinamibacteria
+soil	Actinomycetota||Acidimicrobiia	19713	64	60	0	1	TRUE	1	0	Actinomycetota	Acidimicrobiia
+soil	Actinomycetota||Actinomycetia	19713	711	60	12	1.261503452636e-06	TRUE	3.45561838632789e-05	4.46147422390809	Actinomycetota	Actinomycetia
+soil	Actinomycetota||Coriobacteriia	19713	16	60	0	1	TRUE	1	0	Actinomycetota	Coriobacteriia
+soil	Actinomycetota||Rubrobacteria	19713	2	60	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+soil	Actinomycetota||Thermoleophilia	19713	20	60	3	2.94528099045651e-05	TRUE	0.000664420741082396	3.17755681872962	Actinomycetota	Thermoleophilia
+soil	Bacillota_A||Clostridia	19713	802	60	0	1	TRUE	1	0	Bacillota_A	Clostridia
+soil	Bacillota_A||Thermoanaerobacteria	19713	1	60	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+soil	Bacillota_A||Thermosediminibacteria	19713	1	60	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+soil	Bacillota||Bacilli	19713	456	60	3	0.161609282812167	TRUE	1	0	Bacillota	Bacilli
+soil	Bacteroidota||Bacteroidia	19713	1239	60	1	0.979775754485494	TRUE	1	0	Bacteroidota	Bacteroidia
+soil	Bacteroidota||Chlorobia	19713	7	60	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+soil	Bacteroidota||Ignavibacteria	19713	33	60	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+soil	Bacteroidota||JABWAT01	19713	1	60	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+soil	Bacteroidota||Kapabacteria	19713	20	60	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+soil	Bacteroidota||Rhodothermia	19713	4	60	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+soil	Bacteroidota||SZUA-365	19713	0	60	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+soil	Chloroflexota||Anaerolineae	19713	154	60	2	0.0800166046795356	TRUE	0.95894899670631	0.0182044908877852	Chloroflexota	Anaerolineae
+soil	Chloroflexota||Chloroflexia	19713	9	60	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+soil	Chloroflexota||Dehalococcoidia	19713	15	60	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+soil	Chloroflexota||Limnocylindria	19713	3	60	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+soil	Chloroflexota||UBA6077	19713	1	60	0	1	TRUE	1	0	Chloroflexota	UBA6077
+soil	Halobacteriota||Bog-38	19713	2	60	0	1	TRUE	1	0	Halobacteriota	Bog-38
+soil	Halobacteriota||Halobacteria	19713	1	60	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+soil	Halobacteriota||Methanomicrobia	19713	6	60	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+soil	Halobacteriota||Methanosarcinia	19713	21	60	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+soil	Halobacteriota||UBA148	19713	1	60	0	1	TRUE	1	0	Halobacteriota	UBA148
+soil	Methanobacteriota||Methanobacteria	19713	16	60	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+soil	Nanoarchaeota||Nanoarchaeia	19713	14	60	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+soil	Patescibacteria||ABY1	19713	7	60	0	1	TRUE	1	0	Patescibacteria	ABY1
+soil	Patescibacteria||Dojkabacteria	19713	5	60	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+soil	Patescibacteria||Doudnabacteria	19713	1	60	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+soil	Patescibacteria||Gracilibacteria	19713	6	60	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+soil	Patescibacteria||JAEDAM01	19713	6	60	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+soil	Patescibacteria||Microgenomatia	19713	8	60	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+soil	Patescibacteria||Paceibacteria	19713	35	60	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+soil	Patescibacteria||Saccharimonadia	19713	38	60	0	1	TRUE	1	0	Patescibacteria	Saccharimonadia
+soil	Patescibacteria||UBA1384	19713	2	60	0	1	TRUE	1	0	Patescibacteria	UBA1384
+soil	Patescibacteria||WWE3	19713	3	60	0	1	TRUE	1	0	Patescibacteria	WWE3
+soil	Planctomycetota||Brocadiia	19713	3	60	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+soil	Planctomycetota||GCA-2746535	19713	1	60	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+soil	Planctomycetota||Phycisphaerae	19713	86	60	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+soil	Planctomycetota||Planctomycetia	19713	62	60	1	0.172452853334653	TRUE	1	0	Planctomycetota	Planctomycetia
+soil	Planctomycetota||UBA1135	19713	14	60	0	1	TRUE	1	0	Planctomycetota	UBA1135
+soil	Planctomycetota||UBA8742	19713	5	60	0	1	TRUE	1	0	Planctomycetota	UBA8742
+soil	Planctomycetota||Uabimicrobiia	19713	2	60	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+soil	Pseudomonadota||Alphaproteobacteria	19713	804	60	18	1.49041320555215e-11	TRUE	6.01656278241315e-10	9.22065154710639	Pseudomonadota	Alphaproteobacteria
+soil	Pseudomonadota||Gammaproteobacteria	19713	2008	60	14	0.00237152564755897	TRUE	0.0387012802484623	1.41227466816853	Pseudomonadota	Gammaproteobacteria
+soil	Unhosted||Unhosted	19713	11926	60	3	1	TRUE	1	0	Unhosted	Unhosted
+soil	Verrucomicrobiota||Kiritimatiellia	19713	12	60	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+soil	Verrucomicrobiota||Lentisphaeria	19713	11	60	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+soil	Verrucomicrobiota||Verrucomicrobiae	19713	100	60	0	1	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+soil	other__Archaea||Other_class	19713	33	60	0	1	TRUE	1	0	other__Archaea	Other_class
+soil	other__Bacteria||Other_class	19713	774	60	2	0.68832167603868	TRUE	1	0	other__Bacteria	Other_class
+transportation or  hubs	Acidobacteriota||Aminicenantia	19713	2	268	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+transportation or  hubs	Acidobacteriota||Blastocatellia	19713	65	268	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+transportation or  hubs	Acidobacteriota||Holophagae	19713	3	268	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+transportation or  hubs	Acidobacteriota||Polarisedimenticolia	19713	0	268	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+transportation or  hubs	Acidobacteriota||Terriglobia	19713	29	268	0	1	TRUE	1	0	Acidobacteriota	Terriglobia
+transportation or  hubs	Acidobacteriota||Thermoanaerobaculia	19713	19	268	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+transportation or  hubs	Acidobacteriota||UBA6911	19713	2	268	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+transportation or  hubs	Acidobacteriota||Vicinamibacteria	19713	21	268	0	1	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+transportation or  hubs	Actinomycetota||Acidimicrobiia	19713	64	268	0	1	TRUE	1	0	Actinomycetota	Acidimicrobiia
+transportation or  hubs	Actinomycetota||Actinomycetia	19713	711	268	121	5.45500275295741e-103	TRUE	4.18398711151833e-100	99.3784096619527	Actinomycetota	Actinomycetia
+transportation or  hubs	Actinomycetota||Coriobacteriia	19713	16	268	0	1	TRUE	1	0	Actinomycetota	Coriobacteriia
+transportation or  hubs	Actinomycetota||Rubrobacteria	19713	2	268	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+transportation or  hubs	Actinomycetota||Thermoleophilia	19713	20	268	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+transportation or  hubs	Bacillota_A||Clostridia	19713	802	268	0	1	TRUE	1	0	Bacillota_A	Clostridia
+transportation or  hubs	Bacillota_A||Thermoanaerobacteria	19713	1	268	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+transportation or  hubs	Bacillota_A||Thermosediminibacteria	19713	1	268	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+transportation or  hubs	Bacillota||Bacilli	19713	456	268	7	0.426246786722113	TRUE	1	0	Bacillota	Bacilli
+transportation or  hubs	Bacteroidota||Bacteroidia	19713	1239	268	5	0.999860526141102	TRUE	1	0	Bacteroidota	Bacteroidia
+transportation or  hubs	Bacteroidota||Chlorobia	19713	7	268	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+transportation or  hubs	Bacteroidota||Ignavibacteria	19713	33	268	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+transportation or  hubs	Bacteroidota||JABWAT01	19713	1	268	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+transportation or  hubs	Bacteroidota||Kapabacteria	19713	20	268	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+transportation or  hubs	Bacteroidota||Rhodothermia	19713	4	268	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+transportation or  hubs	Bacteroidota||SZUA-365	19713	0	268	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+transportation or  hubs	Chloroflexota||Anaerolineae	19713	154	268	0	1	TRUE	1	0	Chloroflexota	Anaerolineae
+transportation or  hubs	Chloroflexota||Chloroflexia	19713	9	268	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+transportation or  hubs	Chloroflexota||Dehalococcoidia	19713	15	268	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+transportation or  hubs	Chloroflexota||Limnocylindria	19713	3	268	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+transportation or  hubs	Chloroflexota||UBA6077	19713	1	268	0	1	TRUE	1	0	Chloroflexota	UBA6077
+transportation or  hubs	Halobacteriota||Bog-38	19713	2	268	0	1	TRUE	1	0	Halobacteriota	Bog-38
+transportation or  hubs	Halobacteriota||Halobacteria	19713	1	268	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+transportation or  hubs	Halobacteriota||Methanomicrobia	19713	6	268	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+transportation or  hubs	Halobacteriota||Methanosarcinia	19713	21	268	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+transportation or  hubs	Halobacteriota||UBA148	19713	1	268	0	1	TRUE	1	0	Halobacteriota	UBA148
+transportation or  hubs	Methanobacteriota||Methanobacteria	19713	16	268	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+transportation or  hubs	Nanoarchaeota||Nanoarchaeia	19713	14	268	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+transportation or  hubs	Patescibacteria||ABY1	19713	7	268	0	1	TRUE	1	0	Patescibacteria	ABY1
+transportation or  hubs	Patescibacteria||Dojkabacteria	19713	5	268	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+transportation or  hubs	Patescibacteria||Doudnabacteria	19713	1	268	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+transportation or  hubs	Patescibacteria||Gracilibacteria	19713	6	268	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+transportation or  hubs	Patescibacteria||JAEDAM01	19713	6	268	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+transportation or  hubs	Patescibacteria||Microgenomatia	19713	8	268	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+transportation or  hubs	Patescibacteria||Paceibacteria	19713	35	268	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+transportation or  hubs	Patescibacteria||Saccharimonadia	19713	38	268	0	1	TRUE	1	0	Patescibacteria	Saccharimonadia
+transportation or  hubs	Patescibacteria||UBA1384	19713	2	268	0	1	TRUE	1	0	Patescibacteria	UBA1384
+transportation or  hubs	Patescibacteria||WWE3	19713	3	268	0	1	TRUE	1	0	Patescibacteria	WWE3
+transportation or  hubs	Planctomycetota||Brocadiia	19713	3	268	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+transportation or  hubs	Planctomycetota||GCA-2746535	19713	1	268	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+transportation or  hubs	Planctomycetota||Phycisphaerae	19713	86	268	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+transportation or  hubs	Planctomycetota||Planctomycetia	19713	62	268	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+transportation or  hubs	Planctomycetota||UBA1135	19713	14	268	0	1	TRUE	1	0	Planctomycetota	UBA1135
+transportation or  hubs	Planctomycetota||UBA8742	19713	5	268	0	1	TRUE	1	0	Planctomycetota	UBA8742
+transportation or  hubs	Planctomycetota||Uabimicrobiia	19713	2	268	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+transportation or  hubs	Pseudomonadota||Alphaproteobacteria	19713	804	268	44	2.47826942885021e-15	TRUE	1.26722176795208e-13	12.8971473755113	Pseudomonadota	Alphaproteobacteria
+transportation or  hubs	Pseudomonadota||Gammaproteobacteria	19713	2008	268	51	8.33825367650846e-06	TRUE	0.000211754577372013	3.6741671930118	Pseudomonadota	Gammaproteobacteria
+transportation or  hubs	Unhosted||Unhosted	19713	11926	268	37	1	TRUE	1	0	Unhosted	Unhosted
+transportation or  hubs	Verrucomicrobiota||Kiritimatiellia	19713	12	268	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+transportation or  hubs	Verrucomicrobiota||Lentisphaeria	19713	11	268	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+transportation or  hubs	Verrucomicrobiota||Verrucomicrobiae	19713	100	268	0	1	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+transportation or  hubs	other__Archaea||Other_class	19713	33	268	0	1	TRUE	1	0	other__Archaea	Other_class
+transportation or  hubs	other__Bacteria||Other_class	19713	774	268	3	0.998514898634055	TRUE	1	0	other__Bacteria	Other_class
+wwtp	Acidobacteriota||Aminicenantia	19713	2	271	0	1	TRUE	1	0	Acidobacteriota	Aminicenantia
+wwtp	Acidobacteriota||Blastocatellia	19713	65	271	0	1	TRUE	1	0	Acidobacteriota	Blastocatellia
+wwtp	Acidobacteriota||Holophagae	19713	3	271	0	1	TRUE	1	0	Acidobacteriota	Holophagae
+wwtp	Acidobacteriota||Polarisedimenticolia	19713	0	271	0	NA	FALSE	1	0	Acidobacteriota	Polarisedimenticolia
+wwtp	Acidobacteriota||Terriglobia	19713	29	271	0	1	TRUE	1	0	Acidobacteriota	Terriglobia
+wwtp	Acidobacteriota||Thermoanaerobaculia	19713	19	271	0	1	TRUE	1	0	Acidobacteriota	Thermoanaerobaculia
+wwtp	Acidobacteriota||UBA6911	19713	2	271	0	1	TRUE	1	0	Acidobacteriota	UBA6911
+wwtp	Acidobacteriota||Vicinamibacteria	19713	21	271	0	1	TRUE	1	0	Acidobacteriota	Vicinamibacteria
+wwtp	Actinomycetota||Acidimicrobiia	19713	64	271	5	0.00186243415044995	TRUE	0.0317441554087803	1.49833622336001	Actinomycetota	Acidimicrobiia
+wwtp	Actinomycetota||Actinomycetia	19713	711	271	20	0.00205259578149849	TRUE	0.0342248035741161	1.4656590357264	Actinomycetota	Actinomycetia
+wwtp	Actinomycetota||Coriobacteriia	19713	16	271	1	0.198737901041116	TRUE	1	0	Actinomycetota	Coriobacteriia
+wwtp	Actinomycetota||Rubrobacteria	19713	2	271	0	1	TRUE	1	0	Actinomycetota	Rubrobacteria
+wwtp	Actinomycetota||Thermoleophilia	19713	20	271	0	1	TRUE	1	0	Actinomycetota	Thermoleophilia
+wwtp	Bacillota_A||Clostridia	19713	802	271	15	0.141724168754853	TRUE	1	0	Bacillota_A	Clostridia
+wwtp	Bacillota_A||Thermoanaerobacteria	19713	1	271	0	1	TRUE	1	0	Bacillota_A	Thermoanaerobacteria
+wwtp	Bacillota_A||Thermosediminibacteria	19713	1	271	0	1	TRUE	1	0	Bacillota_A	Thermosediminibacteria
+wwtp	Bacillota||Bacilli	19713	456	271	7	0.43755263037777	TRUE	1	0	Bacillota	Bacilli
+wwtp	Bacteroidota||Bacteroidia	19713	1239	271	27	0.0121458625797402	TRUE	0.179151473051167	0.746779616549708	Bacteroidota	Bacteroidia
+wwtp	Bacteroidota||Chlorobia	19713	7	271	0	1	TRUE	1	0	Bacteroidota	Chlorobia
+wwtp	Bacteroidota||Ignavibacteria	19713	33	271	0	1	TRUE	1	0	Bacteroidota	Ignavibacteria
+wwtp	Bacteroidota||JABWAT01	19713	1	271	0	1	TRUE	1	0	Bacteroidota	JABWAT01
+wwtp	Bacteroidota||Kapabacteria	19713	20	271	0	1	TRUE	1	0	Bacteroidota	Kapabacteria
+wwtp	Bacteroidota||Rhodothermia	19713	4	271	0	1	TRUE	1	0	Bacteroidota	Rhodothermia
+wwtp	Bacteroidota||SZUA-365	19713	0	271	0	NA	FALSE	1	0	Bacteroidota	SZUA-365
+wwtp	Chloroflexota||Anaerolineae	19713	154	271	2	0.62783764709379	TRUE	1	0	Chloroflexota	Anaerolineae
+wwtp	Chloroflexota||Chloroflexia	19713	9	271	0	1	TRUE	1	0	Chloroflexota	Chloroflexia
+wwtp	Chloroflexota||Dehalococcoidia	19713	15	271	0	1	TRUE	1	0	Chloroflexota	Dehalococcoidia
+wwtp	Chloroflexota||Limnocylindria	19713	3	271	0	1	TRUE	1	0	Chloroflexota	Limnocylindria
+wwtp	Chloroflexota||UBA6077	19713	1	271	0	1	TRUE	1	0	Chloroflexota	UBA6077
+wwtp	Halobacteriota||Bog-38	19713	2	271	0	1	TRUE	1	0	Halobacteriota	Bog-38
+wwtp	Halobacteriota||Halobacteria	19713	1	271	0	1	TRUE	1	0	Halobacteriota	Halobacteria
+wwtp	Halobacteriota||Methanomicrobia	19713	6	271	0	1	TRUE	1	0	Halobacteriota	Methanomicrobia
+wwtp	Halobacteriota||Methanosarcinia	19713	21	271	0	1	TRUE	1	0	Halobacteriota	Methanosarcinia
+wwtp	Halobacteriota||UBA148	19713	1	271	0	1	TRUE	1	0	Halobacteriota	UBA148
+wwtp	Methanobacteriota||Methanobacteria	19713	16	271	0	1	TRUE	1	0	Methanobacteriota	Methanobacteria
+wwtp	Nanoarchaeota||Nanoarchaeia	19713	14	271	0	1	TRUE	1	0	Nanoarchaeota	Nanoarchaeia
+wwtp	Patescibacteria||ABY1	19713	7	271	0	1	TRUE	1	0	Patescibacteria	ABY1
+wwtp	Patescibacteria||Dojkabacteria	19713	5	271	0	1	TRUE	1	0	Patescibacteria	Dojkabacteria
+wwtp	Patescibacteria||Doudnabacteria	19713	1	271	0	1	TRUE	1	0	Patescibacteria	Doudnabacteria
+wwtp	Patescibacteria||Gracilibacteria	19713	6	271	0	1	TRUE	1	0	Patescibacteria	Gracilibacteria
+wwtp	Patescibacteria||JAEDAM01	19713	6	271	0	1	TRUE	1	0	Patescibacteria	JAEDAM01
+wwtp	Patescibacteria||Microgenomatia	19713	8	271	0	1	TRUE	1	0	Patescibacteria	Microgenomatia
+wwtp	Patescibacteria||Paceibacteria	19713	35	271	0	1	TRUE	1	0	Patescibacteria	Paceibacteria
+wwtp	Patescibacteria||Saccharimonadia	19713	38	271	0	1	TRUE	1	0	Patescibacteria	Saccharimonadia
+wwtp	Patescibacteria||UBA1384	19713	2	271	0	1	TRUE	1	0	Patescibacteria	UBA1384
+wwtp	Patescibacteria||WWE3	19713	3	271	0	1	TRUE	1	0	Patescibacteria	WWE3
+wwtp	Planctomycetota||Brocadiia	19713	3	271	0	1	TRUE	1	0	Planctomycetota	Brocadiia
+wwtp	Planctomycetota||GCA-2746535	19713	1	271	0	1	TRUE	1	0	Planctomycetota	GCA-2746535
+wwtp	Planctomycetota||Phycisphaerae	19713	86	271	0	1	TRUE	1	0	Planctomycetota	Phycisphaerae
+wwtp	Planctomycetota||Planctomycetia	19713	62	271	0	1	TRUE	1	0	Planctomycetota	Planctomycetia
+wwtp	Planctomycetota||UBA1135	19713	14	271	0	1	TRUE	1	0	Planctomycetota	UBA1135
+wwtp	Planctomycetota||UBA8742	19713	5	271	0	1	TRUE	1	0	Planctomycetota	UBA8742
+wwtp	Planctomycetota||Uabimicrobiia	19713	2	271	0	1	TRUE	1	0	Planctomycetota	Uabimicrobiia
+wwtp	Pseudomonadota||Alphaproteobacteria	19713	804	271	16	0.0895089196181846	TRUE	1	0	Pseudomonadota	Alphaproteobacteria
+wwtp	Pseudomonadota||Gammaproteobacteria	19713	2008	271	120	2.68646324384181e-48	TRUE	4.12103461605333e-46	45.3849937374536	Pseudomonadota	Gammaproteobacteria
+wwtp	Unhosted||Unhosted	19713	11926	271	45	1	TRUE	1	0	Unhosted	Unhosted
+wwtp	Verrucomicrobiota||Kiritimatiellia	19713	12	271	0	1	TRUE	1	0	Verrucomicrobiota	Kiritimatiellia
+wwtp	Verrucomicrobiota||Lentisphaeria	19713	11	271	0	1	TRUE	1	0	Verrucomicrobiota	Lentisphaeria
+wwtp	Verrucomicrobiota||Verrucomicrobiae	19713	100	271	0	1	TRUE	1	0	Verrucomicrobiota	Verrucomicrobiae
+wwtp	other__Archaea||Other_class	19713	33	271	0	1	TRUE	1	0	other__Archaea	Other_class
+wwtp	other__Bacteria||Other_class	19713	774	271	13	0.268727144175276	TRUE	1	0	other__Bacteria	Other_class

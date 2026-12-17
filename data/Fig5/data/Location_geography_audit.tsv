@@ -1,0 +1,80 @@
+city_key	country	n_biosamples	geography_note	special_geography_flag
+China | Nanping	China	14	City-named label; original metadata, not independently geocoded	False
+China | Guangzhou	China	47	City-named label; original metadata, not independently geocoded	False
+USA | Carolina	USA	10	Ambiguous city/region label; unresolved	True
+Nigeria | Offa	Nigeria	69	City-named label; original metadata, not independently geocoded	False
+China | Jiangsu	China	12	Province; original metadata location	True
+USA | Charlottesville	USA	32	City-named label; original metadata, not independently geocoded	False
+USA | Virginia	USA	17	State; original metadata location	True
+South Africa | Cape Town	South Africa	19	City-named label; original metadata, not independently geocoded	False
+USA | Ann Arbor	USA	11	City-named label; original metadata, not independently geocoded	False
+China | Nanjing	China	79	City-named label; original metadata, not independently geocoded	False
+Uganda | Kampala	Uganda	22	City-named label; original metadata, not independently geocoded	False
+China | Hangzhou	China	24	City-named label; original metadata, not independently geocoded	False
+China | Huizhou	China	30	City-named label; original metadata, not independently geocoded	False
+Nigeria | Ilorin	Nigeria	209	City-named label; original metadata, not independently geocoded	False
+Germany | Greifswald	Germany	58	City-named label; original metadata, not independently geocoded	False
+Singapore | Singapore	Singapore	605	City-named label; original metadata, not independently geocoded	False
+USA | Madison	USA	13	City-named label; original metadata, not independently geocoded	False
+Germany | Goettingen	Germany	71	City-named label; original metadata, not independently geocoded	False
+Colombia | Bogota	Colombia	13	City-named label; original metadata, not independently geocoded	False
+China | Shanghai	China	11	City-named label; original metadata, not independently geocoded	False
+USA | Caledonia	USA	14	Municipal name not spatially disambiguated	True
+Niger | Niamey	Niger	11	City-named label; original metadata, not independently geocoded	False
+Israel | Tel Aviv	Israel	11	City-named label; original metadata, not independently geocoded	False
+Portugal | Lisbon	Portugal	60	City-named label; original metadata, not independently geocoded	False
+Vietnam | Hanoi	Vietnam	16	City-named label; original metadata, not independently geocoded	False
+USA | Manitowoc	USA	26	City-named label; original metadata, not independently geocoded	False
+Denmark | Odense	Denmark	16	City-named label; original metadata, not independently geocoded	False
+China | Beijing	China	118	City-named label; original metadata, not independently geocoded	False
+Peru | Lima	Peru	34	City-named label; original metadata, not independently geocoded	False
+Spain | Girona	Spain	12	City-named label; original metadata, not independently geocoded	False
+USA | New York City	USA	702	City-named label; original metadata, not independently geocoded	False
+Luxembourg | Schifflange	Luxembourg	53	City-named label; original metadata, not independently geocoded	False
+USA | San Francisco	USA	40	City-named label; original metadata, not independently geocoded	False
+Hong Kong | Hong Kong	Hong Kong	800	City-named label; original metadata, not independently geocoded	False
+USA | San Diego	USA	14	City-named label; original metadata, not independently geocoded	False
+Sweden | Sjolunda	Sweden	15	Wastewater-site/local-area label; municipal attribution unverified	True
+South Korea | Seoul	South Korea	84	City-named label; original metadata, not independently geocoded	False
+Germany | Berlin	Germany	31	City-named label; original metadata, not independently geocoded	False
+Austria | Vienna	Austria	18	City-named label; original metadata, not independently geocoded	False
+Ghana | Korlebu	Ghana	10	Hospital/local-area label; municipal attribution unverified	True
+USA | Sheboygan	USA	20	City-named label; original metadata, not independently geocoded	False
+Brazil | Rio De Janeiro	Brazil	125	City-named label; original metadata, not independently geocoded	False
+Japan | Tokyo	Japan	263	City-named label; original metadata, not independently geocoded	False
+USA | Minneapolis	USA	18	City-named label; original metadata, not independently geocoded	False
+Brazil | Sao Paulo	Brazil	37	City-named label; original metadata, not independently geocoded	False
+Bulgaria | Sofia	Bulgaria	16	City-named label; original metadata, not independently geocoded	False
+United Kingdom | London	United Kingdom	421	City-named label; original metadata, not independently geocoded	False
+Japan | Yamaguchi	Japan	11	City/prefecture name ambiguous in inherited label	True
+New Zealand | Hamilton	New Zealand	10	City-named label; original metadata, not independently geocoded	False
+USA | Honolulu	USA	15	City-named label; original metadata, not independently geocoded	False
+Australia | Brisbane	Australia	37	City-named label; original metadata, not independently geocoded	False
+USA | Baltimore	USA	23	City-named label; original metadata, not independently geocoded	False
+Colombia | Cundinamarca	Colombia	11	Department; original metadata location	True
+Canada | Ontario	Canada	17	Province; original metadata location	True
+Taiwan | Taipei	Taiwan	98	City-named label; original metadata, not independently geocoded	False
+Portugal | Porto	Portugal	79	City-named label; original metadata, not independently geocoded	False
+USA | Fairbanks	USA	104	City-named label; original metadata, not independently geocoded	False
+Ukraine | Kyiv	Ukraine	94	City-named label; original metadata, not independently geocoded	False
+Greece | Thyamis	Greece	15	River/area label; unresolved municipal unit	True
+Qatar | Doha	Qatar	114	City-named label; original metadata, not independently geocoded	False
+Switzerland | Zurich	Switzerland	78	City-named label; original metadata, not independently geocoded	False
+USA | Salt Lake City	USA	17	City-named label; original metadata, not independently geocoded	False
+Japan | Sendai	Japan	30	City-named label; original metadata, not independently geocoded	False
+India | Telangana	India	22	State; included as city-level unit at user request	True
+USA | Denver	USA	73	City-named label; original metadata, not independently geocoded	False
+France | Paris	France	16	City-named label; original metadata, not independently geocoded	False
+India | Faridabad	India	16	City-named label; original metadata, not independently geocoded	False
+USA | Pasadena	USA	16	City-named label; original metadata, not independently geocoded	False
+Uruguay | Montevideo	Uruguay	20	City-named label; original metadata, not independently geocoded	False
+Norway | Oslo	Norway	88	City-named label; original metadata, not independently geocoded	False
+France | Marseille	France	112	City-named label; original metadata, not independently geocoded	False
+Sweden | Stockholm	Sweden	107	City-named label; original metadata, not independently geocoded	False
+USA | Palo Alto	USA	128	City-named label; original metadata, not independently geocoded	False
+Australia | Sydney	Australia	62	City-named label; original metadata, not independently geocoded	False
+Brazil | Ribeirao Preto	Brazil	92	City-named label; original metadata, not independently geocoded	False
+Italy | Naples	Italy	16	City-named label; original metadata, not independently geocoded	False
+Malaysia | Kuala Lumpur	Malaysia	33	City-named label; original metadata, not independently geocoded	False
+USA | Portland	USA	24	City-named label; original metadata, not independently geocoded	False
+USA | Sacramento	USA	10	City-named label; original metadata, not independently geocoded	False

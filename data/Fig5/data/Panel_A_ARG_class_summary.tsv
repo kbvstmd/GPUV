@@ -1,0 +1,18 @@
+ARG_class	n_references	n_annotation_names	n_loci	percent_of_446	grade_A	grade_B	grade_C	interpretation_note
+multidrug	166	52	167	37.219730941704036	0	3	163	Inherited annotation category; not functional validation
+MLS	45	21	45	10.089686098654708	0	0	45	Inherited annotation category; not functional validation
+aminoglycoside	45	13	45	10.089686098654708	0	0	45	Inherited annotation category; not functional validation
+glycopeptide	39	8	39	8.74439461883408	0	1	38	Inherited annotation category; not functional validation
+unclassified	28	5	30	6.278026905829597	0	0	28	Inherited annotation category; not functional validation
+bacitracin	23	3	23	5.15695067264574	0	0	23	Inherited annotation category; not functional validation
+fosmidomycin	22	2	24	4.932735426008969	0	0	22	Inherited annotation category; not functional validation
+tetracycline	16	11	17	3.587443946188341	0	0	16	Inherited annotation category; not functional validation
+beta-lactam	14	8	14	3.1390134529147984	1	0	13	Inherited annotation category; not functional validation
+fosfomycin	12	3	12	2.690582959641256	0	0	12	Inherited annotation category; not functional validation
+phenicol	10	5	10	2.242152466367713	0	0	10	Inherited annotation category; not functional validation
+fluoroquinolone	8	2	8	1.7937219730941705	0	0	8	Inherited annotation category; not functional validation
+peptide	6	3	6	1.345291479820628	0	0	6	Inherited annotation category; not functional validation
+rifamycin	6	3	6	1.345291479820628	0	0	6	Inherited annotation category; not functional validation
+triclosan	4	1	4	0.8968609865470852	0	0	4	Biocide-associated category; not an antibiotic class
+nucleoside	1	1	1	0.2242152466367713	0	0	1	Inherited annotation category; not functional validation
+polyamine:peptide	1	1	1	0.2242152466367713	0	0	1	Inherited annotation category; not functional validation

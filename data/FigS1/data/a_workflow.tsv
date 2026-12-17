@@ -1,0 +1,15 @@
+key	value	source
+raw_TB	17	Original Fig. S1a, lower bound
+clean_reads_billion	294	Original Fig. S1a, lower bound
+assembled_contigs_billion	8	Original Fig. S1a, lower bound
+min_contig_kb	5	Manuscript, viral identification
+genomad_score	0.7	Manuscript, viral identification
+q_cutoff	0.05	Manuscript, viral identification
+dvf_score	0.9	Manuscript, undetermined quality
+min_hallmarks	1	Manuscript, undetermined quality
+retained_contigs	124052	Manuscript, Results
+ANI	95	Manuscript, clustering
+AF	85	Manuscript, clustering
+chromosome_coverage	85	Manuscript, secondary curation
+chromosome_identity	90	Manuscript, secondary curation
+final_votus	22494	Final representative list
