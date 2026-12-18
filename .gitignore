@@ -1,7 +1,12 @@
+# Generated figures
 /build/
+
+# Local R and Python files
 .Rhistory
 .RData
 .Rproj.user/
+__pycache__/
+
+# Operating system files
 .DS_Store
 Thumbs.db
-__pycache__/
