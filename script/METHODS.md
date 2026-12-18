@@ -35,4 +35,3 @@ Panels b and c use archived artwork coordinates. The environmental and geographi
 Family-level assignments, environmental detection and reference associations use panel-specific denominators. The archived coordinates in panels f and g preserve the layout of the reference trees.
 
 [Data](../data/Fig_6/) · [Code](Fig_6/) · [PDF](../data/masters/Fig_6_CNS.pdf)
-
