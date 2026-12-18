@@ -2,6 +2,8 @@
 
 The study combines public metagenomes and MetaSUB data from 13 urban environments. The six [main figures](README.md#main-figures) use subsets of the catalogue selected for each analysis.
 
+[Figure S1a](img/data_workflow.png) summarizes read processing, viral screening and catalogue curation.
+
 ## Catalogue construction
 
 Reads were quality controlled and filtered for human sequences. Each sample was assembled independently. Contigs were then pooled for viral screening and quality assessment with geNomad, CheckV and supplementary DeepVirFinder evidence.
