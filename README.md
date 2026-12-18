@@ -4,22 +4,11 @@ GPUV profiles the urban DNA virome across **12,082 sequencing runs**, **372 city
 
 ## Workflow
 
-```mermaid
-flowchart TD
-    A["Public metagenomes"] --> C["Read quality control and human read removal"]
-    B["MetaSUB metagenomes"] --> C
-    C --> D["Independent assembly by sample"]
-    D --> E["Viral contig identification and quality assessment"]
-    E --> F["Species-level clustering and curation"]
-    F --> G["22,494 urban DNA virus vOTUs"]
-    G --> H["Diversity and geographic distribution"]
-    G --> I["Host associations and phage phylogeny"]
-    G --> J["Gene annotations and environmental detection"]
-    classDef result fill:#0c7279,color:#fff,stroke:#0c7279
-    classDef stage fill:#eaf5f4,color:#143c48,stroke:#53969a
-    class A,B,C,D,E,F,H,I,J stage
-    class G result
-```
+<p align="center">
+  <a href="img/data_workflow.png"><img src="img/data_workflow.png" width="65%" alt="Figure S1a. From urban metagenomes to 22,494 curated vOTUs"></a>
+</p>
+
+*Figure S1a. From urban metagenomes to the curated DNA virus catalogue.*
 
 See the [pipeline](pipeline.md) for the study workflow and the [main-figure methods](script/METHODS.md) for the individual comparisons.
 
@@ -47,6 +36,6 @@ See the [pipeline](pipeline.md) for the study workflow and the [main-figure meth
 
 ## Reproduce the figures
 
-- [`data/`](data/) contains the plotting inputs and [publication PDFs](data/masters/) for Figures 1–6.
-- [`script/`](script/) contains the R scripts, the Python layout script and [run instructions](script/README.md).
-- [`img/`](img/) contains the six previews linked above.
+- [`data/`](data/) — Plotting tables and [vector PDFs](data/masters/).
+- [`script/`](script/) — R scripts, PDF export and [run instructions](script/README.md).
+- [`img/`](img/) — Main figure previews and the study workflow.
