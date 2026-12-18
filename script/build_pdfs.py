@@ -44,7 +44,8 @@ def render(n, rscript, out):
     out.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory(prefix="gpuv-") as tmp:
         work = Path(tmp)
-        shutil.copytree(ROOT / "data" / group, work / "data")
+        shutil.copytree(ROOT / "data" / group, work / "data",
+                        ignore=shutil.ignore_patterns("README.md"))
         for r in (ROOT / "script" / group).glob("*.R"):
             shutil.copyfile(r, work / r.name)
         env = {k: v for k, v in os.environ.items() if not k.startswith("LC_")}
@@ -72,4 +73,3 @@ if __name__ == "__main__":
     matches = [render(i, args.rscript, ROOT / "build") for i in dict.fromkeys(args.fig)]
     if args.check and not all(matches):
         raise SystemExit("Reference mismatch. Check the R, Cairo, Arial and PyMuPDF versions.")
-
