@@ -9,6 +9,20 @@ python script/build_pdfs.py
 
 To rebuild just one figure, use `python script/build_pdfs.py --fig 2`. For multiple figures, use `--fig 1 2 3`. If Rscript is outside the system path, add `--rscript "path/to/Rscript.exe"`.
 
+## Script directory
+
+| Path | Contents |
+| --- | --- |
+| [`Fig_1/`](Fig_1/) | Urban catalogue and reference overlap |
+| [`Fig_2/`](Fig_2/) | Diversity and viral sharing |
+| [`Fig_3/`](Fig_3/) | Predicted host associations |
+| [`Fig_4/`](Fig_4/) | TerL phylogeny and jumbo phages |
+| [`Fig_5/`](Fig_5/) | Candidate resistance genes |
+| [`Fig_6/`](Fig_6/) | Eukaryotic DNA viruses |
+| [`build_pdfs.py`](build_pdfs.py) | Run R, size the PDFs and export JPEGs |
+| [`requirements.txt`](requirements.txt) | Python dependency for PDF layout |
+| [`METHODS.md`](METHODS.md) | Analysis notes for each main figure |
+
 ## Outputs
 
 Each figure produces a vector PDF and a 300 dpi JPEG in `build/`. The script tests the PDF drawing stream and page size, then checks the JPEG SHA-256 digest. Add `--check` to report a nonzero exit status for any mismatch. Font substitution and different rendering libraries can change the output.
